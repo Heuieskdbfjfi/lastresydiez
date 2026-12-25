@@ -1,8 +1,8 @@
 {
  "id": "turno-de-noche-3",
- "titulo": "No existe ninguna cámara siete. Hasta que se encendió | Parte 3",
+ "titulo": "Vi a mi compañero por una cámara. Había alguien detrás de él | Parte 3",
  "descripcion": "En el edificio hay seis cámaras. Esa noche se enciende la siete. Final de la historia. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
- "comentario": "¿Quién lleva el uniforme? A: el vigilante. B: lo que estaba detrás de él.",
+ "comentario": "¿Qué prefieres, A o B? A: avisar a Marcos. B: salir de ahí corriendo.",
  "giro": "La cámara siete enseña a Marcos con alguien detrás",
  "etiquetas": [
   "terror",
@@ -34,13 +34,14 @@
   "brillo": 1.0
  },
  "fin": {
-  "seg": 3.2,
-  "tras": 0.5,
-  "pregunta": "¿Quién lleva el uniforme?",
-  "A": "El vigilante",
-  "B": "Lo que estaba detrás de él",
-  "pie": "Y tú, no te gires",
-  "voz": "¿A, o be?"
+  "pregunta": "¿Qué prefieres,|A o B?",
+  "A": "Avisar a Marcos",
+  "B": "Salir de ahí corriendo",
+  "pie": "",
+  "quien": "guardia",
+  "voz": "¿Qué prefieres? ¿A, o be?",
+  "seg": 2.8,
+  "tras": 0.45
  },
  "lineas": [
   {
@@ -442,5 +443,9 @@
     ]
    ]
   }
- ]
+ ],
+ "musica": {
+  "estilo": "pulso",
+  "semilla": 13
+ }
 }

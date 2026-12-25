@@ -32,7 +32,7 @@ if M_=="sonido":
     for l in LN:
         for n,o in l.get("efectos",[]):F[n](s(l["id"])+o)
         if l.get("tel"):z.linea(s(l["id"]),e(l["id"]))
-    a,b=[l["id"] for l in LN][len(LN)//2],UL;z.latido(s(a),e(b)+.3);z.riser(FIN,1.4,.2);z.sub(FIN,1.2,48);[z.tick(FIN+.5+k*.5,.13 if k%2 else .2) for k in range(int((END-FIN-.6)/.5))];z.termina(X,T,TEL,corte=FIN);salir();sys.exit()
+    a,b=[l["id"] for l in LN][len(LN)//2],UL;z.latido(s(a),e(b)+.3);z.riser(FIN,1.4,.2);z.sub(FIN,1.2,48);[z.tick(FIN+.5+k*.5,0.05 if k%2 else .08) for k in range(int((END-FIN-.6)/.5))];import musica as mu;ms=GU.get("musica",{});z.termina(X,T,TEL,corte=FIN,mus=mu.musica(END,ms.get("estilo","caja"),ms.get("semilla",1),FIN),gm=ms.get("volumen",.26));salir();sys.exit()
 if M_=="portada":
     from portada import portada
     p=GU["miniatura"]
@@ -74,11 +74,20 @@ def pinta(p,t,a,b,i,lid):
 CH=trozos({l["id"]:l.get("sub",l["texto"]) for l in LN if not l.get("nosub")},T,TEL+[l["id"] for l in LN if l.get("color")]);YS=GU.get("sub_y",1240)
 def frame(i):
     t=i/30
-    if t>=FIN:f_=GU["fin"];fr=grade(dib.final(t-FIN,f_["pregunta"],f_["A"],f_["B"],f_.get("pie","")),i,5,1,False) if "pregunta" in f_ else np.zeros((H,W,3),np.uint8)
+    if t>=FIN:
+        f_=GU["fin"]
+        if "pregunta" in f_:
+            global _FO
+            try:_FO
+            except NameError:
+                q=PL[-1];_FO=pinta(q[1],FIN-.04,q[0],q[3],int(FIN*30)-1,q[2]).copy()
+            fr=grade(dib.final(t-FIN,f_["pregunta"],f_["A"],f_["B"],f_.get("pie",""),f_.get("quien","chico"),_FO),i,5,1,False)
+        else:fr=np.zeros((H,W,3),np.uint8)
     else:
         q=[p for p in PL if p[0]<=t][-1];fr=pinta(q[1],t,q[0],q[3],i,q[2]).copy()
         for a,b,tx,op in CH:
             if a<=t<b+.06:over(fr,sub(tx,op),q[1].get("sub_y",YS));break
+    if t<3 and GU.get("votada"):fr=dib.votada(fr,t,GU["votada"]["letra"],GU["votada"]["texto"])
     if t>FIN+.4 and "texto" in GU["fin"]:over(fr,sub(GU["fin"]["texto"],False),830)
     return fr
 if __name__=="__main__":

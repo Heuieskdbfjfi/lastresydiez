@@ -3,7 +3,7 @@
   "id": "turno-de-noche-1",
   "titulo": "En la cámara seis hay alguien sentado. La sala está vacía | Parte 1",
   "descripcion": "Vigilante de noche, seis cámaras y un edificio vacío. En la número seis hay alguien. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
-  "comentario": "¿Te giras? A: sí. B: ni loco.",
+  "comentario": "¿Qué prefieres, A o B? A: girarme y mirar. B: no mover ni un dedo.",
   "giro": "La cámara seis lo graba a él",
   "etiquetas": [
    "terror",
@@ -19,7 +19,7 @@
   "id": "la-foto-1",
   "titulo": "Vivo solo. ¿Quién ha hecho esta foto? | Parte 1",
   "descripcion": "Un hombre que vive solo recibe a las 3:10 una foto de sí mismo durmiendo. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
-  "comentario": "¿Qué harías tú? A: salir corriendo de casa. B: abrir el armario. Y fíjate en el armario: ¿la viste antes que él?",
+  "comentario": "¿Qué prefieres, A o B? A: salir corriendo de casa. B: abrir el armario. Y fíjate en el armario: ¿la viste antes que él?",
   "giro": "La mujer del armario dice que el intruso es él",
   "etiquetas": [
    "terror",
@@ -35,7 +35,7 @@
   "id": "turno-de-noche-2",
   "titulo": "La cámara me grababa por la espalda. Detrás solo hay pared | Parte 2",
   "descripcion": "La cámara seis lo está grabando a él. Y su compañero sabe algo que no debería saber. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
-  "comentario": "¿Confías en Marcos? A: sí, quiere ayudarle. B: no, es él.",
+  "comentario": "¿Qué prefieres, A o B? A: fiarme de Marcos. B: colgarle el teléfono.",
   "giro": "El compañero lo ve desde una cámara siete",
   "etiquetas": [
    "terror",
@@ -51,7 +51,7 @@
   "id": "la-foto-2",
   "titulo": "En mi pared hay tres fotos. No salgo en ninguna | Parte 2",
   "descripcion": "Enciende la luz para demostrar que esa es su casa. Y entonces mira las fotos de la pared. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
-  "comentario": "¿A quién crees? A: a él, es su casa. B: a ella, él es el intruso.",
+  "comentario": "¿Qué prefieres, A o B? A: creerle a él. B: creerle a ella.",
   "giro": "La dueña de la casa es ella",
   "etiquetas": [
    "terror",
@@ -65,9 +65,9 @@
  },
  {
   "id": "turno-de-noche-3",
-  "titulo": "No existe ninguna cámara siete. Hasta que se encendió | Parte 3",
+  "titulo": "Vi a mi compañero por una cámara. Había alguien detrás de él | Parte 3",
   "descripcion": "En el edificio hay seis cámaras. Esa noche se enciende la siete. Final de la historia. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
-  "comentario": "¿Quién lleva el uniforme? A: el vigilante. B: lo que estaba detrás de él.",
+  "comentario": "¿Qué prefieres, A o B? A: avisar a Marcos. B: salir de ahí corriendo.",
   "giro": "La cámara siete enseña a Marcos con alguien detrás",
   "etiquetas": [
    "terror",
@@ -83,7 +83,7 @@
   "id": "la-foto-3",
   "titulo": "40 fotos de camas en mi móvil. Todas a las 3:10 | Parte 3",
   "descripcion": "Abre la galería para demostrar que vive allí. Hay cuarenta fotos y ninguna es suya. Final de la historia. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
-  "comentario": "¿Quién mandó la primera foto? A: la mujer del armario. B: él mismo.",
+  "comentario": "¿Qué prefieres, A o B? A: levantarme a cerrar con llave. B: taparme y no mirar.",
   "giro": "Él duerme en casas ajenas; la última foto es de tu puerta",
   "etiquetas": [
    "terror",
@@ -99,7 +99,7 @@
   "id": "la-nota-de-voz",
   "titulo": "Mi madre me mandó un audio. Estaba sentada a mi lado",
   "descripcion": "Un audio de su madre, que está sentada a su lado. Y alguien llama a la puerta con la misma voz. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
-  "comentario": "¿A quién le haces caso? A: abro la puerta. B: me quedo con mi madre en el sofá.",
+  "comentario": "¿Qué prefieres, A o B? A: abrir la puerta. B: quedarme en el sofá.",
   "giro": "La madre del sofá y la de la puerta tienen la misma voz",
   "etiquetas": [
    "terror",

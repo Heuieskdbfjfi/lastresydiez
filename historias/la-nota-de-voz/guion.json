@@ -2,7 +2,7 @@
  "id": "la-nota-de-voz",
  "titulo": "Mi madre me mandó un audio. Estaba sentada a mi lado",
  "descripcion": "Un audio de su madre, que está sentada a su lado. Y alguien llama a la puerta con la misma voz. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
- "comentario": "¿A quién le haces caso? A: abro la puerta. B: me quedo con mi madre en el sofá.",
+ "comentario": "¿Qué prefieres, A o B? A: abrir la puerta. B: quedarme en el sofá.",
  "giro": "La madre del sofá y la de la puerta tienen la misma voz",
  "etiquetas": [
   "terror",
@@ -33,13 +33,14 @@
   "brillo": 1.3
  },
  "fin": {
-  "seg": 3.2,
-  "tras": 0.5,
-  "pregunta": "¿A quién le haces caso?",
-  "A": "Abro la puerta",
-  "B": "Me quedo con mi madre en el sofá",
+  "pregunta": "¿Qué prefieres,|A o B?",
+  "A": "Abrir la puerta",
+  "B": "Quedarme en el sofá",
   "pie": "",
-  "voz": "¿A, o be?"
+  "quien": "hija",
+  "voz": "¿Qué prefieres? ¿A, o be?",
+  "seg": 2.8,
+  "tras": 0.45
  },
  "lineas": [
   {
@@ -597,5 +598,9 @@
     ]
    }
   }
- ]
+ ],
+ "musica": {
+  "estilo": "piano",
+  "semilla": 21
+ }
 }

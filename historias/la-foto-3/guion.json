@@ -2,7 +2,7 @@
  "id": "la-foto-3",
  "titulo": "40 fotos de camas en mi móvil. Todas a las 3:10 | Parte 3",
  "descripcion": "Abre la galería para demostrar que vive allí. Hay cuarenta fotos y ninguna es suya. Final de la historia. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
- "comentario": "¿Quién mandó la primera foto? A: la mujer del armario. B: él mismo.",
+ "comentario": "¿Qué prefieres, A o B? A: levantarme a cerrar con llave. B: taparme y no mirar.",
  "giro": "Él duerme en casas ajenas; la última foto es de tu puerta",
  "etiquetas": [
   "terror",
@@ -30,13 +30,14 @@
   "brillo": 1.5
  },
  "fin": {
-  "seg": 3.2,
-  "tras": 0.5,
-  "pregunta": "¿Quién mandó la primera foto?",
-  "A": "La mujer del armario",
-  "B": "Él mismo",
-  "pie": "Y cierra con llave",
-  "voz": "¿A, o be?"
+  "pregunta": "¿Qué prefieres,|A o B?",
+  "A": "Levantarme a cerrar con llave",
+  "B": "Taparme y no mirar",
+  "pie": "",
+  "quien": "chico",
+  "voz": "¿Qué prefieres? ¿A, o be?",
+  "seg": 2.8,
+  "tras": 0.45
  },
  "lineas": [
   {
@@ -551,5 +552,9 @@
     ]
    ]
   }
- ]
+ ],
+ "musica": {
+  "estilo": "caja",
+  "semilla": 5
+ }
 }

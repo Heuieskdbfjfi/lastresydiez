@@ -2,7 +2,7 @@
  "id": "turno-de-noche-1",
  "titulo": "En la cámara seis hay alguien sentado. La sala está vacía | Parte 1",
  "descripcion": "Vigilante de noche, seis cámaras y un edificio vacío. En la número seis hay alguien. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
- "comentario": "¿Te giras? A: sí. B: ni loco.",
+ "comentario": "¿Qué prefieres, A o B? A: girarme y mirar. B: no mover ni un dedo.",
  "giro": "La cámara seis lo graba a él",
  "etiquetas": [
   "terror",
@@ -35,13 +35,14 @@
   "brillo": 1.0
  },
  "fin": {
-  "seg": 3.2,
-  "tras": 0.5,
-  "pregunta": "¿Te giras?",
-  "A": "Sí, necesito verlo",
-  "B": "Ni loco",
+  "pregunta": "¿Qué prefieres,|A o B?",
+  "A": "Girarme y mirar",
+  "B": "No mover ni un dedo",
   "pie": "Mañana, la parte 2",
-  "voz": "¿A, o be?"
+  "quien": "guardia",
+  "voz": "¿Qué prefieres? ¿A, o be?",
+  "seg": 2.8,
+  "tras": 0.45
  },
  "lineas": [
   {
@@ -531,5 +532,9 @@
     ]
    ]
   }
- ]
+ ],
+ "musica": {
+  "estilo": "pulso",
+  "semilla": 11
+ }
 }

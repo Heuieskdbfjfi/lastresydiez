@@ -13,7 +13,9 @@ Ejemplos completos y probados: `historias/*/guion.json`. `kit/ejemplo_generar_gu
   - `not` nota: `nombre` título, `t` texto. `gal`, `ver`, `car` galería, foto y carpetas (textos fijos de «La foto»).
   - `cam` cámara de vigilancia a pantalla completa: `n` nombre, `img` ruta completa, `t` texto pequeño, `reloj` [h,m,s]. `muro`: seis cámaras, `c` lista de `{n,img,on}` (`on` = marco rojo).
 - `{"negro":1}` pantalla negra.
-- `fin`: `pregunta`, `A`, `B`, `pie` (texto pequeño), `voz` («¿A, o be?»), `seg` 3.2, `tras` (pausa antes).
+- `fin`: `pregunta` siempre «¿Qué prefieres,|A o B?» (la barra parte la línea), `A` y `B` (cortas, en infinitivo, que encajen con «prefieres»), `pie` (texto pequeño), `quien` (personaje que mira las opciones), `voz` «¿Qué prefieres? ¿A, o be?», `seg` 2.8, `tras` 0.45.
+- `musica`: `estilo` caja (caja de música), pulso (tensión grave) o piano; `semilla` (número distinto en cada vídeo: cambia la melodía); `volumen` 0.26. Es música propia (`kit/musica.py`), sin derechos de nadie.
+- `votada`: `{"letra":"B","texto":"Abrir el armario"}` pone tres segundos el cartel «La opción más votada fue». Solo con votos contados de verdad.
 - `nosub`: 1 quita el subtítulo de esa frase; `sub_y` en un plano cambia su altura.
 - `miniatura`: `dibujo` y `p` (o `img`), `lineas` (dos, muy cortas), `etiqueta`, `foco` [x,y,zoom], `brillo`.
 

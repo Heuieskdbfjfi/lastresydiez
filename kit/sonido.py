@@ -33,7 +33,7 @@ def latido(a,b,g0=.2,g1=.42,bpm=62):
         g=g0+(g1-g0)*(t-a)/(b-a)
         for o,q in((0,1),(.24,.65)):x=tt(.22);add("F",np.sin(2*np.pi*np.cumsum(58*np.exp(-x*5))/sr)*np.exp(-x*17),t+o,g*q)
         bpm=min(104,bpm*1.028);t+=60/bpm
-def termina(X,T,OP,corte=None,pts=((0,.7),(1,1.3)),out="mix.wav"):
+def termina(X,T,OP,corte=None,pts=((0,.7),(1,1.3)),out="mix.wav",mus=None,gm=.17):
     for k,x in X.items():
         a=T[k][0]
         if k in OP:
@@ -42,4 +42,8 @@ def termina(X,T,OP,corte=None,pts=((0,.7),(1,1.3)),out="mix.wav"):
             y=hp(x,70);y=y+.35*lp(y,220);y/=np.abs(y).max();y=np.tanh(y*1.5)*.5;add("V",wet(y,.045)[:len(y)+sr],a)
     x=np.arange(N)/sr;dr=sum(S.sawtooth(2*np.pi*f*x+p)*(.6+.4*np.sin(2*np.pi*r*x+p)) for f,p,r in((41.2,0,.07),(41.5,1,.05),(61.9,2,.09),(82.7,3,.04),(87.3,1.5,.06)));dr=lp(dr,190);dr/=np.abs(dr).max();ai=lp(hp(rng.standard_normal(N),90),700);ai/=np.abs(ai).max();cut=np.ones(N)
     if corte:cut[int(corte*sr):]=.05
-    iv=np.interp(x/x[-1],[p[0] for p in pts],[p[1] for p in pts]);B=(dr*.13*iv+ai*.05)*cut;f=int(.08*sr);B[:f]*=np.linspace(0,1,f);Y=V+F*.62+B;Y[-2400:]*=np.linspace(1,0,2400);sf.write(out,np.tanh(Y*1.05),sr)
+    iv=np.interp(x/x[-1],[p[0] for p in pts],[p[1] for p in pts]);B=(dr*.13*iv+ai*.05)*cut;f=int(.08*sr);B[:f]*=np.linspace(0,1,f);
+    if mus is not None:
+        m=np.zeros(N);m[:min(N,len(mus))]=mus[:N];e=lp(np.abs(V),4,2);e=np.clip(e/(e.max()+1e-9)*2.2,0,1);Mu=m*gm*(1-.45*e)
+    else:Mu=0
+    Y=V+F*.62+B+Mu;Y[-2400:]*=np.linspace(1,0,2400);sf.write(out,np.tanh(Y*1.05),sr)

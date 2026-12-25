@@ -234,24 +234,48 @@ def escena(n,p,t,cam=(540,960,1),luz=1,vig=None,tl=None):
         if int(t*1.6)%2:l.circ(640,180,16,ROJO,0)
         a=np.frombuffer(s.get_data(),np.uint8).reshape(H,W,4)[...,:3].copy()
     return a
-def final(t,preg,A,B,pie=""):
+def final(t,preg,A,B,pie="",quien="chico",fondo=None):
+    """pregunta final: sobre la última escena desenfocada, con el personaje mirando las dos opciones"""
     import cv2
-    s=C.ImageSurface(C.FORMAT_RGB24,W,H);c=C.Context(s);c.set_source_rgb(*INK);c.paint();l=L(c,t);l.luz(540,700,1000,(.3,.45,.8),.30)
+    if fondo is not None:
+        u=ease(t/.35);f=cv2.resize(cv2.GaussianBlur(cv2.resize(fondo,(W//4,H//4),interpolation=cv2.INTER_AREA),(0,0),9),(W,H));f=cv2.addWeighted(fondo,1-u,cv2.convertScaleAbs(f,alpha=.42),u,0)
+    else:f=np.zeros((H,W,3),np.uint8);f[:]=(19,11,9)
+    buf=bytearray(np.dstack([f,np.full((H,W),255,np.uint8)]).tobytes());s=C.ImageSurface.create_for_data(buf,C.FORMAT_RGB24,W,H,W*4);c=C.Context(s);l=L(c,t)
     def lin(tx,z,an):
         c.select_font_face("Montserrat",0,1);c.set_font_size(z);o=[];q=""
         for w in tx.split():
             if c.text_extents((q+" "+w).strip())[2]>an and q:o.append(q);q=w
             else:q=(q+" "+w).strip()
         return o+[q]
-    Lp=lin(preg,86,900);y=520-50*(len(Lp)-1)
-    for q in Lp:l.txt(540,y,q,86,(1,1,1),centro=True);y+=104
-    y0=y+10
-    for i,(k,tx,col) in enumerate((("A",A,ROJO),("B",B,(.93,.91,.86)))):
-        u=ease((t-.15-.3*i)/.25)
-        if u<=0:continue
-        M=lin(tx,54,620);h=max(170,70+66*len(M));x=80+(1-u)*200;l.red(x,y0,920,h,40,(.11,.14,.22),8,col,al=u);l.circ(x+100,y0+h/2,58,col,0,al=u);l.txt(x+100,y0+h/2+28,k,80,INK,centro=True,al=u)
-        for j,q in enumerate(M):l.txt(x+195,y0+h/2+18+66*(j-(len(M)-1)/2),q,54,(1,1,1),al=u)
-        y0+=h+36
-    l.txt(540,y0+70,"Comenta A o B",56,CAL,centro=True)
-    if pie:l.txt(540,y0+150,pie,46,(.62,.70,.85),centro=True)
+    def salto(x):x=min(1,max(0,x));return 1+2.2*(x-1)**3+1.2*(x-1)**2   # entra con un pequeño rebote
+    y0=360
+    if t>.1:
+        Lp=[z for p_ in preg.split('|') for z in lin(p_,104,900)];u=ease((t-.1)/.3);y=y0+(1-u)*40
+        for q in Lp:
+            for dx,dy in((0,7),(4,4),(-4,4)):l.txt(540+dx,y+dy,q,104,(0,0,0),centro=True,al=.7*u)
+            l.txt(540,y,q,104,(1,1,1),centro=True,al=u);y+=112
+        y0+=112*len(Lp)-40
+    for i,(k,tx,col) in enumerate((("A",A,ROJO),("B",B,(.96,.80,.42)))):
+        x=(t-.55-.35*i)/.4;M=lin(tx,58,640);h=max(176,76+70*len(M))
+        if x>0:
+            z=salto(x)*(1+.012*math.sin(t*4+i*2));c.save();c.translate(540,y0+h/2);c.scale(z,z);c.translate(-540,-y0-h/2)
+            l.red(74,y0,932,h,52,(.10,.13,.21),0);l.red(74,y0,932,h,52,None,10,col);l.circ(178,y0+h/2,62,col,0);l.txt(178,y0+h/2+30,k,86,INK,centro=True)
+            for j,q in enumerate(M):l.txt(276,y0+h/2+20+70*(j-(len(M)-1)/2),q,58,(1,1,1))
+            c.restore()
+        y0+=h+34
+    if t>1.4:l.txt(540,y0+52,"Te leo en los comentarios",50,CAL,centro=True,al=ease((t-1.4)/.3))
+    if pie and t>1.7:l.txt(540,y0+120,pie,44,(.80,.86,.97),centro=True,al=ease((t-1.7)/.3))
+    u=ease((t-.3)/.45)
+    if u>0:
+        yy=1500+(1-u)*520;mx=-.9 if (t%1.8)<.9 else .9;rp=dict(mujer=(.86,.84,.90),hija=(.80,.25,.22),madre=(.35,.42,.58),guardia=(.16,.24,.42),chico=(.70,.45,.20),otro=(0,0,.01)).get(quien,(.7,.45,.2))
+        l.pts([(330,2050),(360,yy+190),(470,yy+140),(610,yy+140),(720,yy+190),(750,2050)],13,INK,True,rp);l.pts([(540,yy+80),(540,yy+150)],62,INK);l.pts([(540,yy+80),(540,yy+150)],44,PIEL if quien!="otro" else (0,0,.01));cara(l,540,yy,125,quien,"normal",(mx,-.7))
     return np.frombuffer(s.get_data(),np.uint8).reshape(H,W,4)[...,:3].copy()
+def votada(fr,t,letra,texto):
+    """cartel de los primeros segundos: «La opción más votada fue...». Solo con votos reales contados."""
+    u=ease(t/.25)*ease((3.0-t)/.3)
+    if u<=0:return fr
+    buf=bytearray(np.dstack([fr,np.full((H,W),255,np.uint8)]).tobytes());s=C.ImageSurface.create_for_data(buf,C.FORMAT_RGB24,W,H,W*4);c=C.Context(s);l=L(c,t);col=ROJO if letra=="A" else (.96,.80,.42)
+    c.translate(0,-60*(1-u));l.red(74,250,932,230,52,(.10,.13,.21),0,al=.95*u);l.red(74,250,932,230,52,None,10,col,al=u);l.circ(186,365,68,col,0,al=u);l.txt(186,398,letra,94,INK,centro=True,al=u);l.txt(290,335,"La opción más votada fue",42,CAL,al=u)
+    c.select_font_face("Montserrat",0,1);z=58;c.set_font_size(z)
+    while c.text_extents(texto)[2]>680:z-=2;c.set_font_size(z)
+    l.txt(290,415,texto,z,(1,1,1),al=u);return np.frombuffer(s.get_data(),np.uint8).reshape(H,W,4)[...,:3].copy()

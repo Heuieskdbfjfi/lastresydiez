@@ -2,7 +2,7 @@
  "id": "turno-de-noche-2",
  "titulo": "La cámara me grababa por la espalda. Detrás solo hay pared | Parte 2",
  "descripcion": "La cámara seis lo está grabando a él. Y su compañero sabe algo que no debería saber. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
- "comentario": "¿Confías en Marcos? A: sí, quiere ayudarle. B: no, es él.",
+ "comentario": "¿Qué prefieres, A o B? A: fiarme de Marcos. B: colgarle el teléfono.",
  "giro": "El compañero lo ve desde una cámara siete",
  "etiquetas": [
   "terror",
@@ -35,13 +35,14 @@
   "brillo": 1.0
  },
  "fin": {
-  "seg": 3.2,
-  "tras": 0.5,
-  "pregunta": "¿Te fías de Marcos?",
-  "A": "Sí, quiere ayudarle",
-  "B": "No, él sabe demasiado",
+  "pregunta": "¿Qué prefieres,|A o B?",
+  "A": "Fiarme de Marcos",
+  "B": "Colgarle el teléfono",
   "pie": "Mañana, el final",
-  "voz": "¿A, o be?"
+  "quien": "guardia",
+  "voz": "¿Qué prefieres? ¿A, o be?",
+  "seg": 2.8,
+  "tras": 0.45
  },
  "lineas": [
   {
@@ -402,5 +403,9 @@
     ]
    ]
   }
- ]
+ ],
+ "musica": {
+  "estilo": "pulso",
+  "semilla": 12
+ }
 }

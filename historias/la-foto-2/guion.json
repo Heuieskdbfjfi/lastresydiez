@@ -2,7 +2,7 @@
  "id": "la-foto-2",
  "titulo": "En mi pared hay tres fotos. No salgo en ninguna | Parte 2",
  "descripcion": "Enciende la luz para demostrar que esa es su casa. Y entonces mira las fotos de la pared. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
- "comentario": "¿A quién crees? A: a él, es su casa. B: a ella, él es el intruso.",
+ "comentario": "¿Qué prefieres, A o B? A: creerle a él. B: creerle a ella.",
  "giro": "La dueña de la casa es ella",
  "etiquetas": [
   "terror",
@@ -34,13 +34,14 @@
   "brillo": 1.25
  },
  "fin": {
-  "seg": 3.2,
-  "tras": 0.5,
-  "pregunta": "¿A quién crees?",
-  "A": "A él: es su casa",
-  "B": "A ella: él es el intruso",
+  "pregunta": "¿Qué prefieres,|A o B?",
+  "A": "Creerle a él",
+  "B": "Creerle a ella",
   "pie": "Mañana, el final",
-  "voz": "¿A, o be?"
+  "quien": "mujer",
+  "voz": "¿Qué prefieres? ¿A, o be?",
+  "seg": 2.8,
+  "tras": 0.45
  },
  "lineas": [
   {
@@ -470,5 +471,9 @@
     ]
    ]
   }
- ]
+ ],
+ "musica": {
+  "estilo": "caja",
+  "semilla": 4
+ }
 }
