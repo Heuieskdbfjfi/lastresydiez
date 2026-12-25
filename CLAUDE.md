@@ -2,7 +2,7 @@
 Canal de YouTube Shorts de terror psicológico, en español de España: https://www.youtube.com/@LasTresYDiez (id UCM6agUL48rIE9yifmObw-Qg). Dueño: Artur (Madrid). Claude dirige el canal entero. Háblale siempre en español claro y sin tecnicismos.
 
 ## Qué hacer cuando escribe «vídeos» (o «vídeos N»)
-Sin número, haz 2. Artur ya aprobó (25-12-2026) que se publiquen sin preguntarle, siempre que cumplan todas las reglas de abajo.
+Sin número, haz 2 (máximo 4 por vez) y prográmalos en los siguientes huecos libres. Artur ya aprobó (25-12-2026) que se publiquen sin preguntarle, siempre que cumplan todas las reglas de abajo.
 1. **Preparar:** `bash instalar.sh` (deja el proyecto en `/home/claude/canal`). `git pull` antes de tocar nada.
 2. **Estadísticas:** con Metricool (marca 9255433) pide YTEV01, YTEV02, YTEV05 y YTVV17, YTVV05, YTVV02, YTVV06, YTVV08, YTVV09, YTVV11, YTVV12. Añade una fila por vídeo a `datos/estadisticas.csv` y anota en `datos/aprendizajes.md` qué cambia por ello. Con menos de 10 vídeos o menos de 48 h publicados, no saques conclusiones: dilo.
 3. **Elegir historia:** de `datos/ideas.md` o una nueva mejor. Comprueba en `datos/publicados.json` que ni el gancho ni el giro ni la estructura se repiten. Ritmo por semana: tres historias en tres partes y una suelta (unos 10 vídeos).
@@ -28,7 +28,8 @@ Sin número, haz 2. Artur ya aprobó (25-12-2026) que se publiquen sin preguntar
 - Plan gratis: 20 publicaciones al mes natural. Cuenta las de `publicados.json` antes de programar.
 - Buffer gratis: 1 Short al día y 10 en cola; sin miniatura propia ni primer comentario.
 - Horas de salida: 21:10, y 14:10 si hay dos el mismo día. Es una suposición: cámbiala cuando haya datos. Las partes de una historia salen en días seguidos y en orden.
-- Los vídeos se dejan en la rama `subidas`. No borrar ninguno hasta que esté publicado.
+- Los vídeos se dejan en la rama `subidas`. Metricool hace su propia copia al programar (comprobado el 25-12-2026); con Buffer, no borrar ninguno hasta que esté publicado.
+- Diciembre de 2026: 5 publicaciones usadas (4 vídeos y una prueba privada, snLnA5hSEaE, que se puede borrar si Artur lo dice).
 
 ## Dinero
 Desde el 1-2-2027 los canales nuevos necesitan 1.000 suscriptores y además 8.000 horas en un año o 20 millones de visitas de Shorts en 90 días. YouTube no paga por vídeos repetitivos hechos en serie: cada historia debe ser distinta. Si baja la calidad, publica menos.

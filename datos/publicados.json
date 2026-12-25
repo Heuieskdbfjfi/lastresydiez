@@ -10,9 +10,9 @@
    "historiasdeterror",
    "suspense"
   ],
-  "estado": "pendiente",
-  "fecha": null,
-  "via": null,
+  "estado": "programado",
+  "fecha": "2026-12-26 21:10",
+  "via": "Metricool",
   "enlace": null
  },
  {
@@ -26,9 +26,9 @@
    "historiasdeterror",
    "suspense"
   ],
-  "estado": "pendiente",
-  "fecha": null,
-  "via": null,
+  "estado": "programado",
+  "fecha": "2026-12-27 21:10",
+  "via": "Metricool",
   "enlace": null
  },
  {
@@ -42,9 +42,9 @@
    "historiasdeterror",
    "suspense"
   ],
-  "estado": "pendiente",
-  "fecha": null,
-  "via": null,
+  "estado": "programado",
+  "fecha": "2026-12-28 21:10",
+  "via": "Metricool",
   "enlace": null
  },
  {
@@ -58,9 +58,9 @@
    "historiasdeterror",
    "suspense"
   ],
-  "estado": "pendiente",
-  "fecha": null,
-  "via": null,
+  "estado": "programado",
+  "fecha": "2026-12-29 21:10",
+  "via": "Metricool",
   "enlace": null
  }
 ]
