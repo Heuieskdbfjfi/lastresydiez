@@ -1,0 +1,45 @@
+"""Sonido del canal. from sonido import *; empieza(END); ...eventos...; termina(X,T,OP)"""
+import numpy as np,soundfile as sf,scipy.signal as S
+sr=48000;rng=np.random.default_rng(8);N=0;F=V=None
+def empieza(END):
+    global N,F,V;N=int(END*sr);F=np.zeros(N);V=np.zeros(N)
+def add(b,x,t,g=1):
+    b={"F":F,"V":V}.get(b,b) if isinstance(b,str) else b
+    i=int(t*sr)
+    if i<0 or i>=N:return
+    x=x[:N-i];b[i:i+len(x)]+=g*x
+tt=lambda d:np.arange(int(d*sr))/sr
+bp=lambda x,a,b,o=2:S.sosfilt(S.butter(o,[a,b],'band',fs=sr,output='sos'),x);lp=lambda x,f,o=4:S.sosfilt(S.butter(o,f,fs=sr,output='sos'),x);hp=lambda x,f:S.sosfilt(S.butter(2,f,'high',fs=sr,output='sos'),x)
+def rev(d,s=1):x=tt(d);return rng.standard_normal(len(x))*np.exp(-x*6.9/d)*s
+IR=lp(rev(2.2),3200)[:];IR/=np.sqrt(np.sum(IR**2));wet=lambda x,g:np.r_[x,np.zeros(len(IR)-1)]+g*S.fftconvolve(x,IR)
+def buzz(t,d=.42,g=.33):x=tt(d);y=(np.sign(np.sin(2*np.pi*158*x))*.5+np.sin(2*np.pi*79*x)+.4*rng.standard_normal(len(x)));add("F",lp(y,900)*np.minimum(1,x*50)*np.minimum(1,(d-x)*30),t,g)
+def msg(t,g=.16):
+    for i,f in enumerate((740,988)):x=tt(.5);add("F",wet(np.sin(2*np.pi*f*x)*np.exp(-x*13),.25)[:sr],t+i*.085,g)
+def tick(t,g=.10):x=tt(.03);add("F",bp(rng.standard_normal(len(x)),1500,5000)*np.exp(-x*190),t,g)
+def sub(t,g=.75,f0=62,d=2.2):x=tt(d);add("F",np.sin(2*np.pi*np.cumsum(f0*np.exp(-x*.7))/sr)*np.exp(-x*2.1)*np.minimum(1,x*90),t,g)
+def riser(t1,d=1.6,g=.2):x=tt(d);y=bp(rng.standard_normal(len(x)),180,1600);add("F",y*(x/d)**3,t1-d,g);y=sum(np.sin(2*np.pi*f*(1+.03*x/d)*x) for f in(311,329.6,466,494));add("F",y*(x/d)**3,t1-d,g*.13)
+def creak(t,d,g=.16):
+    x=tt(d);f=np.cumsum(np.interp(x,[0,d*.3,d*.7,d],[38,74,52,30])*(1+.25*lp(rng.standard_normal(len(x)),6)*8)/sr);p=(np.diff(np.floor(f),prepend=0)>0).astype(float);y=sum(bp(p,a,a*1.12)*w for a,w in((520,1),(890,.8),(1430,.6),(2300,.35)));y/=np.abs(y).max()+1e-9;add("F",wet(y*np.sin(np.pi*x/d)**.6,.35)[:len(x)+sr],t,g)
+def linea(a,b):add("F",bp(rng.standard_normal(int((b-a)*sr)),400,3000)*.007,a)
+def click(t,g=.35):x=tt(.05);add("F",hp(rng.standard_normal(len(x))*np.exp(-x*160),900)+np.sin(2*np.pi*210*x)*np.exp(-x*90)*.8,t,g)
+def llaves(t,g=.12):
+    for i in range(16):
+        f=rng.uniform(2300,6800);x=tt(.4);add("F",(np.sin(2*np.pi*f*x)+.5*np.sin(2*np.pi*f*1.51*x))*np.exp(-x*rng.uniform(14,34)),t+rng.uniform(0,.75),g*rng.uniform(.3,1))
+def golpes(t,g=.55):
+    for i in range(3):x=tt(.3);add("F",wet(np.sin(2*np.pi*np.cumsum(95*np.exp(-x*9))/sr)*np.exp(-x*22)+.25*lp(rng.standard_normal(len(x)),900)*np.exp(-x*60),.3)[:sr],t+i*.27,g)
+def latido(a,b,g0=.2,g1=.42,bpm=62):
+    t=a
+    while t<b:
+        g=g0+(g1-g0)*(t-a)/(b-a)
+        for o,q in((0,1),(.24,.65)):x=tt(.22);add("F",np.sin(2*np.pi*np.cumsum(58*np.exp(-x*5))/sr)*np.exp(-x*17),t+o,g*q)
+        bpm=min(104,bpm*1.028);t+=60/bpm
+def termina(X,T,OP,corte=None,pts=((0,.7),(1,1.3)),out="mix.wav"):
+    for k,x in X.items():
+        a=T[k][0]
+        if k in OP:
+            y=bp(x,330,3300,4);y=np.tanh(y/np.abs(y).max()*2.2)*.42;add("V",y,a)
+        else:
+            y=hp(x,70);y=y+.35*lp(y,220);y/=np.abs(y).max();y=np.tanh(y*1.5)*.5;add("V",wet(y,.045)[:len(y)+sr],a)
+    x=np.arange(N)/sr;dr=sum(S.sawtooth(2*np.pi*f*x+p)*(.6+.4*np.sin(2*np.pi*r*x+p)) for f,p,r in((41.2,0,.07),(41.5,1,.05),(61.9,2,.09),(82.7,3,.04),(87.3,1.5,.06)));dr=lp(dr,190);dr/=np.abs(dr).max();ai=lp(hp(rng.standard_normal(N),90),700);ai/=np.abs(ai).max();cut=np.ones(N)
+    if corte:cut[int(corte*sr):]=.05
+    iv=np.interp(x/x[-1],[p[0] for p in pts],[p[1] for p in pts]);B=(dr*.13*iv+ai*.05)*cut;f=int(.08*sr);B[:f]*=np.linspace(0,1,f);Y=V+F*.62+B;Y[-2400:]*=np.linspace(1,0,2400);sf.write(out,np.tanh(Y*1.05),sr)

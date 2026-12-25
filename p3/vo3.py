@@ -1,0 +1,4 @@
+import sys;sys.path.insert(0,"/home/claude/canal/kit")
+from voces import graba
+N,O=12,22
+graba([("a","Vivo solo. Y a las tres y diez de la madrugada, me llegó una foto.",N),("b","Era yo, durmiendo.",N),("c","Número desconocido. Escribí: ¿Quién eres?",N),("d","Tardó un rato en contestar.",N),("e","No enciendas la luz.",N),("f","Vivo en un sexto. Y la puerta estaba cerrada por dentro, con cadena.",N),("g","Entonces amplié la foto. Esas rayas negras no eran un filtro.",N),("h","Eran las puertas de mi armario.",N),("i","Y llamé a emergencias, muy bajito.",N),("j","Emergencias, dígame.",O),("k","Hay alguien en mi casa. Está en el armario.",N),("l2","Deme su dirección, por favor.",O),("m","Se la di. Y hubo un silencio muy largo.",N),("n","Señor, ya nos han llamado desde esa dirección, hace veinte minutos.",O),("o","Una mujer, escondida en su armario.",O),("p","Dice que un desconocido ha entrado en su casa. Y se ha dormido en su cama.",O)],"/home/claude/canal/p3/vo_12")

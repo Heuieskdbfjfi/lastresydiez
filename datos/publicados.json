@@ -1,0 +1,66 @@
+[
+ {
+  "id": "la-foto-1",
+  "titulo": "Vivo solo. ¿Quién ha hecho esta foto? | Parte 1",
+  "descripcion": "Un hombre que vive solo recibe a las 3:10 una foto de sí mismo durmiendo. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
+  "comentario": "Fíjate en el armario en el segundo 25. ¿La habías visto?",
+  "giro": "La mujer del armario dice que el intruso es él",
+  "etiquetas": [
+   "terror",
+   "historiasdeterror",
+   "suspense"
+  ],
+  "estado": "pendiente",
+  "fecha": null,
+  "via": null,
+  "enlace": null
+ },
+ {
+  "id": "la-foto-2",
+  "titulo": "En mi pared hay tres fotos. No salgo en ninguna | Parte 2",
+  "descripcion": "Enciende la luz para demostrar que esa es su casa. Y entonces mira las fotos de la pared. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
+  "comentario": "«Como la otra vez». ¿Qué crees que pasó la otra vez?",
+  "giro": "La dueña de la casa es ella",
+  "etiquetas": [
+   "terror",
+   "historiasdeterror",
+   "suspense"
+  ],
+  "estado": "pendiente",
+  "fecha": null,
+  "via": null,
+  "enlace": null
+ },
+ {
+  "id": "la-foto-3",
+  "titulo": "40 fotos de camas en mi móvil. Todas a las 3:10 | Parte 3",
+  "descripcion": "Abre la galería para demostrar que vive allí. Hay cuarenta fotos y ninguna es suya. Final de la historia. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
+  "comentario": "Queda una pregunta: ¿quién mandó la primera foto?",
+  "giro": "Él duerme en casas ajenas; la última foto es de tu puerta",
+  "etiquetas": [
+   "terror",
+   "historiasdeterror",
+   "suspense"
+  ],
+  "estado": "pendiente",
+  "fecha": null,
+  "via": null,
+  "enlace": null
+ },
+ {
+  "id": "la-nota-de-voz",
+  "titulo": "Mi madre me mandó un audio. Estaba sentada a mi lado",
+  "descripcion": "Un audio de su madre, que está sentada a su lado. Y alguien llama a la puerta con la misma voz. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
+  "comentario": "¿A cuál de las dos le abrirías? Te leo.",
+  "giro": "La madre de al lado y la de la puerta tienen la misma voz",
+  "etiquetas": [
+   "terror",
+   "historiasdeterror",
+   "suspense"
+  ],
+  "estado": "pendiente",
+  "fecha": null,
+  "via": null,
+  "enlace": null
+ }
+]

@@ -1,0 +1,422 @@
+{
+ "id": "la-nota-de-voz",
+ "titulo": "Mi madre me mandó un audio. Estaba sentada a mi lado",
+ "descripcion": "Un audio de su madre, que está sentada a su lado. Y alguien llama a la puerta con la misma voz. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
+ "etiquetas": [
+  "terror",
+  "historiasdeterror",
+  "suspense"
+ ],
+ "comentario": "¿A cuál de las dos le abrirías? Te leo.",
+ "voces": {
+  "N": 22,
+  "M": 24
+ },
+ "miniatura": {
+  "img": "p3/lit/sofa_mira.png",
+  "lineas": [
+   "¿ES MI",
+   "MADRE?"
+  ],
+  "etiqueta": "HISTORIA COMPLETA",
+  "foco": [
+   400,
+   1050,
+   1.4
+  ],
+  "brillo": 1.6
+ },
+ "fin": {
+  "texto": "¿A cuál le abrirías?",
+  "seg": 2.6,
+  "tras": 0.7
+ },
+ "lineas": [
+  {
+   "id": "a",
+   "voz": "N",
+   "texto": "Mi madre me mandó un audio. Mi madre estaba sentada a mi lado.",
+   "despues": 0.4,
+   "efectos": [
+    [
+     "mensaje",
+     0.05
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "movil": {
+       "v": "ch2",
+       "nombre": "Mamá",
+       "ck": "3:10",
+       "ms": [
+        {
+         "de": "ot",
+         "audio": "4:00",
+         "h": "3:10"
+        }
+       ]
+      },
+      "zoom": [
+       1.0,
+       1.06
+      ]
+     }
+    ],
+    [
+     1.85,
+     {
+      "img": "p3/lit/sofa.png",
+      "de": [
+       430,
+       1000,
+       1.3
+      ],
+      "a": [
+       400,
+       980,
+       1.6
+      ],
+      "luz": [
+       0.9,
+       0.8
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "b",
+   "voz": "N",
+   "texto": "Ella no había tocado el móvil en toda la noche.",
+   "despues": 0.5
+  },
+  {
+   "id": "c",
+   "voz": "N",
+   "texto": "Bajé el volumen. Y le di a escuchar.",
+   "despues": 0.6,
+   "efectos": [
+    [
+     "tecla",
+     1.9
+    ]
+   ],
+   "plano": {
+    "movil": {
+     "v": "ch2",
+     "nombre": "Mamá",
+     "ck": "3:11",
+     "ms": [
+      {
+       "de": "ot",
+       "audio": "4:00",
+       "h": "3:10"
+      }
+     ]
+    },
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "voz": "M",
+   "tel": true,
+   "texto": "Hija, soy yo. Estoy en el portal. No encuentro las llaves.",
+   "despues": 0.45,
+   "plano": {
+    "movil": {
+     "v": "ch2",
+     "nombre": "Mamá",
+     "ck": "3:11",
+     "ms": [
+      {
+       "de": "ot",
+       "audio": "4:00",
+       "h": "3:10",
+       "suena": [
+        0,
+        0,
+        0.4
+       ]
+      }
+     ]
+    },
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "voz": "M",
+   "tel": true,
+   "texto": "Ahora subo. Si hay alguien contigo, no le digas nada.",
+   "despues": 0.9,
+   "efectos": [
+    [
+     "golpe",
+     1.1
+    ]
+   ],
+   "plano": {
+    "movil": {
+     "v": "ch2",
+     "nombre": "Mamá",
+     "ck": "3:12",
+     "ms": [
+      {
+       "de": "ot",
+       "audio": "4:00",
+       "h": "3:10",
+       "suena": [
+        0,
+        0.4,
+        0.8
+       ]
+      }
+     ]
+    },
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "f",
+   "voz": "N",
+   "texto": "Me quedé mirando la pantalla. No me atreví a girarme.",
+   "despues": 0.9,
+   "efectos": [
+    [
+     "crujido",
+     3.2
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "movil": {
+       "v": "ch2",
+       "nombre": "Mamá",
+       "ck": "3:12",
+       "ms": [
+        {
+         "de": "ot",
+         "audio": "4:00",
+         "h": "3:10",
+         "p": 0.8
+        },
+        {
+         "de": "ot",
+         "esc": 1,
+         "en": 1.2
+        }
+       ]
+      },
+      "zoom": [
+       1.0,
+       1.06
+      ]
+     }
+    ],
+    [
+     2.0,
+     {
+      "img": "p3/lit/sofa.png",
+      "de": [
+       350,
+       930,
+       2.9
+      ],
+      "a": [
+       340,
+       940,
+       2.4
+      ],
+      "luz": [
+       0.22,
+       0.45
+      ],
+      "grano": 15
+     }
+    ]
+   ]
+  },
+  {
+   "id": "g",
+   "voz": "N",
+   "texto": "Entonces, llamaron a la puerta.",
+   "antes": 0.2,
+   "despues": 1.4,
+   "efectos": [
+    [
+     "golpes",
+     1.75
+    ]
+   ],
+   "plano": {
+    "img": "p3/puerta.png",
+    "de": [
+     540,
+     960,
+     1.1
+    ],
+    "a": [
+     600,
+     850,
+     1.45
+    ],
+    "mano": 2.2,
+    "grano": 11,
+    "tiembla": [
+     1.75,
+     2.02,
+     2.29
+    ]
+   }
+  },
+  {
+   "id": "h",
+   "voz": "N",
+   "texto": "Y mi madre, muy despacio, me agarró la mano.",
+   "despues": 0.7,
+   "plano": {
+    "img": "p3/lit/sofa.png",
+    "de": [
+     400,
+     1000,
+     1.45
+    ],
+    "a": [
+     350,
+     970,
+     2.0
+    ],
+    "luz": [
+     0.7,
+     0.55
+    ],
+    "grano": 11
+   }
+  },
+  {
+   "id": "i",
+   "voz": "M",
+   "color": true,
+   "texto": "No abras, hija. Esa no soy yo.",
+   "despues": 0.9,
+   "efectos": [
+    [
+     "susto",
+     0
+    ]
+   ],
+   "plano": {
+    "img": "p3/lit/sofa_mira.png",
+    "de": [
+     400,
+     980,
+     1.7
+    ],
+    "a": [
+     385,
+     960,
+     2.5
+    ],
+    "luz": [
+     0.9,
+     0.65
+    ],
+    "grano": 11
+   }
+  },
+  {
+   "id": "j",
+   "voz": "M",
+   "tel": true,
+   "texto": "Hija, ábreme. No estás sola ahí dentro.",
+   "despues": 0.9,
+   "efectos": [
+    [
+     "golpes",
+     -0.75
+    ]
+   ],
+   "plano": {
+    "img": "p3/puerta.png",
+    "de": [
+     600,
+     860,
+     1.5
+    ],
+    "a": [
+     640,
+     800,
+     2.2
+    ],
+    "mano": 2.4,
+    "grano": 12,
+    "tiembla": [
+     -0.75,
+     -0.48,
+     -0.21
+    ]
+   }
+  },
+  {
+   "id": "k",
+   "voz": "N",
+   "texto": "Las dos tenían la misma voz.",
+   "despues": 0.5,
+   "planos": [
+    [
+     0,
+     {
+      "img": "p3/puerta.png",
+      "de": [
+       640,
+       800,
+       2.2
+      ],
+      "a": [
+       640,
+       800,
+       2.4
+      ],
+      "grano": 12
+     }
+    ],
+    [
+     1.0,
+     {
+      "img": "p3/lit/sofa_mira.png",
+      "de": [
+       385,
+       960,
+       2.4
+      ],
+      "a": [
+       385,
+       950,
+       3.0
+      ],
+      "luz": [
+       0.7,
+       0.35
+      ],
+      "grano": 13
+     }
+    ]
+   ]
+  }
+ ]
+}
