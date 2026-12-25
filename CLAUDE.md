@@ -32,6 +32,8 @@ Artur escribe más o menos cada dos días, cuando quedan dos vídeos por salir. 
 - Gancho en los 2 primeros segundos, una sola idea, frases cortas, final con giro. Un detalle escondido que invite a repetir el vídeo.
 - Voces: solo 9, 11, 12 (hombre) y 22, 24 (mujer). Se eligen según la historia.
 - **Voces y animación fijas para siempre** (Artur, 25-12-2026: «me gustan muchísimo»). No cambiarlas sin que él lo pida.
+- **Vídeos de referencia** (Artur, 26-12-2026: «estos vídeos se toman como referencia de todo el canal»): `la-foto-1..3`, `turno-de-noche-1..3` y `la-nota-de-voz`, tal como están en `historias/`. Todo vídeo nuevo mantiene su nivel y su forma: voces, dibujo, ritmo, subtítulos, música de suspense, efectos de sonido y final. Antes de publicar, compáralo con ellos; si queda por debajo, no sale. Lo que cambia siempre es la historia, los escenarios y la melodía.
+- **Efectos de sonido:** siempre, en los momentos que lo pidan (puertas, pasos, móvil, golpes, silencios), sin tapar la voz.
 - **Estilo:** muñecos de palo dibujados, noche azul, un solo rojo (`kit/dibujo.py`). Nada de 3D realista: a Artur le parece cutre. Tampoco infantil: ojos muy abiertos, sonrisas raras, sombras.
 - **Final:** siempre «¿Qué prefieres, A o B?», dicho por el narrador, con dos opciones que den ganas de discutir, y las mismas opciones en el comentario.
 - **Música:** todos llevan música de suspense de fondo (`musica` del guion), distinta en cada historia y siempre por debajo de la voz.
