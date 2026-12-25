@@ -19,6 +19,7 @@ Sin número, haz los que falten para tener completos los dos días siguientes (n
 - Historias originales y de ficción. Nada de sangre, monstruos, menores en peligro, suicidio, personas reales, marcas ni personajes ajenos. No mencionar «Claude» ni «Anthropic».
 - Gancho en los 2 primeros segundos, una sola idea, frases cortas, final con giro. Un detalle escondido que invite a repetir el vídeo.
 - Voces: solo 9, 11, 12 (hombre) y 22, 24 (mujer). Se eligen según la historia.
+- **Voces y animación fijas para siempre** (Artur, 25-12-2026: «me gustan muchísimo»). No cambiarlas sin que él lo pida.
 - **Estilo:** muñecos de palo dibujados, noche azul, un solo rojo (`kit/dibujo.py`). Nada de 3D realista: a Artur le parece cutre. Tampoco infantil: ojos muy abiertos, sonrisas raras, sombras.
 - **Final:** siempre una pregunta con dos opciones, A y B, que den ganas de discutir (`fin` del guion), y las mismas opciones en el comentario.
 - Toda descripción acaba con: «Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.» (lo exige la licencia de las voces). Siempre marcar contenido generado por IA y no hecho para niños.
@@ -29,7 +30,7 @@ Sin número, haz los que falten para tener completos los dos días siguientes (n
 ## Publicar con Metricool
 `blogId` 9255433, zona Europe/Madrid. Campos: `text` = descripción + etiquetas con #, `firstCommentText` = comentario, `media` = [enlace del vídeo], `videoThumbnailUrl` = enlace de la miniatura, `providers` = [{"network":"youtube"}], `youtubeData` = {"title","type":"short","privacy":"public","tags","category":"ENTERTAINMENT","madeForKids":false,"isAiGeneratedContent":true}. Comprueba después con `getScheduledPosts`, y al día siguiente que se publicó de verdad.
 - Plan gratis: 20 publicaciones al mes natural. Cuenta las de `publicados.json` antes de programar.
-- Buffer gratis: 1 Short al día y 10 en cola; sin miniatura propia ni primer comentario. Aún no se ha probado una publicación con él: haz la primera en privado.
+- Buffer gratis: 1 Short al día y 10 en cola; sin miniatura propia ni primer comentario. Probado el 25-12-2026 con un vídeo privado («Prueba privada 2», se puede borrar si Artur lo dice).
 - Horas de salida: 14:10 y 21:10. Es una suposición: cámbiala cuando haya datos. Las partes de una historia salen en días seguidos y en orden.
 - Los vídeos se dejan en la rama `subidas`. Metricool hace su propia copia al programar (comprobado el 25-12-2026); con Buffer, no borrar ninguno hasta que esté publicado.
 - Diciembre de 2026: 8 publicaciones usadas en Metricool (7 vídeos y una prueba privada, snLnA5hSEaE, que se puede borrar si Artur lo dice).
