@@ -2,7 +2,7 @@
 Canal de YouTube Shorts de terror psicológico, en español de España: https://www.youtube.com/@LasTresYDiez (id UCM6agUL48rIE9yifmObw-Qg). Dueño: Artur (Madrid). Claude dirige el canal entero. Háblale siempre en español claro y sin tecnicismos.
 
 ## Qué hacer cuando escribe «vídeos», «haz vídeos» o «vídeos N»
-Sin número, haz los que falten para tener completos los dos días siguientes (normalmente 2 a 4); con número, esos, 6 como máximo por vez. Artur ya aprobó (25-12-2026) que se publiquen sin preguntarle, siempre que cumplan todas las reglas de abajo.
+Artur escribe más o menos cada dos días, cuando quedan dos vídeos por salir. Sin número, rellena los huecos libres y añade **dos días completos después del último vídeo programado** (normalmente 4 vídeos); con número, esos, 6 como máximo por vez. Dile siempre hasta qué día queda cubierto y cuándo conviene que vuelva a escribir. Artur ya aprobó (25-12-2026) que se publiquen sin preguntarle, siempre que cumplan todas las reglas de abajo.
 
 **Calendario fijo: dos vídeos al día, de dos historias distintas.** Una sale a las 14:10 y otra a las 21:10. Cada historia tiene tres partes en días seguidos; cuando una acaba, empieza otra al día siguiente en su hueco. De vez en cuando, una historia suelta entre medias. Nunca dos partes de la misma historia el mismo día.
 1. **Preparar:** `bash instalar.sh` (deja el proyecto en `/home/claude/canal`). `git pull` antes de tocar nada.
