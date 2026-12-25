@@ -1,0 +1,406 @@
+{
+ "id": "turno-de-noche-2",
+ "titulo": "La cámara me grababa por la espalda. Detrás solo hay pared | Parte 2",
+ "descripcion": "La cámara seis lo está grabando a él. Y su compañero sabe algo que no debería saber. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
+ "comentario": "¿Confías en Marcos? A: sí, quiere ayudarle. B: no, es él.",
+ "giro": "El compañero lo ve desde una cámara siete",
+ "etiquetas": [
+  "terror",
+  "historiasdeterror",
+  "suspense"
+ ],
+ "voces": {
+  "N": 11,
+  "M": 9
+ },
+ "miniatura": {
+  "dibujo": "control",
+  "p": {
+   "on": 6,
+   "otro": 1
+  },
+  "cam": {
+   "n": "CAM 6"
+  },
+  "lineas": [
+   "CUENTA",
+   "OTRA VEZ"
+  ],
+  "etiqueta": "PARTE 2",
+  "foco": [
+   620,
+   1000,
+   1.2
+  ],
+  "brillo": 1.0
+ },
+ "fin": {
+  "seg": 3.2,
+  "tras": 0.5,
+  "pregunta": "¿Te fías de Marcos?",
+  "A": "Sí, quiere ayudarle",
+  "B": "No, él sabe demasiado",
+  "pie": "Mañana, el final",
+  "voz": "¿A, o be?"
+ },
+ "lineas": [
+  {
+   "id": "a",
+   "voz": "N",
+   "texto": "La cámara seis me estaba grabando a mí. Por la espalda.",
+   "despues": 0.45,
+   "plano": {
+    "dibujo": "control",
+    "p": {
+     "on": 6
+    },
+    "de": [
+     540,
+     1050,
+     1.7
+    ],
+    "a": [
+     540,
+     960,
+     1.05
+    ],
+    "cam": {
+     "n": "CAM 6",
+     "t": "",
+     "reloj": [
+      3,
+      12,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "id": "b",
+   "voz": "N",
+   "texto": "Pero detrás de mí solo hay una pared.",
+   "despues": 0.5,
+   "plano": {
+    "dibujo": "primer",
+    "p": {
+     "quien": "guardia",
+     "expr": "susto",
+     "mx": [
+      [
+       0,
+       0
+      ],
+      [
+       1.4,
+       -0.9
+      ]
+     ],
+     "calida": 0
+    },
+    "de": [
+     540,
+     960,
+     1.0
+    ],
+    "a": [
+     540,
+     960,
+     1.07
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "voz": "M",
+   "texto": "No te gires. ¿Cuántas personas ves en la pantalla?",
+   "tel": true,
+   "despues": 0.4,
+   "plano": {
+    "movil": {
+     "v": "call",
+     "nombre": "Marcos",
+     "ck": "3:12",
+     "desde": 60
+    },
+    "zoom": [
+     1.0,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "voz": "N",
+   "texto": "Una. Estoy yo solo.",
+   "despues": 0.6,
+   "plano": {
+    "dibujo": "control",
+    "p": {
+     "on": 6
+    },
+    "de": [
+     540,
+     980,
+     1.15
+    ],
+    "a": [
+     540,
+     1000,
+     1.3
+    ],
+    "cam": {
+     "n": "CAM 6",
+     "t": "",
+     "reloj": [
+      3,
+      12,
+      10
+     ]
+    }
+   }
+  },
+  {
+   "id": "e",
+   "voz": "M",
+   "texto": "Cuenta otra vez.",
+   "tel": true,
+   "despues": 0.8,
+   "efectos": [
+    [
+     "click",
+     0.95
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "movil": {
+       "v": "call",
+       "nombre": "Marcos",
+       "ck": "3:13",
+       "desde": 70
+      },
+      "zoom": [
+       1.0,
+       1.08
+      ]
+     }
+    ],
+    [
+     0.95,
+     {
+      "negro": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "f",
+   "voz": "N",
+   "texto": "Ahora había dos.",
+   "despues": 0.9,
+   "efectos": [
+    [
+     "susto",
+     0.02
+    ]
+   ],
+   "plano": {
+    "dibujo": "control",
+    "p": {
+     "on": 6,
+     "otro": 1
+    },
+    "de": [
+     540,
+     960,
+     1.0
+    ],
+    "a": [
+     640,
+     960,
+     1.15
+    ],
+    "cam": {
+     "n": "CAM 6",
+     "t": "",
+     "reloj": [
+      3,
+      12,
+      20
+     ]
+    }
+   }
+  },
+  {
+   "id": "g",
+   "voz": "N",
+   "texto": "La segunda estaba de pie, justo detrás de mi silla.",
+   "despues": 0.6,
+   "efectos": [
+    [
+     "crujido",
+     1.8
+    ]
+   ],
+   "plano": {
+    "dibujo": "control",
+    "p": {
+     "on": 6,
+     "otro": 1
+    },
+    "de": [
+     640,
+     960,
+     1.15
+    ],
+    "a": [
+     760,
+     800,
+     1.7
+    ],
+    "cam": {
+     "n": "CAM 6",
+     "t": "",
+     "reloj": [
+      3,
+      12,
+      22
+     ]
+    }
+   }
+  },
+  {
+   "id": "h",
+   "voz": "N",
+   "texto": "Y entonces pensé una cosa. Marcos estaba en su casa.",
+   "despues": 0.5,
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "primer",
+      "p": {
+       "quien": "guardia",
+       "expr": "susto",
+       "mx": [
+        [
+         0,
+         0.7
+        ],
+        [
+         1.5,
+         0
+        ]
+       ],
+       "calida": 0
+      },
+      "de": [
+       540,
+       900,
+       1.05
+      ],
+      "a": [
+       540,
+       880,
+       1.2
+      ]
+     }
+    ],
+    [
+     1.8,
+     {
+      "movil": {
+       "v": "call",
+       "nombre": "Marcos",
+       "ck": "3:13",
+       "desde": 85
+      },
+      "zoom": [
+       1.0,
+       1.08
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "i",
+   "voz": "N",
+   "texto": "¿Cómo sabes que hay dos?",
+   "despues": 1.1,
+   "plano": {
+    "movil": {
+     "v": "call",
+     "nombre": "Marcos",
+     "ck": "3:13",
+     "desde": 88
+    },
+    "zoom": [
+     1.08,
+     1.15
+    ]
+   }
+  },
+  {
+   "id": "j",
+   "voz": "M",
+   "texto": "Porque yo te veo por la siete.",
+   "tel": true,
+   "despues": 0.9,
+   "efectos": [
+    [
+     "golpe",
+     1.25
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "movil": {
+       "v": "call",
+       "nombre": "Marcos",
+       "ck": "3:13",
+       "desde": 91
+      },
+      "zoom": [
+       1.15,
+       1.25
+      ]
+     }
+    ],
+    [
+     1.25,
+     {
+      "dibujo": "primer",
+      "p": {
+       "quien": "otro",
+       "sonrisa": [
+        [
+         0.2,
+         0
+        ],
+        [
+         1.4,
+         1
+        ]
+       ]
+      },
+      "de": [
+       540,
+       900,
+       1.0
+      ],
+      "a": [
+       540,
+       880,
+       1.25
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

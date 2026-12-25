@@ -1,0 +1,555 @@
+{
+ "id": "la-foto-3",
+ "titulo": "40 fotos de camas en mi móvil. Todas a las 3:10 | Parte 3",
+ "descripcion": "Abre la galería para demostrar que vive allí. Hay cuarenta fotos y ninguna es suya. Final de la historia. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
+ "comentario": "¿Quién mandó la primera foto? A: la mujer del armario. B: él mismo.",
+ "giro": "Él duerme en casas ajenas; la última foto es de tu puerta",
+ "etiquetas": [
+  "terror",
+  "historiasdeterror",
+  "suspense"
+ ],
+ "voces": {
+  "N": 12,
+  "O": 22,
+  "M": 24
+ },
+ "miniatura": {
+  "dibujo": "llaves",
+  "p": {},
+  "lineas": [
+   "40 LLAVES",
+   "Y NINGUNA MÍA"
+  ],
+  "etiqueta": "PARTE 3 · FINAL",
+  "foco": [
+   540,
+   900,
+   1.1
+  ],
+  "brillo": 1.5
+ },
+ "fin": {
+  "seg": 3.2,
+  "tras": 0.5,
+  "pregunta": "¿Quién mandó la primera foto?",
+  "A": "La mujer del armario",
+  "B": "Él mismo",
+  "pie": "Y cierra con llave",
+  "voz": "¿A, o be?"
+ },
+ "lineas": [
+  {
+   "id": "a",
+   "voz": "N",
+   "texto": "La mujer de mi armario me tenía miedo a mí.",
+   "despues": 0.35,
+   "plano": {
+    "dibujo": "primer",
+    "p": {
+     "quien": "mujer",
+     "expr": "susto",
+     "mx": [
+      [
+       0,
+       0
+      ],
+      [
+       1.5,
+       -0.4
+      ]
+     ]
+    },
+    "de": [
+     540,
+     880,
+     1.35
+    ],
+    "a": [
+     540,
+     920,
+     1.0
+    ]
+   }
+  },
+  {
+   "id": "b",
+   "voz": "N",
+   "texto": "Le dije que podía enseñarle fotos de mi casa.",
+   "despues": 0.3,
+   "plano": {
+    "dibujo": "armario",
+    "p": {
+     "luz": 1,
+     "abre": 1,
+     "mira": -0.6
+    },
+    "de": [
+     640,
+     850,
+     1.1
+    ],
+    "a": [
+     700,
+     820,
+     1.4
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "voz": "N",
+   "texto": "Abrí la galería del móvil.",
+   "despues": 0.5,
+   "plano": {
+    "movil": {
+     "v": "gal",
+     "hasta": 0
+    },
+    "zoom": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "voz": "N",
+   "texto": "Había cuarenta fotos. Todas eran de camas.",
+   "despues": 0.45,
+   "plano": {
+    "movil": {
+     "v": "gal",
+     "hasta": 2300
+    },
+    "zoom": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "voz": "N",
+   "texto": "Y en todas había alguien durmiendo.",
+   "despues": 0.7,
+   "efectos": [
+    [
+     "tecla",
+     0
+    ],
+    [
+     "tecla",
+     0.5
+    ],
+    [
+     "tecla",
+     1.1
+    ],
+    [
+     "tecla",
+     1.7
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "movil": {
+       "v": "ver",
+       "f": "/home/claude/canal/img/cama1.png",
+       "h": "3:10",
+       "d": "Ayer"
+      },
+      "zoom": [
+       1.0,
+       1.1
+      ]
+     }
+    ],
+    [
+     0.6,
+     {
+      "movil": {
+       "v": "ver",
+       "f": "/home/claude/canal/img/cama4.png",
+       "h": "3:10",
+       "d": "18 de diciembre"
+      },
+      "zoom": [
+       1.0,
+       1.1
+      ]
+     }
+    ],
+    [
+     1.2,
+     {
+      "movil": {
+       "v": "ver",
+       "f": "/home/claude/canal/img/cama2.png",
+       "h": "3:10",
+       "d": "2 de diciembre"
+      },
+      "zoom": [
+       1.0,
+       1.1
+      ]
+     }
+    ],
+    [
+     1.8,
+     {
+      "movil": {
+       "v": "ver",
+       "f": "/home/claude/canal/img/cama5.png",
+       "h": "3:10",
+       "d": "6 de octubre"
+      },
+      "zoom": [
+       1.0,
+       1.1
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "f",
+   "voz": "N",
+   "texto": "Me fijé en la hora de cada foto.",
+   "despues": 0.35,
+   "plano": {
+    "movil": {
+     "v": "ver",
+     "f": "/home/claude/canal/img/cama0.png",
+     "h": "3:10",
+     "d": "14 de septiembre"
+    },
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "g",
+   "voz": "N",
+   "texto": "Las tres y diez. Las tres y diez. Las tres y diez.",
+   "sub": "Las 3:10. Las 3:10. Las 3:10.",
+   "despues": 0.9,
+   "efectos": [
+    [
+     "golpe",
+     0
+    ],
+    [
+     "golpe",
+     1.25
+    ],
+    [
+     "golpe",
+     2.5
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "movil": {
+       "v": "ver",
+       "f": "/home/claude/canal/img/cama6.png",
+       "h": "3:10",
+       "d": "30 de julio"
+      },
+      "zoom": [
+       1.0,
+       1.03
+      ]
+     }
+    ],
+    [
+     1.25,
+     {
+      "movil": {
+       "v": "ver",
+       "f": "/home/claude/canal/img/cama3.png",
+       "h": "3:10",
+       "d": "9 de junio"
+      },
+      "zoom": [
+       1.03,
+       1.06
+      ]
+     }
+    ],
+    [
+     2.5,
+     {
+      "movil": {
+       "v": "ver",
+       "f": "/home/claude/canal/img/cama7.png",
+       "h": "3:10",
+       "d": "3 de mayo"
+      },
+      "zoom": [
+       1.06,
+       1.1
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "h",
+   "voz": "O",
+   "texto": "Señor, la policía está en la puerta. ¿Puede abrir?",
+   "tel": true,
+   "despues": 0.4,
+   "efectos": [
+    [
+     "golpes",
+     0
+    ]
+   ],
+   "plano": {
+    "dibujo": "puerta",
+    "p": {
+     "sombra": 1,
+     "golpes": [
+      0.1,
+      0.37,
+      0.64
+     ]
+    },
+    "de": [
+     540,
+     860,
+     1.0
+    ],
+    "a": [
+     620,
+     820,
+     1.4
+    ]
+   }
+  },
+  {
+   "id": "i",
+   "voz": "N",
+   "texto": "Metí la mano en el bolsillo, para buscar mis llaves.",
+   "despues": 0.35,
+   "efectos": [
+    [
+     "llaves",
+     2.2
+    ]
+   ],
+   "plano": {
+    "dibujo": "primer",
+    "p": {
+     "quien": "chico",
+     "expr": "normal",
+     "my": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    "de": [
+     540,
+     900,
+     1.0
+    ],
+    "a": [
+     540,
+     1000,
+     1.2
+    ]
+   }
+  },
+  {
+   "id": "j",
+   "voz": "N",
+   "texto": "Saqué cuarenta.",
+   "despues": 1.1,
+   "efectos": [
+    [
+     "llaves",
+     -0.1
+    ],
+    [
+     "llaves",
+     0.8
+    ],
+    [
+     "golpe",
+     -0.05
+    ]
+   ],
+   "plano": {
+    "dibujo": "llaves",
+    "p": {
+     "n": [
+      [
+       0,
+       3
+      ],
+      [
+       1.2,
+       40
+      ]
+     ]
+    },
+    "de": [
+     540,
+     830,
+     1.7
+    ],
+    "a": [
+     540,
+     860,
+     1.05
+    ]
+   }
+  },
+  {
+   "id": "k",
+   "voz": "N",
+   "texto": "Ninguna era de mi casa. Porque yo no tengo casa.",
+   "despues": 0.8,
+   "plano": {
+    "dibujo": "primer",
+    "p": {
+     "quien": "chico",
+     "expr": "fija",
+     "sonrisa": [
+      [
+       1.6,
+       0
+      ],
+      [
+       2.9,
+       0.55
+      ]
+     ]
+    },
+    "de": [
+     540,
+     900,
+     1.0
+    ],
+    "a": [
+     540,
+     870,
+     1.35
+    ]
+   }
+  },
+  {
+   "id": "l",
+   "voz": "N",
+   "texto": "En el móvil quedaba una carpeta sin abrir.",
+   "despues": 0.35,
+   "plano": {
+    "movil": {
+     "v": "car"
+    },
+    "zoom": [
+     1.0,
+     1.03
+    ]
+   }
+  },
+  {
+   "id": "m",
+   "voz": "N",
+   "texto": "Se llamaba: mañana.",
+   "despues": 0.9,
+   "efectos": [
+    [
+     "tecla",
+     0.9
+    ]
+   ],
+   "plano": {
+    "movil": {
+     "v": "car",
+     "on": true
+    },
+    "zoom": [
+     1.03,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "n",
+   "voz": "N",
+   "texto": "Dentro había una sola foto. Era tu puerta.",
+   "despues": 1.3,
+   "efectos": [
+    [
+     "susto",
+     1.9
+    ],
+    [
+     "crujido",
+     3.0
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "movil": {
+       "v": "ver",
+       "f": "/home/claude/canal/img/tupuerta.png",
+       "h": "3:10",
+       "d": "Mañana"
+      },
+      "zoom": [
+       1.0,
+       1.25
+      ]
+     }
+    ],
+    [
+     2.1,
+     {
+      "dibujo": "puerta",
+      "p": {
+       "cadena": 0,
+       "sombra": 1,
+       "pomo": [
+        [
+         0.8,
+         0
+        ],
+        [
+         1.8,
+         1
+        ]
+       ]
+      },
+      "de": [
+       560,
+       900,
+       1.1
+      ],
+      "a": [
+       700,
+       880,
+       1.6
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

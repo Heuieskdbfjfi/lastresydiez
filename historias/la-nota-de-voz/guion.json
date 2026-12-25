@@ -2,34 +2,44 @@
  "id": "la-nota-de-voz",
  "titulo": "Mi madre me mandó un audio. Estaba sentada a mi lado",
  "descripcion": "Un audio de su madre, que está sentada a su lado. Y alguien llama a la puerta con la misma voz. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
+ "comentario": "¿A quién le haces caso? A: abro la puerta. B: me quedo con mi madre en el sofá.",
+ "giro": "La madre del sofá y la de la puerta tienen la misma voz",
  "etiquetas": [
   "terror",
   "historiasdeterror",
   "suspense"
  ],
- "comentario": "¿A cuál de las dos le abrirías? Te leo.",
  "voces": {
   "N": 22,
   "M": 24
  },
  "miniatura": {
-  "img": "p3/lit/sofa_mira.png",
+  "dibujo": "primer",
+  "p": {
+   "quien": "madre",
+   "expr": "fija",
+   "sonrisa": 0.8
+  },
   "lineas": [
    "¿ES MI",
    "MADRE?"
   ],
   "etiqueta": "HISTORIA COMPLETA",
   "foco": [
-   400,
-   1050,
-   1.4
+   540,
+   1010,
+   1.0
   ],
-  "brillo": 1.6
+  "brillo": 1.3
  },
  "fin": {
-  "texto": "¿A cuál le abrirías?",
-  "seg": 2.6,
-  "tras": 0.7
+  "seg": 3.2,
+  "tras": 0.5,
+  "pregunta": "¿A quién le haces caso?",
+  "A": "Abro la puerta",
+  "B": "Me quedo con mi madre en el sofá",
+  "pie": "",
+  "voz": "¿A, o be?"
  },
  "lineas": [
   {
@@ -61,27 +71,24 @@
       },
       "zoom": [
        1.0,
-       1.06
+       1.05
       ]
      }
     ],
     [
      1.85,
      {
-      "img": "p3/lit/sofa.png",
+      "dibujo": "sofa",
+      "p": {},
       "de": [
-       430,
+       480,
        1000,
        1.3
       ],
       "a": [
-       400,
-       980,
-       1.6
-      ],
-      "luz": [
-       0.9,
-       0.8
+       560,
+       1000,
+       1.15
       ]
      }
     ]
@@ -91,17 +98,52 @@
    "id": "b",
    "voz": "N",
    "texto": "Ella no había tocado el móvil en toda la noche.",
-   "despues": 0.5
+   "despues": 0.5,
+   "plano": {
+    "dibujo": "sofa",
+    "p": {
+     "mira_h": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "baja_h": [
+      [
+       0,
+       0.6
+      ],
+      [
+       1,
+       0
+      ]
+     ]
+    },
+    "de": [
+     560,
+     1000,
+     1.15
+    ],
+    "a": [
+     690,
+     950,
+     1.7
+    ]
+   }
   },
   {
    "id": "c",
    "voz": "N",
    "texto": "Bajé el volumen. Y le di a escuchar.",
-   "despues": 0.6,
+   "despues": 0.5,
    "efectos": [
     [
      "tecla",
-     1.9
+     1.8
     ]
    ],
    "plano": {
@@ -119,85 +161,102 @@
     },
     "zoom": [
      1.0,
-     1.06
+     1.05
     ]
    }
   },
   {
    "id": "d",
    "voz": "M",
-   "tel": true,
    "texto": "Hija, soy yo. Estoy en el portal. No encuentro las llaves.",
+   "tel": true,
    "despues": 0.45,
-   "plano": {
-    "movil": {
-     "v": "ch2",
-     "nombre": "Mamá",
-     "ck": "3:11",
-     "ms": [
-      {
-       "de": "ot",
-       "audio": "4:00",
-       "h": "3:10",
-       "suena": [
-        0,
-        0,
-        0.4
+   "planos": [
+    [
+     0,
+     {
+      "movil": {
+       "v": "ch2",
+       "nombre": "Mamá",
+       "ck": "3:11",
+       "ms": [
+        {
+         "de": "ot",
+         "audio": "4:00",
+         "h": "3:10",
+         "suena": [
+          0,
+          0,
+          0.4
+         ]
+        }
        ]
-      }
-     ]
-    },
-    "zoom": [
-     1.0,
-     1.06
+      },
+      "zoom": [
+       1.0,
+       1.05
+      ]
+     }
+    ],
+    [
+     1.3,
+     {
+      "dibujo": "primer",
+      "p": {
+       "quien": "hija",
+       "expr": "susto",
+       "mx": 0
+      },
+      "de": [
+       540,
+       900,
+       1.0
+      ],
+      "a": [
+       540,
+       880,
+       1.1
+      ]
+     }
+    ],
+    [
+     2.8,
+     {
+      "movil": {
+       "v": "ch2",
+       "nombre": "Mamá",
+       "ck": "3:11",
+       "ms": [
+        {
+         "de": "ot",
+         "audio": "4:00",
+         "h": "3:10",
+         "suena": [
+          0,
+          0.4,
+          0.6
+         ]
+        }
+       ]
+      },
+      "zoom": [
+       1.0,
+       1.05
+      ]
+     }
     ]
-   }
+   ]
   },
   {
    "id": "e",
    "voz": "M",
-   "tel": true,
    "texto": "Ahora subo. Si hay alguien contigo, no le digas nada.",
-   "despues": 0.9,
+   "tel": true,
+   "despues": 0.8,
    "efectos": [
     [
      "golpe",
      1.1
-    ]
-   ],
-   "plano": {
-    "movil": {
-     "v": "ch2",
-     "nombre": "Mamá",
-     "ck": "3:12",
-     "ms": [
-      {
-       "de": "ot",
-       "audio": "4:00",
-       "h": "3:10",
-       "suena": [
-        0,
-        0.4,
-        0.8
-       ]
-      }
-     ]
-    },
-    "zoom": [
-     1.0,
-     1.06
-    ]
-   }
-  },
-  {
-   "id": "f",
-   "voz": "N",
-   "texto": "Me quedé mirando la pantalla. No me atreví a girarme.",
-   "despues": 0.9,
-   "efectos": [
-    [
-     "crujido",
-     3.2
     ]
    ],
    "planos": [
@@ -213,40 +272,124 @@
          "de": "ot",
          "audio": "4:00",
          "h": "3:10",
-         "p": 0.8
-        },
-        {
-         "de": "ot",
-         "esc": 1,
-         "en": 1.2
+         "suena": [
+          0,
+          0.6,
+          0.7
+         ]
         }
        ]
       },
       "zoom": [
        1.0,
-       1.06
+       1.05
       ]
      }
     ],
     [
-     2.0,
+     1.1,
      {
-      "img": "p3/lit/sofa.png",
+      "dibujo": "sofa",
+      "p": {
+       "expr_h": "susto",
+       "baja_h": 0.2,
+       "gira": [
+        [
+         0.8,
+         0
+        ],
+        [
+         2.0,
+         1
+        ]
+       ]
+      },
       "de": [
-       350,
-       930,
-       2.9
+       540,
+       1000,
+       1.05
       ],
       "a": [
+       640,
+       960,
+       1.4
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "f",
+   "voz": "N",
+   "texto": "Me quedé mirando la pantalla. No me atreví a girarme.",
+   "despues": 0.8,
+   "efectos": [
+    [
+     "crujido",
+     2.4
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "sofa",
+      "p": {
+       "expr_h": "susto",
+       "gira": 1,
+       "expr_m": "fija"
+      },
+      "de": [
        340,
-       940,
-       2.4
+       960,
+       1.9
       ],
-      "luz": [
-       0.22,
-       0.45
+      "a": [
+       380,
+       960,
+       1.7
+      ]
+     }
+    ],
+    [
+     1.8,
+     {
+      "dibujo": "sofa",
+      "p": {
+       "expr_h": "susto",
+       "gira": 1,
+       "expr_m": "fija",
+       "sonrisa": [
+        [
+         0.2,
+         0
+        ],
+        [
+         1.3,
+         0.8
+        ]
+       ],
+       "luz": [
+        [
+         0,
+         1
+        ],
+        [
+         1.2,
+         0.3
+        ]
+       ]
+      },
+      "de": [
+       690,
+       950,
+       2.0
       ],
-      "grano": 15
+      "a": [
+       690,
+       900,
+       2.6
+      ]
      }
     ]
    ]
@@ -255,32 +398,42 @@
    "id": "g",
    "voz": "N",
    "texto": "Entonces, llamaron a la puerta.",
-   "antes": 0.2,
-   "despues": 1.4,
+   "antes": 0.1,
+   "despues": 1.3,
    "efectos": [
     [
      "golpes",
-     1.75
+     1.65
     ]
    ],
    "plano": {
-    "img": "p3/puerta.png",
+    "dibujo": "puerta",
+    "p": {
+     "golpes": [
+      1.75,
+      2.02,
+      2.29
+     ],
+     "sombra": [
+      [
+       1.3,
+       0
+      ],
+      [
+       1.7,
+       1
+      ]
+     ]
+    },
     "de": [
      540,
-     960,
-     1.1
+     900,
+     1.0
     ],
     "a": [
-     600,
-     850,
-     1.45
-    ],
-    "mano": 2.2,
-    "grano": 11,
-    "tiembla": [
-     1.75,
-     2.02,
-     2.29
+     560,
+     880,
+     1.2
     ]
    }
   },
@@ -288,32 +441,42 @@
    "id": "h",
    "voz": "N",
    "texto": "Y mi madre, muy despacio, me agarró la mano.",
-   "despues": 0.7,
+   "despues": 0.6,
    "plano": {
-    "img": "p3/lit/sofa.png",
+    "dibujo": "sofa",
+    "p": {
+     "expr_h": "susto",
+     "gira": 1,
+     "expr_m": "fija",
+     "mano": [
+      [
+       0.6,
+       0
+      ],
+      [
+       2.2,
+       1
+      ]
+     ]
+    },
     "de": [
-     400,
-     1000,
-     1.45
+     540,
+     980,
+     1.15
     ],
     "a": [
-     350,
-     970,
-     2.0
-    ],
-    "luz": [
-     0.7,
-     0.55
-    ],
-    "grano": 11
+     480,
+     1000,
+     1.7
+    ]
    }
   },
   {
    "id": "i",
    "voz": "M",
-   "color": true,
    "texto": "No abras, hija. Esa no soy yo.",
-   "despues": 0.9,
+   "color": true,
+   "despues": 0.8,
    "efectos": [
     [
      "susto",
@@ -321,54 +484,83 @@
     ]
    ],
    "plano": {
-    "img": "p3/lit/sofa_mira.png",
+    "dibujo": "primer",
+    "p": {
+     "quien": "madre",
+     "expr": "fija",
+     "sonrisa": [
+      [
+       0.8,
+       0
+      ],
+      [
+       2.2,
+       0.75
+      ]
+     ],
+     "mx": -0.2
+    },
     "de": [
-     400,
-     980,
-     1.7
+     540,
+     920,
+     1.0
     ],
     "a": [
-     385,
-     960,
-     2.5
-    ],
-    "luz": [
-     0.9,
-     0.65
-    ],
-    "grano": 11
+     540,
+     880,
+     1.3
+    ]
    }
   },
   {
    "id": "j",
    "voz": "M",
-   "tel": true,
    "texto": "Hija, ábreme. No estás sola ahí dentro.",
-   "despues": 0.9,
+   "tel": true,
+   "despues": 0.8,
    "efectos": [
     [
      "golpes",
-     -0.75
+     -0.08
     ]
    ],
    "plano": {
-    "img": "p3/puerta.png",
+    "dibujo": "puerta",
+    "p": {
+     "golpes": [
+      0.02,
+      0.29,
+      0.56
+     ],
+     "sombra": 1,
+     "pomo": [
+      [
+       0.8,
+       0
+      ],
+      [
+       1.5,
+       1
+      ],
+      [
+       2.2,
+       0
+      ],
+      [
+       2.8,
+       1
+      ]
+     ]
+    },
     "de": [
-     600,
-     860,
-     1.5
+     560,
+     880,
+     1.1
     ],
     "a": [
-     640,
-     800,
-     2.2
-    ],
-    "mano": 2.4,
-    "grano": 12,
-    "tiembla": [
-     -0.75,
-     -0.48,
-     -0.21
+     700,
+     880,
+     1.6
     ]
    }
   },
@@ -377,46 +569,33 @@
    "voz": "N",
    "texto": "Las dos tenían la misma voz.",
    "despues": 0.5,
-   "planos": [
-    [
-     0,
-     {
-      "img": "p3/puerta.png",
-      "de": [
-       640,
-       800,
-       2.2
+   "plano": {
+    "dibujo": "primer",
+    "p": {
+     "quien": "hija",
+     "expr": "susto",
+     "mx": [
+      [
+       0,
+       -0.9
       ],
-      "a": [
-       640,
-       800,
-       2.4
-      ],
-      "grano": 12
-     }
+      [
+       0.9,
+       0.9
+      ]
+     ]
+    },
+    "de": [
+     540,
+     900,
+     1.0
     ],
-    [
-     1.0,
-     {
-      "img": "p3/lit/sofa_mira.png",
-      "de": [
-       385,
-       960,
-       2.4
-      ],
-      "a": [
-       385,
-       950,
-       3.0
-      ],
-      "luz": [
-       0.7,
-       0.35
-      ],
-      "grano": 13
-     }
+    "a": [
+     540,
+     880,
+     1.2
     ]
-   ]
+   }
   }
  ]
 }

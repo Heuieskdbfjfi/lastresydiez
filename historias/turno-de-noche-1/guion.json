@@ -1,0 +1,535 @@
+{
+ "id": "turno-de-noche-1",
+ "titulo": "En la cámara seis hay alguien sentado. La sala está vacía | Parte 1",
+ "descripcion": "Vigilante de noche, seis cámaras y un edificio vacío. En la número seis hay alguien. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
+ "comentario": "¿Te giras? A: sí. B: ni loco.",
+ "giro": "La cámara seis lo graba a él",
+ "etiquetas": [
+  "terror",
+  "historiasdeterror",
+  "suspense"
+ ],
+ "voces": {
+  "N": 11,
+  "M": 9
+ },
+ "miniatura": {
+  "dibujo": "control",
+  "p": {
+   "on": 6,
+   "mano": 1
+  },
+  "cam": {
+   "n": "CAM 6"
+  },
+  "lineas": [
+   "ESE DE AHÍ",
+   "SOY YO"
+  ],
+  "etiqueta": "PARTE 1",
+  "foco": [
+   560,
+   960,
+   1.25
+  ],
+  "brillo": 1.0
+ },
+ "fin": {
+  "seg": 3.2,
+  "tras": 0.5,
+  "pregunta": "¿Te giras?",
+  "A": "Sí, necesito verlo",
+  "B": "Ni loco",
+  "pie": "Mañana, la parte 2",
+  "voz": "¿A, o be?"
+ },
+ "lineas": [
+  {
+   "id": "a",
+   "voz": "N",
+   "texto": "En la cámara seis hay alguien sentado. Y esa sala lleva un año vacía.",
+   "despues": 0.4,
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "control",
+      "p": {},
+      "de": [
+       540,
+       1000,
+       1.5
+      ],
+      "a": [
+       540,
+       980,
+       1.25
+      ],
+      "cam": {
+       "n": "CAM 6",
+       "t": "SALA 6 · CERRADA",
+       "reloj": [
+        3,
+        10,
+        0
+       ]
+      }
+     }
+    ],
+    [
+     2.2,
+     {
+      "dibujo": "control",
+      "p": {
+       "on": 6
+      },
+      "de": [
+       540,
+       900,
+       1.1
+      ],
+      "a": [
+       840,
+       680,
+       1.8
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "b",
+   "voz": "N",
+   "texto": "Soy vigilante de noche. Seis cámaras, y un edificio entero para mí solo.",
+   "despues": 0.4,
+   "efectos": [
+    [
+     "click",
+     1.6
+    ],
+    [
+     "click",
+     2.5
+    ],
+    [
+     "click",
+     3.3
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "primer",
+      "p": {
+       "quien": "guardia",
+       "mx": [
+        [
+         0,
+         -0.6
+        ],
+        [
+         1.4,
+         0.6
+        ]
+       ],
+       "calida": 0
+      },
+      "de": [
+       540,
+       960,
+       1.0
+      ],
+      "a": [
+       540,
+       960,
+       1.07
+      ]
+     }
+    ],
+    [
+     1.7,
+     {
+      "dibujo": "pasillo",
+      "p": {
+       "var": 0
+      },
+      "de": [
+       540,
+       960,
+       1.0
+      ],
+      "a": [
+       540,
+       960,
+       1.07
+      ],
+      "cam": {
+       "n": "CAM 1",
+       "t": "PLANTA 1",
+       "reloj": [
+        3,
+        10,
+        0
+       ]
+      }
+     }
+    ],
+    [
+     2.6,
+     {
+      "dibujo": "pasillo",
+      "p": {
+       "var": 2
+      },
+      "de": [
+       540,
+       960,
+       1.0
+      ],
+      "a": [
+       540,
+       960,
+       1.07
+      ],
+      "cam": {
+       "n": "CAM 3",
+       "t": "PLANTA 3",
+       "reloj": [
+        3,
+        10,
+        0
+       ]
+      }
+     }
+    ],
+    [
+     3.4,
+     {
+      "dibujo": "pasillo",
+      "p": {
+       "var": 3,
+       "parpadea": 1
+      },
+      "de": [
+       540,
+       960,
+       1.0
+      ],
+      "a": [
+       540,
+       960,
+       1.07
+      ],
+      "cam": {
+       "n": "CAM 4",
+       "t": "GARAJE",
+       "reloj": [
+        3,
+        10,
+        0
+       ]
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "id": "c",
+   "voz": "N",
+   "texto": "Llamé a mi compañero.",
+   "despues": 1.0,
+   "efectos": [
+    [
+     "tono",
+     1.1
+    ]
+   ],
+   "plano": {
+    "movil": {
+     "v": "call",
+     "nombre": "Marcos",
+     "ck": "3:11",
+     "desde": 0
+    },
+    "zoom": [
+     1.0,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "voz": "M",
+   "texto": "¿La seis? Esa cámara la quitamos hace un año.",
+   "tel": true,
+   "despues": 0.7,
+   "efectos": [
+    [
+     "golpe",
+     1.0
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "movil": {
+       "v": "call",
+       "nombre": "Marcos",
+       "ck": "3:11",
+       "desde": 2
+      },
+      "zoom": [
+       1.0,
+       1.08
+      ]
+     }
+    ],
+    [
+     1.0,
+     {
+      "dibujo": "primer",
+      "p": {
+       "quien": "guardia",
+       "expr": "susto",
+       "calida": 0
+      },
+      "de": [
+       540,
+       900,
+       1.0
+      ],
+      "a": [
+       540,
+       870,
+       1.2
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "e",
+   "voz": "N",
+   "texto": "Volví a mirar. Estaba de espaldas, delante de unas pantallas.",
+   "despues": 0.6,
+   "plano": {
+    "dibujo": "control",
+    "p": {},
+    "de": [
+     540,
+     960,
+     1.05
+    ],
+    "a": [
+     540,
+     1000,
+     1.4
+    ],
+    "cam": {
+     "n": "CAM 6",
+     "t": "SALA 6 · CERRADA",
+     "reloj": [
+      3,
+      11,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "id": "f",
+   "voz": "N",
+   "texto": "Conté las pantallas. Seis. Como las mías.",
+   "despues": 0.6,
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "control",
+      "p": {},
+      "de": [
+       250,
+       440,
+       2.2
+      ],
+      "a": [
+       830,
+       680,
+       2.2
+      ],
+      "cam": {
+       "n": "CAM 6",
+       "t": "SALA 6 · CERRADA",
+       "reloj": [
+        3,
+        11,
+        5
+       ]
+      }
+     }
+    ],
+    [
+     1.9,
+     {
+      "dibujo": "control",
+      "p": {
+       "on": 6
+      },
+      "de": [
+       540,
+       650,
+       1.2
+      ],
+      "a": [
+       540,
+       700,
+       1.05
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "g",
+   "voz": "N",
+   "texto": "Levanté la mano, muy despacio.",
+   "despues": 0.7,
+   "plano": {
+    "dibujo": "control",
+    "p": {
+     "on": 6,
+     "mano": [
+      [
+       0.4,
+       0
+      ],
+      [
+       1.8,
+       1
+      ]
+     ]
+    },
+    "de": [
+     560,
+     950,
+     1.1
+    ],
+    "a": [
+     640,
+     850,
+     1.35
+    ]
+   }
+  },
+  {
+   "id": "h",
+   "voz": "N",
+   "texto": "Y en la cámara seis, alguien levantó la mano.",
+   "despues": 0.8,
+   "efectos": [
+    [
+     "susto",
+     0.6
+    ]
+   ],
+   "plano": {
+    "dibujo": "control",
+    "p": {
+     "on": 6,
+     "mano": [
+      [
+       0.6,
+       0
+      ],
+      [
+       1.9,
+       1
+      ]
+     ]
+    },
+    "de": [
+     560,
+     980,
+     1.15
+    ],
+    "a": [
+     600,
+     900,
+     1.5
+    ],
+    "cam": {
+     "n": "CAM 6",
+     "t": "SALA 6 · CERRADA",
+     "reloj": [
+      3,
+      11,
+      12
+     ]
+    }
+   }
+  },
+  {
+   "id": "i",
+   "voz": "M",
+   "texto": "Oye, hazme caso. No te gires.",
+   "tel": true,
+   "despues": 0.7,
+   "efectos": [
+    [
+     "crujido",
+     1.7
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "movil": {
+       "v": "call",
+       "nombre": "Marcos",
+       "ck": "3:12",
+       "desde": 40
+      },
+      "zoom": [
+       1.0,
+       1.08
+      ]
+     }
+    ],
+    [
+     1.1,
+     {
+      "dibujo": "primer",
+      "p": {
+       "quien": "guardia",
+       "expr": "susto",
+       "mx": [
+        [
+         0.2,
+         0
+        ],
+        [
+         1.2,
+         0.9
+        ]
+       ],
+       "calida": 0
+      },
+      "de": [
+       540,
+       880,
+       1.1
+      ],
+      "a": [
+       540,
+       860,
+       1.35
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

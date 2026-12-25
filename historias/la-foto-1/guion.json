@@ -1,0 +1,628 @@
+{
+ "id": "la-foto-1",
+ "titulo": "Vivo solo. ¿Quién ha hecho esta foto? | Parte 1",
+ "descripcion": "Un hombre que vive solo recibe a las 3:10 una foto de sí mismo durmiendo. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
+ "comentario": "¿Qué harías tú? A: salir corriendo de casa. B: abrir el armario. Y fíjate en el armario: ¿la viste antes que él?",
+ "giro": "La mujer del armario dice que el intruso es él",
+ "etiquetas": [
+  "terror",
+  "historiasdeterror",
+  "suspense"
+ ],
+ "voces": {
+  "N": 12,
+  "O": 22,
+  "M": 24
+ },
+ "miniatura": {
+  "dibujo": "armario",
+  "p": {
+   "ojos": 1
+  },
+  "lineas": [
+   "¿QUIÉN HA",
+   "HECHO ESTO?"
+  ],
+  "etiqueta": "PARTE 1",
+  "foco": [
+   620,
+   800,
+   1.25
+  ],
+  "brillo": 1.7
+ },
+ "fin": {
+  "seg": 3.2,
+  "tras": 0.5,
+  "pregunta": "¿Qué harías tú?",
+  "A": "Salgo corriendo de casa",
+  "B": "Abro el armario",
+  "pie": "Mañana, la parte 2",
+  "voz": "¿A, o be?"
+ },
+ "lineas": [
+  {
+   "id": "a",
+   "voz": "N",
+   "texto": "Vivo solo. Y a las tres y diez de la madrugada, me llegó una foto.",
+   "despues": 0.35,
+   "efectos": [
+    [
+     "mensaje",
+     1.9
+    ],
+    [
+     "vibra",
+     1.95
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "cama",
+      "p": {
+       "rendijas": 1
+      },
+      "de": [
+       400,
+       900,
+       1.5
+      ],
+      "a": [
+       400,
+       880,
+       1.7
+      ]
+     }
+    ],
+    [
+     1.3,
+     {
+      "movil": {
+       "v": "lock",
+       "nombre": "Número desconocido",
+       "h": "3:10",
+       "d": "domingo, 27 de diciembre",
+       "p": "📷 Foto",
+       "entra": 0.5
+      },
+      "zoom": [
+       1.0,
+       1.04
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "b",
+   "voz": "N",
+   "texto": "Era yo, durmiendo.",
+   "despues": 0.5,
+   "efectos": [
+    [
+     "golpe",
+     -0.05
+    ]
+   ],
+   "plano": {
+    "dibujo": "cama",
+    "p": {
+     "rendijas": 1
+    },
+    "de": [
+     540,
+     900,
+     1.05
+    ],
+    "a": [
+     420,
+     900,
+     1.6
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "voz": "N",
+   "texto": "Número desconocido. Escribí: ¿Quién eres?",
+   "despues": 0.4,
+   "efectos": [
+    [
+     "tecla",
+     2.2
+    ]
+   ],
+   "plano": {
+    "sub_y": 1440,
+    "movil": {
+     "v": "ch2",
+     "nombre": "Número desconocido",
+     "ck": "3:11",
+     "st": "en línea",
+     "ms": [
+      {
+       "de": "ot",
+       "img": "/home/claude/canal/img/foto.png",
+       "h": "3:10"
+      },
+      {
+       "de": "me",
+       "t": "¿Quién eres?",
+       "h": "3:11",
+       "en": 2.2
+      }
+     ]
+    },
+    "zoom": [
+     1.0,
+     1.03
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "voz": "N",
+   "texto": "Tardó un rato en contestar.",
+   "despues": 0.8,
+   "plano": {
+    "sub_y": 1440,
+    "movil": {
+     "v": "ch2",
+     "nombre": "Número desconocido",
+     "ck": "3:12",
+     "st": "escribiendo…",
+     "ms": [
+      {
+       "de": "ot",
+       "img": "/home/claude/canal/img/foto.png",
+       "h": "3:10"
+      },
+      {
+       "de": "me",
+       "t": "¿Quién eres?",
+       "h": "3:11"
+      },
+      {
+       "de": "ot",
+       "esc": 1,
+       "en": 0.5
+      }
+     ]
+    },
+    "zoom": [
+     1.0,
+     1.03
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "voz": "N",
+   "texto": "No enciendas la luz.",
+   "nosub": 1,
+   "despues": 0.7,
+   "efectos": [
+    [
+     "mensaje",
+     -0.1
+    ],
+    [
+     "golpe",
+     0
+    ]
+   ],
+   "plano": {
+    "sub_y": 1440,
+    "movil": {
+     "v": "ch2",
+     "nombre": "Número desconocido",
+     "ck": "3:12",
+     "st": "en línea",
+     "ms": [
+      {
+       "de": "ot",
+       "img": "/home/claude/canal/img/foto.png",
+       "h": "3:10"
+      },
+      {
+       "de": "me",
+       "t": "¿Quién eres?",
+       "h": "3:11"
+      },
+      {
+       "de": "ot",
+       "t": "No enciendas la luz.",
+       "h": "3:12"
+      }
+     ]
+    },
+    "zoom": [
+     1.02,
+     1.1
+    ]
+   }
+  },
+  {
+   "id": "f",
+   "voz": "N",
+   "texto": "Vivo en un sexto. Y la puerta estaba cerrada por dentro, con cadena.",
+   "despues": 0.4,
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "cama",
+      "p": {
+       "pose": "sentado",
+       "expr": "susto",
+       "mira": [
+        [
+         0,
+         -0.6
+        ],
+        [
+         1.5,
+         0.8
+        ]
+       ]
+      },
+      "de": [
+       520,
+       900,
+       1.25
+      ],
+      "a": [
+       520,
+       900,
+       1.3375000000000001
+      ]
+     }
+    ],
+    [
+     1.6,
+     {
+      "dibujo": "puerta",
+      "p": {},
+      "de": [
+       540,
+       850,
+       1.05
+      ],
+      "a": [
+       660,
+       800,
+       1.7
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "g",
+   "voz": "N",
+   "texto": "Entonces amplié la foto. Esas rayas negras no eran un filtro.",
+   "despues": 0.3,
+   "plano": {
+    "dibujo": "cama",
+    "p": {
+     "rendijas": 1
+    },
+    "de": [
+     540,
+     900,
+     1.0
+    ],
+    "a": [
+     400,
+     900,
+     2.6
+    ]
+   }
+  },
+  {
+   "id": "h",
+   "voz": "N",
+   "texto": "Eran las puertas de mi armario.",
+   "despues": 0.8,
+   "efectos": [
+    [
+     "susto",
+     0.1
+    ],
+    [
+     "crujido",
+     1.5
+    ]
+   ],
+   "plano": {
+    "dibujo": "armario",
+    "p": {
+     "ojos": [
+      [
+       0,
+       0
+      ],
+      [
+       1.5,
+       0
+      ],
+      [
+       1.8,
+       1
+      ]
+     ]
+    },
+    "de": [
+     540,
+     900,
+     1.0
+    ],
+    "a": [
+     700,
+     760,
+     1.5
+    ]
+   }
+  },
+  {
+   "id": "i",
+   "voz": "N",
+   "texto": "Y llamé a emergencias, muy bajito.",
+   "despues": 1.4,
+   "efectos": [
+    [
+     "tono",
+     2.3
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "cama",
+      "p": {
+       "pose": "sentado",
+       "expr": "susto",
+       "mira": 0.7
+      },
+      "de": [
+       520,
+       880,
+       1.3
+      ],
+      "a": [
+       520,
+       860,
+       1.5
+      ]
+     }
+    ],
+    [
+     1.7,
+     {
+      "movil": {
+       "v": "call",
+       "nombre": "Emergencias",
+       "ck": "3:14",
+       "desde": 0
+      },
+      "zoom": [
+       1.0,
+       1.08
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "j",
+   "voz": "O",
+   "texto": "Emergencias, dígame.",
+   "tel": true,
+   "despues": 0.2,
+   "plano": {
+    "movil": {
+     "v": "call",
+     "nombre": "Emergencias",
+     "ck": "3:14",
+     "desde": 1
+    },
+    "zoom": [
+     1.0,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "k",
+   "voz": "N",
+   "texto": "Hay alguien en mi casa. Está en el armario.",
+   "despues": 0.25,
+   "plano": {
+    "dibujo": "armario",
+    "p": {
+     "ojos": 1
+    },
+    "de": [
+     680,
+     800,
+     1.3
+    ],
+    "a": [
+     720,
+     740,
+     1.8
+    ]
+   }
+  },
+  {
+   "id": "l",
+   "voz": "O",
+   "texto": "Deme su dirección, por favor.",
+   "tel": true,
+   "despues": 0.25,
+   "plano": {
+    "movil": {
+     "v": "call",
+     "nombre": "Emergencias",
+     "ck": "3:14",
+     "desde": 6
+    },
+    "zoom": [
+     1.0,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "m",
+   "voz": "N",
+   "texto": "Se la di. Y hubo un silencio muy largo.",
+   "despues": 1.0,
+   "plano": {
+    "dibujo": "primer",
+    "p": {
+     "quien": "chico",
+     "expr": "susto",
+     "mx": [
+      [
+       0,
+       0
+      ],
+      [
+       1.5,
+       0.8
+      ],
+      [
+       2.3,
+       0
+      ]
+     ],
+     "calida": 0
+    },
+    "de": [
+     540,
+     900,
+     1.0
+    ],
+    "a": [
+     540,
+     860,
+     1.2
+    ]
+   }
+  },
+  {
+   "id": "n",
+   "voz": "O",
+   "texto": "Señor, ya nos han llamado desde esa dirección, hace veinte minutos.",
+   "tel": true,
+   "despues": 0.4,
+   "efectos": [
+    [
+     "golpe",
+     2.0
+    ]
+   ],
+   "plano": {
+    "movil": {
+     "v": "call",
+     "nombre": "Emergencias",
+     "ck": "3:15",
+     "desde": 11
+    },
+    "zoom": [
+     1.0,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "o",
+   "voz": "O",
+   "texto": "Una mujer, escondida en su armario.",
+   "tel": true,
+   "despues": 0.5,
+   "efectos": [
+    [
+     "crujido",
+     1.2
+    ]
+   ],
+   "plano": {
+    "dibujo": "armario",
+    "p": {
+     "ojos": 1,
+     "abre": [
+      [
+       1.2,
+       0
+      ],
+      [
+       2.6,
+       0.12
+      ]
+     ]
+    },
+    "de": [
+     640,
+     850,
+     1.1
+    ],
+    "a": [
+     740,
+     740,
+     1.8
+    ]
+   }
+  },
+  {
+   "id": "p",
+   "voz": "O",
+   "texto": "Dice que un desconocido ha entrado en su casa. Y se ha dormido en su cama.",
+   "tel": true,
+   "despues": 0.5,
+   "efectos": [
+    [
+     "susto",
+     2.6
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "cama",
+      "p": {
+       "pose": "sentado",
+       "expr": "susto",
+       "mira": [
+        [
+         0,
+         0
+        ],
+        [
+         2.4,
+         0.9
+        ]
+       ],
+       "rendijas": 1
+      },
+      "de": [
+       520,
+       860,
+       1.3
+      ],
+      "a": [
+       520,
+       820,
+       1.7
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

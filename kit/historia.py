@@ -14,10 +14,13 @@ if M_=="todo":
     r("portada");[os.remove(f) for f in("h1.mp4","h2.mp4","a.m4a","mix.wav","l.txt")];print("LISTO",round(time.time()-t0),"s");sys.exit()
 if M_=="voces":
     from voces import graba
-    graba([(l["id"],l["texto"],GU["voces"][l["voz"]]) for l in LN],"vo");sys.exit()
+    graba([(l["id"],l["texto"],GU["voces"][l["voz"]]) for l in LN]+([("z",GU["fin"]["voz"],GU["voces"]["N"])] if GU["fin"].get("voz") else []),"vo");sys.exit()
 from motor import *
+import dibujo as dib
+ZF=GU["fin"].get("voz")
+if ZF:LN=LN+[dict(id="z",voz="N",texto=ZF,antes=GU["fin"].get("tras",.6)+.35,despues=0,nosub=1)]
 T,X,END=tiempos("vo/",[(l["id"],l.get("antes",.05 if i==0 else 0),l.get("despues",.45)) for i,l in enumerate(LN)],GU["fin"].get("seg",2.2))
-s=lambda k:T[k][0];e=lambda k:T[k][1];TEL=[l["id"] for l in LN if l.get("tel")];FIN=e(LN[-1]["id"])+GU["fin"].get("tras",.6)
+s=lambda k:T[k][0];e=lambda k:T[k][1];TEL=[l["id"] for l in LN if l.get("tel")];UL=LN[-2 if ZF else -1]["id"];FIN=e(UL)+GU["fin"].get("tras",.6)
 PL=[]
 for i,l in enumerate(LN):
     for q in l.get("planos",[[0,l["plano"]]] if "plano" in l else []):PL.append([0 if not PL else s(l["id"])+q[0]-.1,q[1],l["id"]])
@@ -29,10 +32,12 @@ if M_=="sonido":
     for l in LN:
         for n,o in l.get("efectos",[]):F[n](s(l["id"])+o)
         if l.get("tel"):z.linea(s(l["id"]),e(l["id"]))
-    a,b=[l["id"] for l in LN][len(LN)//2],LN[-1]["id"];z.latido(s(a),e(b)+.3);z.riser(FIN,1.4,.2);z.sub(FIN,1.2,48);z.termina(X,T,TEL,corte=FIN);salir();sys.exit()
+    a,b=[l["id"] for l in LN][len(LN)//2],UL;z.latido(s(a),e(b)+.3);z.riser(FIN,1.4,.2);z.sub(FIN,1.2,48);[z.tick(FIN+.5+k*.5,.13 if k%2 else .2) for k in range(int((END-FIN-.6)/.5))];z.termina(X,T,TEL,corte=FIN);salir();sys.exit()
 if M_=="portada":
     from portada import portada
-    p=GU["miniatura"];portada(B+p["img"],p["lineas"],p["etiqueta"],"miniatura.jpg",tuple(p.get("foco",(540,900,1.1))),1240,p.get("brillo",1.3));salir();sys.exit()
+    p=GU["miniatura"]
+    if "dibujo" in p:cv2.imwrite(D+"mini_base.png",dib.escena(p["dibujo"],p.get("p",{}),1.3,(540,960,1),1,p.get("cam")));p=dict(p,img=f"historias/{ID}/mini_base.png")
+    portada(B+p["img"],p["lineas"],p["etiqueta"],"miniatura.jpg",tuple(p.get("foco",(540,900,1.1))),1240,p.get("brillo",1.3));salir();sys.exit()
 _i={}
 def img(p):
     k=(p["img"],p.get("noche",0))
@@ -48,10 +53,14 @@ def pinta(p,t,a,b,i,lid):
             d=t-(s(lid)+q)
             if 0<=d<.35:fr=np.roll(fr,int(16*np.sin(d*90)*(1-d/.35)),1)
         lu=p.get("luz",[1,1]);lu=lu if isinstance(lu,list) else [lu,lu];return grade(fr,i,p.get("grano",9),L(lu[0],lu[1],u))
+    if "dibujo" in p:
+        c0,c1=p.get("de",[540,960,1.0]),p.get("a",p.get("de",[540,960,1.06]));lu=p.get("luz",[1,1]);lu=lu if isinstance(lu,list) else [lu,lu]
+        return grade(dib.escena(p["dibujo"],p.get("p",{}),t,tuple(L(c0[k],c1[k],w) for k in range(3)),L(lu[0],lu[1],u),p.get("cam"),t-a),i,p.get("grano",5),1,False)
     if "negro" in p:return np.zeros((H,W,3),np.uint8)
     o=dict(p["movil"])
-    if o["v"]=="call":o.update(c=f"00:{int(o.pop('desde',0)+t-a):02d}" if "c" not in o else o["c"],a=barras(AE,t),who=1 if o.get("who",1) else 0)
+    if o["v"]=="call":o.update(c=(lambda q:f"{q//60:02d}:{q%60:02d}")(int(o.pop('desde',0)+t-a)) if "c" not in o else o["c"],a=barras(AE,t),who=1 if o.get("who",1) else 0)
     if o["v"]=="lock":o["k"]=round(es(p01(t,a+o.pop("entra",.3),a+.6+0)),2)
+    if o["v"]=="cam":z=o.pop("reloj",[3,10,0]);q=z[0]*3600+z[1]*60+z[2]+int(t);o["h"]=f"{q//3600:02d}:{q//60%60:02d}:{q%60:02d}"
     if o["v"]=="gal":o["y"]=round(L(0,o.get("hasta",2300),es(u)))
     if o["v"]=="ch2":
         ms=[]
@@ -62,15 +71,15 @@ def pinta(p,t,a,b,i,lid):
             ms.append(m)
         o["ms"]=ms
     z=p.get("zoom",[1,1.05]);return grade(phone(ui(o),t,z[0],z[1],u),i,5)
-CH=trozos({l["id"]:l.get("sub",l["texto"]) for l in LN},T,TEL+[l["id"] for l in LN if l.get("color")]);YS=GU.get("sub_y",1240)
+CH=trozos({l["id"]:l.get("sub",l["texto"]) for l in LN if not l.get("nosub")},T,TEL+[l["id"] for l in LN if l.get("color")]);YS=GU.get("sub_y",1240)
 def frame(i):
     t=i/30
-    if t>=FIN:fr=np.zeros((H,W,3),np.uint8)
+    if t>=FIN:f_=GU["fin"];fr=grade(dib.final(t-FIN,f_["pregunta"],f_["A"],f_["B"],f_.get("pie","")),i,5,1,False) if "pregunta" in f_ else np.zeros((H,W,3),np.uint8)
     else:
         q=[p for p in PL if p[0]<=t][-1];fr=pinta(q[1],t,q[0],q[3],i,q[2]).copy()
         for a,b,tx,op in CH:
             if a<=t<b+.06:over(fr,sub(tx,op),q[1].get("sub_y",YS));break
-    if t>FIN+.4:over(fr,sub(GU["fin"]["texto"],False),830)
+    if t>FIN+.4 and "texto" in GU["fin"]:over(fr,sub(GU["fin"]["texto"],False),830)
     return fr
 if __name__=="__main__":
     if M_=="tiempos":print(json.dumps({"T":T,"END":END,"planos":[[round(p[0],2),round(p[3],2)] for p in PL]}));salir()

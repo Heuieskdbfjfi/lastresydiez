@@ -1,0 +1,474 @@
+{
+ "id": "la-foto-2",
+ "titulo": "En mi pared hay tres fotos. No salgo en ninguna | Parte 2",
+ "descripcion": "Enciende la luz para demostrar que esa es su casa. Y entonces mira las fotos de la pared. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
+ "comentario": "¿A quién crees? A: a él, es su casa. B: a ella, él es el intruso.",
+ "giro": "La dueña de la casa es ella",
+ "etiquetas": [
+  "terror",
+  "historiasdeterror",
+  "suspense"
+ ],
+ "voces": {
+  "N": 12,
+  "O": 22,
+  "M": 24
+ },
+ "miniatura": {
+  "dibujo": "cama",
+  "p": {
+   "luz": 1,
+   "fotos": "ella",
+   "quien": null
+  },
+  "lineas": [
+   "NO SALGO",
+   "EN NINGUNA"
+  ],
+  "etiqueta": "PARTE 2",
+  "foco": [
+   540,
+   640,
+   1.55
+  ],
+  "brillo": 1.25
+ },
+ "fin": {
+  "seg": 3.2,
+  "tras": 0.5,
+  "pregunta": "¿A quién crees?",
+  "A": "A él: es su casa",
+  "B": "A ella: él es el intruso",
+  "pie": "Mañana, el final",
+  "voz": "¿A, o be?"
+ },
+ "lineas": [
+  {
+   "id": "a",
+   "voz": "N",
+   "texto": "Hay una mujer en mi armario. Y dice que esta casa es suya.",
+   "despues": 0.35,
+   "plano": {
+    "dibujo": "armario",
+    "p": {
+     "ojos": 1
+    },
+    "de": [
+     700,
+     740,
+     1.9
+    ],
+    "a": [
+     560,
+     880,
+     1.1
+    ]
+   }
+  },
+  {
+   "id": "b",
+   "voz": "O",
+   "texto": "Señor, no cuelgue. ¿Está seguro de que esa es su casa?",
+   "tel": true,
+   "despues": 0.25,
+   "plano": {
+    "movil": {
+     "v": "call",
+     "nombre": "Emergencias",
+     "ck": "3:15",
+     "desde": 31
+    },
+    "zoom": [
+     1.0,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "voz": "N",
+   "texto": "Claro que sí. Es mi cama. Es mi armario.",
+   "despues": 0.3,
+   "plano": {
+    "dibujo": "cama",
+    "p": {
+     "pose": "sentado",
+     "expr": "normal",
+     "mira": [
+      [
+       0,
+       0
+      ],
+      [
+       1.1,
+       -0.8
+      ],
+      [
+       2.0,
+       0.8
+      ]
+     ]
+    },
+    "de": [
+     520,
+     900,
+     1.2
+    ],
+    "a": [
+     520,
+     900,
+     1.284
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "voz": "N",
+   "texto": "En la pared tengo tres fotos mías.",
+   "despues": 0.4,
+   "plano": {
+    "dibujo": "cama",
+    "p": {
+     "quien": null
+    },
+    "de": [
+     540,
+     700,
+     1.1
+    ],
+    "a": [
+     540,
+     480,
+     1.7
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "voz": "O",
+   "texto": "Pues encienda la luz, y mírelas.",
+   "tel": true,
+   "despues": 0.5,
+   "plano": {
+    "movil": {
+     "v": "call",
+     "nombre": "Emergencias",
+     "ck": "3:15",
+     "desde": 44
+    },
+    "zoom": [
+     1.0,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "f",
+   "voz": "N",
+   "texto": "Y encendí la luz.",
+   "despues": 0.8,
+   "efectos": [
+    [
+     "click",
+     1.15
+    ],
+    [
+     "golpe",
+     1.2
+    ]
+   ],
+   "plano": {
+    "dibujo": "cama",
+    "p": {
+     "quien": null,
+     "luz": [
+      [
+       1.15,
+       0
+      ],
+      [
+       1.2,
+       1
+      ]
+     ],
+     "fotos": "ella"
+    },
+    "de": [
+     540,
+     860,
+     1.0
+    ],
+    "a": [
+     540,
+     700,
+     1.2
+    ]
+   }
+  },
+  {
+   "id": "g",
+   "voz": "N",
+   "texto": "En las tres fotos salía la misma mujer.",
+   "despues": 0.6,
+   "plano": {
+    "dibujo": "cama",
+    "p": {
+     "quien": null,
+     "luz": 1,
+     "fotos": "ella"
+    },
+    "de": [
+     330,
+     430,
+     2.4
+    ],
+    "a": [
+     760,
+     430,
+     2.4
+    ]
+   }
+  },
+  {
+   "id": "h",
+   "voz": "N",
+   "texto": "Y en ninguna estaba yo.",
+   "despues": 0.8,
+   "efectos": [
+    [
+     "golpe",
+     -0.1
+    ]
+   ],
+   "plano": {
+    "dibujo": "cama",
+    "p": {
+     "quien": null,
+     "luz": 1,
+     "fotos": "ella"
+    },
+    "de": [
+     540,
+     400,
+     2.4
+    ],
+    "a": [
+     540,
+     390,
+     3.6
+    ]
+   }
+  },
+  {
+   "id": "i",
+   "voz": "O",
+   "texto": "Señor, ¿cuánto tiempo lleva viviendo ahí?",
+   "tel": true,
+   "despues": 0.5,
+   "plano": {
+    "movil": {
+     "v": "call",
+     "nombre": "Emergencias",
+     "ck": "3:16",
+     "desde": 56
+    },
+    "zoom": [
+     1.0,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "j",
+   "voz": "N",
+   "texto": "Abrí la boca para contestar. Y no lo sabía.",
+   "despues": 0.7,
+   "plano": {
+    "dibujo": "primer",
+    "p": {
+     "quien": "chico",
+     "expr": "susto",
+     "mx": [
+      [
+       0,
+       0
+      ],
+      [
+       1.6,
+       -0.7
+      ],
+      [
+       2.4,
+       0.6
+      ]
+     ]
+    },
+    "de": [
+     540,
+     900,
+     1.0
+    ],
+    "a": [
+     540,
+     870,
+     1.25
+    ]
+   }
+  },
+  {
+   "id": "k",
+   "voz": "N",
+   "texto": "Entonces, se abrió el armario.",
+   "despues": 1.5,
+   "efectos": [
+    [
+     "crujido",
+     1.0
+    ],
+    [
+     "crujido",
+     1.9
+    ]
+   ],
+   "plano": {
+    "dibujo": "armario",
+    "p": {
+     "luz": 1,
+     "abre": [
+      [
+       1.0,
+       0
+      ],
+      [
+       3.0,
+       1
+      ]
+     ],
+     "mira": -0.5
+    },
+    "de": [
+     540,
+     900,
+     1.0
+    ],
+    "a": [
+     640,
+     850,
+     1.2
+    ]
+   }
+  },
+  {
+   "id": "l",
+   "voz": "N",
+   "texto": "Era ella. La mujer de las fotos.",
+   "despues": 0.6,
+   "efectos": [
+    [
+     "susto",
+     0.05
+    ]
+   ],
+   "plano": {
+    "dibujo": "armario",
+    "p": {
+     "luz": 1,
+     "abre": 1,
+     "mira": -0.5
+    },
+    "de": [
+     640,
+     850,
+     1.2
+    ],
+    "a": [
+     715,
+     800,
+     2.1
+    ]
+   }
+  },
+  {
+   "id": "m",
+   "voz": "M",
+   "texto": "Por favor, no me haga daño.",
+   "color": true,
+   "despues": 0.4,
+   "plano": {
+    "dibujo": "primer",
+    "p": {
+     "quien": "mujer",
+     "expr": "susto",
+     "mx": -0.2
+    },
+    "de": [
+     540,
+     920,
+     1.0
+    ],
+    "a": [
+     540,
+     900,
+     1.1
+    ]
+   }
+  },
+  {
+   "id": "n",
+   "voz": "M",
+   "texto": "Coja lo que quiera. Como la otra vez.",
+   "color": true,
+   "despues": 0.6,
+   "efectos": [
+    [
+     "golpe",
+     1.35
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "primer",
+      "p": {
+       "quien": "mujer",
+       "expr": "susto",
+       "mx": 0
+      },
+      "de": [
+       540,
+       900,
+       1.1
+      ],
+      "a": [
+       540,
+       880,
+       1.25
+      ]
+     }
+    ],
+    [
+     1.35,
+     {
+      "dibujo": "primer",
+      "p": {
+       "quien": "chico",
+       "expr": "susto",
+       "calida": 0
+      },
+      "de": [
+       540,
+       880,
+       1.2
+      ],
+      "a": [
+       540,
+       860,
+       1.4
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

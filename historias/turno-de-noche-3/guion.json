@@ -1,0 +1,446 @@
+{
+ "id": "turno-de-noche-3",
+ "titulo": "No existe ninguna cámara siete. Hasta que se encendió | Parte 3",
+ "descripcion": "En el edificio hay seis cámaras. Esa noche se enciende la siete. Final de la historia. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
+ "comentario": "¿Quién lleva el uniforme? A: el vigilante. B: lo que estaba detrás de él.",
+ "giro": "La cámara siete enseña a Marcos con alguien detrás",
+ "etiquetas": [
+  "terror",
+  "historiasdeterror",
+  "suspense"
+ ],
+ "voces": {
+  "N": 11,
+  "M": 9
+ },
+ "miniatura": {
+  "dibujo": "salon",
+  "p": {
+   "otro": 1
+  },
+  "cam": {
+   "n": "CAM 7"
+  },
+  "lineas": [
+   "NO TE",
+   "GIRES"
+  ],
+  "etiqueta": "PARTE 3 · FINAL",
+  "foco": [
+   480,
+   980,
+   1.15
+  ],
+  "brillo": 1.0
+ },
+ "fin": {
+  "seg": 3.2,
+  "tras": 0.5,
+  "pregunta": "¿Quién lleva el uniforme?",
+  "A": "El vigilante",
+  "B": "Lo que estaba detrás de él",
+  "pie": "Y tú, no te gires",
+  "voz": "¿A, o be?"
+ },
+ "lineas": [
+  {
+   "id": "a",
+   "voz": "N",
+   "texto": "En mi edificio no hay ninguna cámara siete.",
+   "despues": 0.4,
+   "plano": {
+    "dibujo": "control",
+    "p": {
+     "on": 0
+    },
+    "de": [
+     540,
+     700,
+     1.3
+    ],
+    "a": [
+     540,
+     860,
+     1.0
+    ]
+   }
+  },
+  {
+   "id": "b",
+   "voz": "N",
+   "texto": "Se lo dije a Marcos. Y se quedó callado.",
+   "despues": 0.9,
+   "plano": {
+    "movil": {
+     "v": "call",
+     "nombre": "Marcos",
+     "ck": "3:14",
+     "desde": 100
+    },
+    "zoom": [
+     1.0,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "voz": "M",
+   "texto": "Claro que hay una. Mírala.",
+   "tel": true,
+   "despues": 0.5,
+   "plano": {
+    "movil": {
+     "v": "call",
+     "nombre": "Marcos",
+     "ck": "3:14",
+     "desde": 104
+    },
+    "zoom": [
+     1.06,
+     1.14
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "voz": "N",
+   "texto": "Se encendió una pantalla que lleva años rota.",
+   "despues": 0.5,
+   "efectos": [
+    [
+     "click",
+     0.1
+    ],
+    [
+     "golpe",
+     0.15
+    ]
+   ],
+   "plano": {
+    "dibujo": "control",
+    "p": {
+     "on": 7,
+     "siete": 1,
+     "s7": {
+      "otro": 0
+     }
+    },
+    "de": [
+     540,
+     800,
+     1.0
+    ],
+    "a": [
+     540,
+     260,
+     2.4
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "voz": "N",
+   "texto": "Era un salón. Había un hombre en un sofá, hablando por teléfono.",
+   "despues": 0.5,
+   "plano": {
+    "dibujo": "salon",
+    "p": {},
+    "de": [
+     540,
+     960,
+     1.0
+    ],
+    "a": [
+     540,
+     960,
+     1.45
+    ],
+    "cam": {
+     "n": "CAM 7",
+     "t": "",
+     "reloj": [
+      3,
+      14,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "id": "f",
+   "voz": "N",
+   "texto": "Era Marcos.",
+   "despues": 0.7,
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "salon",
+      "p": {},
+      "de": [
+       560,
+       960,
+       1.7
+      ],
+      "a": [
+       580,
+       950,
+       1.9
+      ],
+      "cam": {
+       "n": "CAM 7",
+       "t": "",
+       "reloj": [
+        3,
+        14,
+        6
+       ]
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "id": "g",
+   "voz": "M",
+   "texto": "¿Qué ves? ¿Por qué te callas?",
+   "tel": true,
+   "despues": 0.7,
+   "plano": {
+    "dibujo": "primer",
+    "p": {
+     "quien": "chico",
+     "expr": "normal",
+     "mx": [
+      [
+       0,
+       0
+      ],
+      [
+       0.8,
+       0.6
+      ]
+     ]
+    },
+    "de": [
+     540,
+     900,
+     1.0
+    ],
+    "a": [
+     540,
+     880,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "h",
+   "voz": "N",
+   "texto": "Detrás de él había alguien, de pie. Con mi uniforme.",
+   "despues": 0.8,
+   "efectos": [
+    [
+     "susto",
+     0.02
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "salon",
+      "p": {
+       "otro": 1
+      },
+      "de": [
+       540,
+       960,
+       1.0
+      ],
+      "a": [
+       440,
+       960,
+       1.25
+      ],
+      "cam": {
+       "n": "CAM 7",
+       "t": "",
+       "reloj": [
+        3,
+        15,
+        0
+       ]
+      }
+     }
+    ],
+    [
+     1.75,
+     {
+      "dibujo": "salon",
+      "p": {
+       "otro": 1
+      },
+      "de": [
+       400,
+       860,
+       1.6
+      ],
+      "a": [
+       330,
+       820,
+       2.1
+      ],
+      "cam": {
+       "n": "CAM 7",
+       "t": "",
+       "reloj": [
+        3,
+        15,
+        2
+       ]
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "id": "i",
+   "voz": "N",
+   "texto": "Busqué mi silla en la cámara seis. Estaba vacía.",
+   "despues": 0.8,
+   "efectos": [
+    [
+     "golpe",
+     1.0
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "primer",
+      "p": {
+       "quien": "guardia",
+       "expr": "susto",
+       "my": [
+        [
+         0,
+         0
+        ],
+        [
+         0.9,
+         0.8
+        ]
+       ],
+       "calida": 0
+      },
+      "de": [
+       540,
+       960,
+       1.0
+      ],
+      "a": [
+       540,
+       960,
+       1.07
+      ]
+     }
+    ],
+    [
+     1.0,
+     {
+      "dibujo": "control",
+      "p": {
+       "guardia": 0,
+       "on": 6
+      },
+      "de": [
+       540,
+       1000,
+       1.1
+      ],
+      "a": [
+       540,
+       1100,
+       1.5
+      ],
+      "cam": {
+       "n": "CAM 6",
+       "t": "",
+       "reloj": [
+        3,
+        15,
+        5
+       ]
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "id": "j",
+   "voz": "N",
+   "texto": "Marcos, escúchame. No te gires.",
+   "despues": 0.6,
+   "efectos": [
+    [
+     "golpe",
+     1.4
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "salon",
+      "p": {
+       "otro": 1
+      },
+      "de": [
+       460,
+       960,
+       1.2
+      ],
+      "a": [
+       520,
+       950,
+       1.6
+      ]
+     }
+    ],
+    [
+     1.4,
+     {
+      "dibujo": "primer",
+      "p": {
+       "quien": "guardia",
+       "expr": "fija",
+       "sonrisa": [
+        [
+         0.2,
+         0
+        ],
+        [
+         1.2,
+         0.9
+        ]
+       ]
+      },
+      "de": [
+       540,
+       900,
+       1.05
+      ],
+      "a": [
+       540,
+       870,
+       1.35
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}
