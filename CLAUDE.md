@@ -4,6 +4,8 @@ Canal de YouTube Shorts de terror psicológico, en español de España: https://
 ## Qué hacer cuando escribe «vídeos», «haz vídeos» o «vídeos N»
 Artur escribe más o menos cada dos días, cuando quedan dos vídeos por salir. Sin número, rellena los huecos libres y añade **dos días completos después del último vídeo programado** (normalmente 4 vídeos); con número, esos, 6 como máximo por vez. Dile siempre hasta qué día queda cubierto y cuándo conviene que vuelva a escribir. Artur ya aprobó (25-12-2026) que se publiquen sin preguntarle, siempre que cumplan todas las reglas de abajo.
 
+**Tarea programada:** «Vídeos de Las Tres y Diez» se hace sola los días impares del mes a las 9:39 (Madrid) y deja cubiertos los tres días siguientes. Antes de hacer vídeos por encargo directo, comprueba qué hay ya programado para no duplicar.
+
 **Calendario fijo: dos vídeos al día, de dos historias distintas.** Una sale a las 14:10 y otra a las 21:10. Cada historia tiene tres partes en días seguidos; cuando una acaba, empieza otra al día siguiente en su hueco. De vez en cuando, una historia suelta entre medias. Nunca dos partes de la misma historia el mismo día.
 1. **Preparar:** `bash instalar.sh` (deja el proyecto en `/home/claude/canal`). `git pull` antes de tocar nada.
 2. **Estadísticas:** con Metricool (marca 9255433) pide YTEV01, YTEV02, YTEV05 y YTVV17, YTVV05, YTVV02, YTVV06, YTVV08, YTVV09, YTVV11, YTVV12. Añade una fila por vídeo a `datos/estadisticas.csv` y anota en `datos/aprendizajes.md` qué cambia por ello. Con menos de 10 vídeos o menos de 48 h publicados, no saques conclusiones: dilo.
