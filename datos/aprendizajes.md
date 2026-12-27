@@ -9,3 +9,4 @@
 - 27-12-2026: esta tarea no tenía navegador en la nube, así que no se podían leer comentarios. Si el 31 pasa lo mismo, las partes 2 votadas salen sin decir que ganó ninguna.
 - Palabras que las voces dicen mal: «escayola», «eché», «lo oí». Mejor decirlo de otra manera.
 - 27-12-2026: Artur quiere voces nuevas: hombre maduro, grave, castellano, muy expresivo (le gustan Damián, Martin Osborne y Javier de ElevenLabs). Se le han enviado seis propias, A a F (`kit/voces_nuevas/seis.py`). NO usarlas en vídeos hasta que él elija; mientras tanto siguen las 9, 11, 12, 22 y 24. Tampoco copiar las de ElevenLabs.
+- 27-12-2026 (15:18): Artur decide dejar las voces como estaban. Siguen las 9, 11, 12, 22 y 24; las de prueba A a F no se usan y no hay que volver a proponerlas si él no lo pide.
