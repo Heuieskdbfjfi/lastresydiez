@@ -30,12 +30,20 @@ Artur escribe más o menos cada dos días, cuando quedan dos vídeos por salir. 
 ## Vídeos largos
 Solo cuando Artur los pide; la tarea programada no los hace. Son horizontales (1920x1080), de 5 a 7 minutos, una sola historia completa, y salen además de los dos Shorts del día.
 - Guion en `largos/<id>/guion.py`; escenarios en `kit/dibujo_largo.py`; montaje con `python3 kit/largo.py <id> voces`, `tiempos`, `hoja 1,5,9`, `sonido`, `video` (repetir hasta «quedan 0») y `unir`. Modelo: `largos/alguien-alquila`.
-- Para subirlo, el archivo `subida.mp4` tiene que pesar menos de 100 MB (dos pasadas a unos 2.080k). `kit/subir.sh` lo reconoce. En Metricool: `type` «video». La descripción lleva capítulos.
+- Para subirlo, el archivo `subida.mp4` tiene que pesar menos de 100 MB (dos pasadas; kbit/s = 770.000 / segundos − 192, máximo 2.600). `kit/subir.sh` lo reconoce. En Metricool: `type` «video». La descripción lleva capítulos.
 - Mismas voces, dibujo, música, efectos y final. La primera frase cuenta ya lo imposible; cada minuto trae una revelación.
 - Ideas gastadas en YouTube: listas de normas para una noche, sillas o platos de más, cuartos sin puerta.
 
+## Casos reales y «¿qué hacer si…?» (Artur, 27-12-2026)
+Permitidos en Shorts y en largos; no hace falta que sean de terror.
+- Comprobar cada dato en dos fuentes fiables o más y citarlas en la descripción. Lo que no esté claro, se dice o se quita. Nada de casos recientes, morbo ni nombres de particulares (sí de figuras históricas).
+- Los consejos de seguridad salen de fuentes oficiales (Interior, Policía, Guardia Civil, Naciones Unidas), nunca de memoria.
+- La descripción acaba, en vez de con la frase de ficción, con «Basado en hechos reales. Recreación con dibujos hechos por ordenador y voz sintética. Voces: Supertonic 3.» o «Situación inventada con consejos reales. Dibujos hechos por ordenador y voz sintética. Voces: Supertonic 3.»
+- Hueco extra: 17:40, además de los dos fijos, solo cuando Artur pide más vídeos.
+- Largos para jugar: en `guion.py`, `elige=(n,"A","B")` pone las tarjetas con cuenta atrás y `sol="B"` marca la buena. Modelo: `largos/secuestro`. Escenarios en `kit/dibujo_largo2.py`.
+
 ## Reglas que no se saltan
-- Historias originales y de ficción. Nada de sangre, monstruos, menores en peligro, suicidio, personas reales, marcas ni personajes ajenos. No mencionar «Claude» ni «Anthropic».
+- Historias originales de ficción, casos reales o «¿qué hacer si…?» (ver apartado). Nada de sangre, monstruos, menores en peligro, suicidio, personas reales, marcas ni personajes ajenos. No mencionar «Claude» ni «Anthropic».
 - Gancho en los 2 primeros segundos, una sola idea, frases cortas, final con giro. Un detalle escondido que invite a repetir el vídeo.
 - Voces: solo 9, 11, 12 (hombre) y 22, 24 (mujer). Se eligen según la historia.
 - **Voces y animación fijas para siempre** (Artur, 25-12-2026: «me gustan muchísimo»). No cambiarlas sin que él lo pida.
@@ -56,7 +64,7 @@ Solo cuando Artur los pide; la tarea programada no los hace. Son horizontales (1
 - Buffer gratis: 1 Short al día y 10 en cola; sin miniatura propia ni primer comentario. Probado el 25-12-2026 con un vídeo privado («Prueba privada 2», se puede borrar si Artur lo dice).
 - Horas de salida: 14:10 y 21:10. Es una suposición: cámbiala cuando haya datos. Las partes de una historia salen en orden, un día sí y otro no.
 - Los vídeos se dejan en la rama `subidas`. Metricool hace su propia copia al programar (comprobado el 25-12-2026); con Buffer, no borrar ninguno hasta que esté publicado.
-- Diciembre de 2026: 10 publicaciones usadas en Metricool (9 vídeos y una prueba privada, snLnA5hSEaE, que se puede borrar si Artur lo dice).
+- Diciembre de 2026: 14 publicaciones usadas (los 4 últimos: ruido-en-casa, armario-japon, voz-1977 y el largo secuestro; hombre-pared cuenta en enero). Antes eran 10 en Metricool (9 vídeos y una prueba privada, snLnA5hSEaE, que se puede borrar si Artur lo dice).
 - **Reparto:** el vídeo de las 21:10 con Metricool mientras queden publicaciones del mes; el de las 14:10 con Buffer (organización 6b2ed68683bf5bf96a63a941, canal 6b2ed6b801be4a856cfa4a6a; primero `upload_asset` con el enlace, luego `create_post` en modo customScheduled, categoryId 24, isAiGenerated true). Entre los dos no llegan a dos diarios todos los días del mes: cuando se acaben, uno al día y se avisa a Artur.
 
 ## Dinero

@@ -1,0 +1,513 @@
+{
+ "id": "ruido-en-casa",
+ "titulo": "3:10. Vives solo. Acabas de oír tu puerta. ¿Qué haces?",
+ "descripcion": "Qué hacer si crees que hay alguien en tu casa: no salgas a mirar, no te enfrentes, sal solo si puedes hacerlo sin cruzarte con nadie y, si no, enciérrate y llama al 112 (también valen el 091 y el 062).\n\nAlertCops es la aplicación oficial del Ministerio del Interior para avisar por escrito. Hay que instalarla y registrarse antes. No funciona en Cataluña ni en el País Vasco: allí, 112. Si puedes hablar, llama siempre al 112.\n\nFuentes: Ministerio del Interior, Guardia Civil, Policía Nacional y Consumer.\n\nSituación inventada con consejos reales. Dibujos hechos por ordenador y voz sintética. Voces: Supertonic 3.",
+ "comentario": "¿Qué prefieres, A o B? A: encerrarte y llamar. B: salir corriendo de casa. Y dime: ¿en qué segundo suena la puerta por segunda vez?",
+ "giro": "La puerta suena dos veces en el vídeo",
+ "etiquetas": [
+  "quehacersi",
+  "terror",
+  "seguridad"
+ ],
+ "voces": {
+  "N": 24
+ },
+ "musica": {
+  "estilo": "pulso",
+  "semilla": 54
+ },
+ "miniatura": {
+  "dibujo": "puerta",
+  "p": {
+   "sombra": 1,
+   "pomo": 0.8
+  },
+  "lineas": [
+   "¿QUÉ HACES",
+   "AHORA?"
+  ],
+  "etiqueta": "3:10",
+  "foco": [
+   540,
+   960,
+   1.1
+  ],
+  "brillo": 1.35
+ },
+ "fin": {
+  "pregunta": "¿Qué prefieres,|A o B?",
+  "A": "Encerrarme y llamar",
+  "B": "Salir corriendo",
+  "pie": "",
+  "quien": "tu",
+  "voz": "¿Qué prefieres? ¿A, o be?",
+  "seg": 2.8,
+  "tras": 0.45
+ },
+ "lineas": [
+  {
+   "id": "a",
+   "voz": "N",
+   "texto": "Son las tres y diez. Vives solo. Y acabas de oír tu puerta.",
+   "despues": 0.6,
+   "efectos": [
+    [
+     "crujido",
+     2.6
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "cama",
+      "p": {
+       "quien": "tu",
+       "expr": "fija",
+       "cuadros": 0
+      },
+      "de": [
+       420,
+       1000,
+       1.3
+      ],
+      "a": [
+       400,
+       960,
+       1.6
+      ]
+     }
+    ],
+    [
+     2.2,
+     {
+      "dibujo": "puerta",
+      "p": {
+       "pomo": [
+        [
+         0.5,
+         0
+        ],
+        [
+         0.9,
+         1
+        ],
+        [
+         1.6,
+         0
+        ]
+       ],
+       "cadena": 0
+      },
+      "de": [
+       540,
+       900,
+       1.0
+      ],
+      "a": [
+       640,
+       900,
+       1.35
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "b",
+   "voz": "N",
+   "texto": "Tienes diez segundos para decidir.",
+   "despues": 0.4,
+   "efectos": [
+    [
+     "golpe",
+     0.6
+    ],
+    [
+     "tecla",
+     1.9
+    ],
+    [
+     "tecla",
+     2.3
+    ]
+   ],
+   "plano": {
+    "dibujo": "primer",
+    "p": {
+     "quien": "tu",
+     "expr": "susto",
+     "calida": 0,
+     "mx": [
+      [
+       0,
+       -0.6
+      ],
+      [
+       1.0,
+       0.6
+      ]
+     ]
+    },
+    "de": [
+     540,
+     900,
+     1.0
+    ],
+    "a": [
+     540,
+     870,
+     1.2
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "voz": "N",
+   "texto": "Lo primero que vas a querer hacer es salir a mirar. No lo hagas.",
+   "despues": 0.5,
+   "efectos": [
+    [
+     "golpe",
+     2.7
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "pasillo",
+      "p": {
+       "var": 0
+      },
+      "de": [
+       500,
+       800,
+       1.0
+      ],
+      "a": [
+       490,
+       760,
+       1.3
+      ]
+     }
+    ],
+    [
+     2.2,
+     {
+      "dibujo": "pasillo",
+      "p": {
+       "var": 0,
+       "otro": [
+        [
+         0.4,
+         0
+        ],
+        [
+         0.5,
+         1
+        ]
+       ]
+      },
+      "de": [
+       490,
+       760,
+       1.3
+      ],
+      "a": [
+       490,
+       740,
+       1.7
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "d",
+   "voz": "N",
+   "texto": "Si puedes salir a la calle sin cruzarte con nadie, sal.",
+   "despues": 0.35,
+   "plano": {
+    "dibujo": "sol",
+    "p": {
+     "quien": "tu",
+     "abre": 1
+    },
+    "de": [
+     540,
+     960,
+     1.0
+    ],
+    "a": [
+     540,
+     920,
+     1.1
+    ],
+    "luz": [
+     0.55,
+     0.6
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "voz": "N",
+   "texto": "Si no, quédate en tu cuarto. Cierra la puerta. Y pon el móvil en silencio.",
+   "despues": 0.9,
+   "efectos": [
+    [
+     "click",
+     2.0
+    ],
+    [
+     "crujido",
+     4.6
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "puerta",
+      "p": {
+       "cadena": 1
+      },
+      "de": [
+       660,
+       820,
+       1.6
+      ],
+      "a": [
+       700,
+       800,
+       1.9
+      ]
+     }
+    ],
+    [
+     2.9,
+     {
+      "dibujo": "primer",
+      "p": {
+       "quien": "tu",
+       "expr": "fija",
+       "calida": 0,
+       "my": 1
+      },
+      "de": [
+       540,
+       930,
+       1.0
+      ],
+      "a": [
+       540,
+       960,
+       1.12
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "f",
+   "voz": "N",
+   "texto": "Llama al ciento doce. Habla bajo. Y di primero dónde estás.",
+   "despues": 0.4,
+   "efectos": [
+    [
+     "tono",
+     0
+    ]
+   ],
+   "plano": {
+    "movil": {
+     "v": "call",
+     "nombre": "112",
+     "ck": "3:11",
+     "desde": 2
+    },
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   }
+  },
+  {
+   "id": "g",
+   "voz": "N",
+   "texto": "Si no puedes hablar, hay una aplicación oficial para escribir a la policía. Se llama AlertCops.",
+   "despues": 0.35,
+   "efectos": [
+    [
+     "mensaje",
+     1.9
+    ]
+   ],
+   "plano": {
+    "movil": {
+     "v": "ch2",
+     "nombre": "Policía",
+     "ck": "3:12",
+     "st": "en línea",
+     "ms": [
+      {
+       "de": "me",
+       "t": "Hay alguien en mi casa",
+       "h": "3:12"
+      },
+      {
+       "de": "ot",
+       "t": "Vemos tu ubicación. ¿Dónde estás ahora?",
+       "h": "3:12",
+       "en": 2.0
+      },
+      {
+       "de": "me",
+       "t": "En mi cuarto. Encerrado",
+       "h": "3:12",
+       "en": 3.6
+      }
+     ]
+    },
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   }
+  },
+  {
+   "id": "h",
+   "voz": "N",
+   "texto": "Pero hay que instalarla antes. Hoy.",
+   "despues": 0.45,
+   "plano": {
+    "movil": {
+     "v": "ch2",
+     "nombre": "Policía",
+     "ck": "3:12",
+     "st": "en línea",
+     "ms": [
+      {
+       "de": "me",
+       "t": "Hay alguien en mi casa",
+       "h": "3:12"
+      },
+      {
+       "de": "ot",
+       "t": "Vemos tu ubicación. ¿Dónde estás ahora?",
+       "h": "3:12"
+      },
+      {
+       "de": "me",
+       "t": "En mi cuarto. Encerrado",
+       "h": "3:12"
+      },
+      {
+       "de": "ot",
+       "t": "Vamos para allá",
+       "h": "3:13"
+      }
+     ]
+    },
+    "zoom": [
+     1.05,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "i",
+   "voz": "N",
+   "texto": "Y no te enfrentes. Nada de lo que tienes vale más que tú.",
+   "despues": 0.6,
+   "plano": {
+    "dibujo": "puerta",
+    "p": {
+     "sombra": [
+      [
+       1.0,
+       0
+      ],
+      [
+       2.0,
+       1
+      ]
+     ]
+    },
+    "de": [
+     540,
+     1200,
+     1.1
+    ],
+    "a": [
+     540,
+     1330,
+     1.5
+    ]
+   }
+  },
+  {
+   "id": "j",
+   "voz": "N",
+   "texto": "Por cierto. En este vídeo, la puerta ha sonado dos veces.",
+   "despues": 0.4,
+   "efectos": [
+    [
+     "golpe",
+     2.6
+    ]
+   ],
+   "plano": {
+    "dibujo": "puerta",
+    "p": {
+     "sombra": 1
+    },
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     930,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "k",
+   "voz": "N",
+   "texto": "¿Has oído la segunda?",
+   "despues": 0.7,
+   "plano": {
+    "dibujo": "primer",
+    "p": {
+     "quien": "tu",
+     "expr": "fija",
+     "calida": 0,
+     "mx": [
+      [
+       0.3,
+       0
+      ],
+      [
+       1.0,
+       0.9
+      ]
+     ]
+    },
+    "de": [
+     540,
+     890,
+     1.1
+    ],
+    "a": [
+     540,
+     860,
+     1.35
+    ]
+   }
+  }
+ ]
+}

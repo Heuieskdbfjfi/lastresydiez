@@ -177,5 +177,90 @@
   "via": "Metricool",
   "enlace": null,
   "votos": null
+ },
+ {
+  "id": "ruido-en-casa",
+  "titulo": "3:10. Vives solo. Acabas de oír tu puerta. ¿Qué haces?",
+  "descripcion": "Qué hacer si crees que hay alguien en tu casa: no salgas a mirar, no te enfrentes, sal solo si puedes hacerlo sin cruzarte con nadie y, si no, enciérrate y llama al 112 (también valen el 091 y el 062).\n\nAlertCops es la aplicación oficial del Ministerio del Interior para avisar por escrito. Hay que instalarla y registrarse antes. No funciona en Cataluña ni en el País Vasco: allí, 112. Si puedes hablar, llama siempre al 112.\n\nFuentes: Ministerio del Interior, Guardia Civil, Policía Nacional y Consumer.\n\nSituación inventada con consejos reales. Dibujos hechos por ordenador y voz sintética. Voces: Supertonic 3.",
+  "comentario": "¿Qué prefieres, A o B? A: encerrarte y llamar. B: salir corriendo de casa. Y dime: ¿en qué segundo suena la puerta por segunda vez?",
+  "giro": "La puerta suena dos veces en el vídeo",
+  "etiquetas": [
+   "quehacersi",
+   "terror",
+   "seguridad"
+  ],
+  "estado": "programado",
+  "fecha": "2026-12-28 17:40",
+  "via": "Metricool",
+  "enlace": null,
+  "votos": null
+ },
+ {
+  "id": "armario-japon",
+  "titulo": "Le faltaba comida en la nevera. No vivía solo | Caso real",
+  "descripcion": "Un hombre que vivía solo echaba en falta comida. Puso cámaras y descubrió por qué. Ocurrió en Kasuya (Fukuoka, Japón) en mayo de 2008.\n\nFuentes: NBC News, AP (Dawn), Irish Examiner y China Daily, mayo y junio de 2008. Según la policía, la mujer no estuvo allí todos los días de ese año.\n\nBasado en hechos reales. Recreación con dibujos hechos por ordenador y voz sintética. Voces: Supertonic 3.",
+  "comentario": "¿Qué prefieres, A o B? A: denunciarla. B: ayudarla. Y vuelve al principio: cuando él duerme, mira el armario.",
+  "giro": "Llevaba un año viviendo en su armario",
+  "etiquetas": [
+   "casosreales",
+   "terror",
+   "misterio"
+  ],
+  "estado": "programado",
+  "fecha": "2026-12-29 17:40",
+  "via": "Metricool",
+  "enlace": null,
+  "votos": null
+ },
+ {
+  "id": "voz-1977",
+  "titulo": "Una voz interrumpió las noticias. Nunca se supo quién era | Caso real",
+  "descripcion": "El 26 de noviembre de 1977, a las 17:10, una voz sustituyó durante unos minutos el sonido de las noticias en el sur de Inglaterra. Nadie fue identificado.\n\nFuentes: Wikipedia (Southern Television broadcast interruption, con prensa de la época) y Discovery UK. La frase que se oye es una recreación: los periódicos no se pusieron de acuerdo en las palabras exactas.\n\nBasado en hechos reales. Recreación con dibujos hechos por ordenador y voz sintética. Voces: Supertonic 3.",
+  "comentario": "¿Qué prefieres, A o B? A: pensar que fue una broma. B: pensar que fue un aviso. Vuelve a mirar la antena: hay alguien.",
+  "giro": "Al acabar, la televisión siguió con dibujos animados; nadie supo quién fue",
+  "etiquetas": [
+   "casosreales",
+   "misterio",
+   "terror"
+  ],
+  "estado": "programado",
+  "fecha": "2026-12-31 17:40",
+  "via": "Metricool",
+  "enlace": null,
+  "votos": null
+ },
+ {
+  "id": "hombre-pared",
+  "titulo": "Vivió 30 años detrás de una pared de su casa | Caso real",
+  "descripcion": "Manuel Cortés, último alcalde republicano de Mijas (Málaga), estuvo escondido en su propia casa desde el final de la Guerra Civil hasta 1969. Hoy se puede visitar una recreación de su escondite en la Casa Museo de Mijas.\n\nFuentes: Ayuntamiento de Mijas (Turismo), revista Time (1969) y Ronald Fraser, «Escondido».\n\nBasado en hechos reales. Recreación con dibujos hechos por ordenador y voz sintética. Voces: Supertonic 3.",
+  "comentario": "¿Qué prefieres, A o B? A: vivir escondido. B: arriesgarte a salir. Se le conoce como «el topo de Mijas», y su escondite se puede visitar.",
+  "giro": "Vio la boda de su hija por un agujero",
+  "etiquetas": [
+   "casosreales",
+   "historiadeespaña",
+   "misterio"
+  ],
+  "estado": "programado",
+  "fecha": "2027-01-01 17:40",
+  "via": "Metricool",
+  "enlace": null,
+  "votos": null
+ },
+ {
+  "id": "secuestro",
+  "titulo": "¿Sobrevivirías a un secuestro? 8 decisiones, A o B",
+  "descripcion": "Vídeo largo (4:35). Ocho decisiones A o B con consejos reales.",
+  "comentario": "¿Cuántas has acertado de 8? Y la última: ¿qué prefieres, A o B? A: llamar a la policía. B: cerrar la persiana.",
+  "giro": "El tren y las cuatro campanadas del encierro se oyen desde su propia casa: lo tuvieron enfrente",
+  "etiquetas": [
+   "quehacersi",
+   "supervivencia",
+   "suspense"
+  ],
+  "estado": "programado",
+  "fecha": "2026-12-30 19:10",
+  "via": "Metricool",
+  "enlace": null,
+  "votos": null
  }
 ]

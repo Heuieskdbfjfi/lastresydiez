@@ -23,3 +23,6 @@ Imágenes ya hechas: `p3/foto.png` (hombre dormido visto entre lamas), `p3/senta
 Imágenes nuevas: `p3/room.py` (muebles, luces, cuerpo) y `p3/s5.py`, `s7.py`, `s9.py` como ejemplos; con 720x1280 y 28 muestras salen en 1-3 minutos. No hace falta gran realismo.
 
 Escenarios del 27-12-2026: taxi (`otra` segunda bufanda, `movil`), retro (retrovisor: `quien`,`mx`), calle (`luzv`,`otro`,`mano`), sala (sofá y pierna escayolada: `bajo` ojos, `harina`), rellano (`manos`), harina (`n` huellas, `luz`, `otro`), bajo (bajo el sofá: `n`,`ojos`), portal (`otro`,`telefono`), cartel, caja (`abre`,`lara`), abrigo (`suena`). Personajes nuevos en `NV`: viajero, taxista, pata, vecina, lara. Efectos nuevos: corre, pisa. Guiones en `kit/guiones_2026_12_27.py`.
+
+## Escenarios de casos reales (27-12-2026)
+`nevera`, `dormjp` (dormitorio con armario; `ojos`), `casa` (policías), `hueco` (escalera con escondite; `corte`), `agujero`, `sol`, `tele` (salón de los 70; `onda`), `antena`. Personajes: solo, sin, manuel, manuelv, juliana, novia, tu, locutor. Los guiones están en `kit/guiones_reales.py`.

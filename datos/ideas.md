@@ -16,3 +16,11 @@ Marca con [x] las hechas y añade ideas nuevas al final. Nunca repitas giro.
 ## Caminos pensados para las historias votadas (se escriben tras contar votos)
 - **Los pasos, parte 2** — A (mirar debajo del sofá): están sus propios zapatos, llenos de harina y todavía calientes. B (llamar a la vecina): contesta ella, extrañada: «Pero si está usted aquí, conmigo».
 - **El cartel, parte 2** — A (contestar): la voz dice «Bien. Ahora póntelo»; quien llama la ve. B (tirar el abrigo y huir): baja al portal y el cartel ha cambiado: ahora dice «vista por última vez sin abrigo».
+
+## Casos reales y «¿qué hacer si…?» (desde el 27-12-2026)
+- [x] **3:10, oyes tu puerta** (`ruido-en-casa`)
+- [x] **La mujer del armario, Japón 2008** (`armario-japon`)
+- [x] **La voz que se coló en las noticias, 1977** (`voz-1977`)
+- [x] **El topo de Mijas** (`hombre-pared`)
+- [x] **Largo: ¿Sobrevivirías a un secuestro? 8 decisiones** (`largos/secuestro`). Giro: el tren y las cuatro campanadas se oyen desde su propia casa.
+- [ ] **Largo: otra situación jugada a 8 decisiones A o B** (perderse en la montaña, quedarse encerrado en un sitio cerrado), si el del secuestro funciona.

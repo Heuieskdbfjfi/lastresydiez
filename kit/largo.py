@@ -38,12 +38,28 @@ if M=="sonido":
         for k in range(4):x=tt(.2);z.add("F",z.lp(n(.2),420)*np.exp(-x*38),t+k*.46,.75)
     def gota(t):x=tt(.5);z.add("F",z.wet(np.sin(2*np.pi*np.cumsum(620+900*np.exp(-x*0)*x*3)/SR)*np.exp(-x*26),.5)[:SR],t,.35)
     def ladrillo(t):x=tt(.25);z.add("F",z.lp(n(.25),1500)*np.exp(-x*42)+.6*np.sin(2*np.pi*140*x)*np.exp(-x*36),t,.5)
-    F={"golpe":lambda t:(z.riser(t,1.0,.13),z.sub(t,.75,64)),"susto":lambda t:(z.riser(t,1.9,.26),z.sub(t,1.05,70)),"golpes":z.golpes,"crujido":lambda t:z.creak(t,1.1,.28),"mensaje":z.msg,"click":z.click,"llaves":z.llaves,"tecla":lambda t:z.tick(t,.2),"tono":lambda t:z.add("F",z.bp(np.sin(2*np.pi*425*tt(.6)),300,3000),t,.09),
+    def campana(t):
+        x=tt(3.2);y=sum(a*np.sin(2*np.pi*f*x)*np.exp(-x*k) for f,a,k in((392,1,1.5),(784,.6,2.2),(932,.45,2.8),(1174,.35,3.4),(196,.5,1.1),(1568,.2,5)));z.add("F",z.wet(y*np.minimum(1,x*300),.35)[:int(3.6*SR)],t,.10)
+    def tren(t):
+        x=tt(2.6);e=np.sin(np.pi*x/2.6)**1.4;z.add("F",z.lp(n(2.6),420)*e,t,.55)
+        for i in range(9):
+            for o in(0,.09):q=t+.15+i*.27+o;w=tt(.12);z.add("F",(z.bp(n(.12),200,1500)*np.exp(-w*45)),q,.30*np.sin(np.pi*(i+1)/10))
+    def frena(t):x=tt(.9);f=np.cumsum(np.interp(x,[0,.9],[1750,900]))/SR;z.add("F",(np.sin(2*np.pi*f)*.25+z.bp(n(.9),900,3000)*.6)*np.minimum(1,x*20)*np.minimum(1,(.9-x)*6),t,.20)
+    def portazo(t):x=tt(.7);z.add("F",z.wet(z.lp(n(.7),900)*np.exp(-x*20)+1.2*np.sin(2*np.pi*np.cumsum(80*np.exp(-x*6))/SR)*np.exp(-x*9),.4)[:SR],t,.9)
+    def motor(t):x=tt(5);z.add("F",z.lp(S.sawtooth(2*np.pi*np.cumsum(46+7*np.sin(x*1.3))/SR)+.5*n(5),260)*np.minimum(1,x*2)*np.minimum(1,(5-x)*1.2),t,.30)
+    def rasca(t):x=tt(.28);z.add("F",z.bp(n(.28),1500,6000)*np.sin(np.pi*x/.28),t,.22)
+    F={"campana":campana,"tren":tren,"frena":frena,"portazo":portazo,"motor":motor,"rasca":rasca,"golpe":lambda t:(z.riser(t,1.0,.13),z.sub(t,.75,64)),"susto":lambda t:(z.riser(t,1.9,.26),z.sub(t,1.05,70)),"golpes":z.golpes,"crujido":lambda t:z.creak(t,1.1,.28),"mensaje":z.msg,"click":z.click,"llaves":z.llaves,"tecla":lambda t:z.tick(t,.2),"tono":lambda t:z.add("F",z.bp(np.sin(2*np.pi*425*tt(.6)),300,3000),t,.09),
        "hueco":hueco,"hueco2":lambda t:hueco(t,1.25),"camara":camara,"cinta":cinta,"papel":papel,"frota":frota,"respira":respira,"viento":viento,"pasos":pasos,"gota":gota,"ladrillo":ladrillo}
     for l in g.G:
         for k,o in l[5]:F[k](max(.02,T[l[0]][0]+o))
         if op[l[0]].get("tel"):z.linea(*T[l[0]])
-    z.latido(T["g2"][0],T["g4"][1]);z.latido(T["k4"][0],T["k8"][1]+.6);z.latido(T["l2"][0],T["m1"][1]);z.latido(T["p2"][0],T["p4"][1]+1)
+    for a,b in getattr(g,"LATIDOS",[("g2","g4"),("k4","k8"),("l2","m1"),("p2","p4")]):z.latido(T[a][0],T[b][1]+.5)
+    for l in g.G:
+        if "elige" in op[l[0]]:
+            f=T[l[0]][1]+l[3]*1.25
+            for q in(3,2,1):z.tick(f-q,.30)
+            z.click(f,.5)
+        if "sol" in op[l[0]]:z.msg(T[l[0]][0]+.05,.10)
     MU=np.zeros(int(END*SR)+SR);Q=g.MUSICA
     for i,(k,e,sem,v) in enumerate(Q):
         a=0 if i==0 else T[k][0]-.3;b=T[Q[i+1][0]][0]-.3 if i+1<len(Q) else END;u=i+1==len(Q);d=b-a+(0 if u else 1.2);m=(mu.musica(d,e,sem,FIN-a) if u else mu.musica(d+8,e,sem))[:int(d*SR)]
@@ -52,6 +68,7 @@ if M=="sonido":
         j=int(a*SR);MU[j:j+len(m)]+=m*v
     z.termina(X,T,[k for k in op if op[k].get("tel")],corte=FIN,mus=MU,gm=.27);subprocess.run('ffmpeg -y -loglevel error -i mix.wav -af acompressor=threshold=-20dB:ratio=2.2:attack=8:release=160,loudnorm=I=-14:TP=-1.5:LRA=11 -ar 48000 -c:a aac -b:a 256k a.m4a'.split(),check=True);sys.exit()
 import dibujo_largo as DL
+if any('elige' in l[-1] for l in g.G if len(l)>6) or getattr(g,'DIBUJOS',0):import dibujo_largo2 as DX
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
 W,H=1920,1080;FB=[f for f in subprocess.run("fc-list | grep Montserrat | cut -d: -f1",shell=True,capture_output=True,text=True).stdout.split("\n") if f and "Italic" not in f][0]
 def font(z):f=ImageFont.truetype(FB,z);f.set_variation_by_axes([750]);return f
@@ -75,19 +92,25 @@ def sub(q,otra):
 E_=lambda a,b,u:a+(b-a)*u;_F=None
 def pinta(p,t):
     a,(_,n,pa,c0,c1),b=p;u=min(1,max(0,(t-a)/(b-a)));u=u*u*(3-2*u);return DL.escena(n,pa,t,tuple(E_(x,y,u) for x,y in zip(c0,c1)),t-a)
+EL={}
+for i,l in enumerate(g.G):
+    if "elige" in op[l[0]]:s_=next((m for m in g.G[i+1:i+2] if "sol" in op[m[0]]),None);EL[l[0]]=(*op[l[0]]["elige"],T[l[0]][0],T[l[0]][1]+l[3]*1.25,(T[s_[0]][0],op[s_[0]]["sol"]) if s_ else None)
 CO=[T[k][0]-.25 for k in g.CORTES]
 def frame(i):
     global _F
     t=i/30
     if t>=FIN:
         if _F is None:_F=pinta(PL[-1],FIN-.04)
-        fr=DL.final(t-FIN,g.FIN["A"],g.FIN["B"],_F)
+        fr=DL.final(t-FIN,g.FIN["A"],g.FIN["B"],_F,quien=g.FIN.get("quien","adri"))
         if END-t<.5:fr=cv2.convertScaleAbs(fr,alpha=max(0,(END-t)/.5))
         return DL.grano(fr,i)
     fr=DL.grano(pinta([p for p in PL if p[0]<=t][-1],t),i).copy()
     for c in CO:
         d=abs(t-c)
         if d<.28:fr=cv2.convertScaleAbs(fr,alpha=d/.28)
+    for k,(n_,A_,B_,a,f,d) in EL.items():
+        if a+.2<=t<f:return DX.tarjetas(fr,t-a-.2,n_,A_,B_,f-a-.2)
+        if d and d[0]<=t<d[0]+2.6:fr=DX.tarjetas(fr,t-d[0],n_,A_,B_,0,d[1])
     for a,b,q,o in CH:
         if a<=t<b+.06:al,co=sub(q,o);y=900;r=fr[y:y+130].astype(np.float32);fr[y:y+130]=(r*(1-al)+co*al).astype(np.uint8);break
     return fr

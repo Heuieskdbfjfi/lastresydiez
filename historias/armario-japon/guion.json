@@ -1,0 +1,566 @@
+{
+ "id": "armario-japon",
+ "titulo": "Le faltaba comida en la nevera. No vivía solo | Caso real",
+ "descripcion": "Un hombre que vivía solo echaba en falta comida. Puso cámaras y descubrió por qué. Ocurrió en Kasuya (Fukuoka, Japón) en mayo de 2008.\n\nFuentes: NBC News, AP (Dawn), Irish Examiner y China Daily, mayo y junio de 2008. Según la policía, la mujer no estuvo allí todos los días de ese año.\n\nBasado en hechos reales. Recreación con dibujos hechos por ordenador y voz sintética. Voces: Supertonic 3.",
+ "comentario": "¿Qué prefieres, A o B? A: denunciarla. B: ayudarla. Y vuelve al principio: cuando él duerme, mira el armario.",
+ "giro": "Llevaba un año viviendo en su armario",
+ "etiquetas": [
+  "casosreales",
+  "terror",
+  "misterio"
+ ],
+ "voces": {
+  "N": 12
+ },
+ "musica": {
+  "estilo": "pulso",
+  "semilla": 51
+ },
+ "miniatura": {
+  "dibujo": "dormjp",
+  "p": {
+   "ojos": 1
+  },
+  "lineas": [
+   "NO VIVÍA",
+   "SOLO"
+  ],
+  "etiqueta": "CASO REAL",
+  "foco": [
+   540,
+   860,
+   1.12
+  ],
+  "brillo": 1.5
+ },
+ "fin": {
+  "pregunta": "¿Qué prefieres,|A o B?",
+  "A": "Denunciarla",
+  "B": "Ayudarla",
+  "pie": "",
+  "quien": "solo",
+  "voz": "¿Qué prefieres? ¿A, o be?",
+  "seg": 2.8,
+  "tras": 0.45
+ },
+ "lineas": [
+  {
+   "id": "a",
+   "voz": "N",
+   "texto": "Este hombre vivía solo. Y cada vez le faltaba más comida.",
+   "despues": 0.35,
+   "efectos": [
+    [
+     "click",
+     0.05
+    ],
+    [
+     "golpe",
+     2.4
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "nevera",
+      "p": {
+       "n": [
+        [
+         0,
+         6
+        ],
+        [
+         2.6,
+         3
+        ]
+       ],
+       "mano": 0.3
+      },
+      "de": [
+       540,
+       900,
+       1.0
+      ],
+      "a": [
+       700,
+       860,
+       1.25
+      ]
+     }
+    ],
+    [
+     2.0,
+     {
+      "dibujo": "nevera",
+      "p": {
+       "n": 3,
+       "expr": "fija",
+       "mano": 0
+      },
+      "de": [
+       720,
+       820,
+       1.4
+      ],
+      "a": [
+       780,
+       820,
+       1.7
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "b",
+   "voz": "N",
+   "texto": "Pasó de verdad. En Japón, en dos mil ocho.",
+   "despues": 0.4,
+   "plano": {
+    "dibujo": "dormjp",
+    "p": {
+     "ojos": [
+      [
+       1.2,
+       0
+      ],
+      [
+       1.6,
+       1
+      ]
+     ]
+    },
+    "de": [
+     540,
+     1060,
+     1.0
+    ],
+    "a": [
+     540,
+     960,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "voz": "N",
+   "texto": "La puerta no estaba forzada. No faltaba dinero. Solo comida.",
+   "despues": 0.4,
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "casa",
+      "p": {},
+      "de": [
+       540,
+       1000,
+       1.0
+      ],
+      "a": [
+       540,
+       1080,
+       1.2
+      ]
+     }
+    ],
+    [
+     2.6,
+     {
+      "dibujo": "primer",
+      "p": {
+       "quien": "solo",
+       "expr": "normal",
+       "calida": 0,
+       "mx": 0.3
+      },
+      "de": [
+       540,
+       920,
+       1.0
+      ],
+      "a": [
+       540,
+       890,
+       1.12
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "d",
+   "voz": "N",
+   "texto": "Así que puso cámaras, conectadas a su móvil.",
+   "despues": 0.35,
+   "efectos": [
+    [
+     "click",
+     0.2
+    ]
+   ],
+   "plano": {
+    "dibujo": "nevera",
+    "p": {
+     "quien": "",
+     "ab": 0
+    },
+    "de": [
+     540,
+     900,
+     1.0
+    ],
+    "a": [
+     540,
+     880,
+     1.06
+    ],
+    "cam": {
+     "n": "CÁMARA 1",
+     "t": "COCINA",
+     "reloj": [
+      21,
+      40,
+      5
+     ]
+    }
+   }
+  },
+  {
+   "id": "e",
+   "voz": "N",
+   "texto": "Un día, estando fuera de casa, miró la pantalla.",
+   "despues": 0.35,
+   "plano": {
+    "dibujo": "primer",
+    "p": {
+     "quien": "solo",
+     "expr": "normal",
+     "calida": 0,
+     "my": 1
+    },
+    "de": [
+     540,
+     920,
+     1.0
+    ],
+    "a": [
+     540,
+     950,
+     1.15
+    ]
+   }
+  },
+  {
+   "id": "f",
+   "voz": "N",
+   "texto": "Alguien caminaba por su cocina.",
+   "despues": 0.9,
+   "efectos": [
+    [
+     "pisa",
+     0.2
+    ],
+    [
+     "susto",
+     1.6
+    ]
+   ],
+   "plano": {
+    "dibujo": "nevera",
+    "p": {
+     "quien": "sin",
+     "n": 3,
+     "x": [
+      [
+       0,
+       -120
+      ],
+      [
+       2.4,
+       430
+      ]
+     ],
+     "mano": [
+      [
+       1.8,
+       0
+      ],
+      [
+       2.6,
+       1
+      ]
+     ]
+    },
+    "de": [
+     540,
+     900,
+     1.0
+    ],
+    "a": [
+     520,
+     880,
+     1.18
+    ],
+    "cam": {
+     "n": "CÁMARA 1",
+     "t": "COCINA",
+     "reloj": [
+      22,
+      12,
+      30
+     ]
+    }
+   }
+  },
+  {
+   "id": "g",
+   "voz": "N",
+   "texto": "Llamó a la policía. Cuando llegaron, la puerta estaba cerrada con llave. Y las ventanas, también.",
+   "despues": 0.45,
+   "efectos": [
+    [
+     "golpes",
+     1.5
+    ]
+   ],
+   "plano": {
+    "dibujo": "casa",
+    "p": {
+     "poli": 1
+    },
+    "de": [
+     540,
+     1050,
+     1.0
+    ],
+    "a": [
+     540,
+     1080,
+     1.25
+    ]
+   }
+  },
+  {
+   "id": "h",
+   "voz": "N",
+   "texto": "Quien fuera, seguía dentro.",
+   "despues": 0.7,
+   "efectos": [
+    [
+     "golpe",
+     1.1
+    ]
+   ],
+   "plano": {
+    "dibujo": "casa",
+    "p": {
+     "ojos": [
+      [
+       0.5,
+       0
+      ],
+      [
+       1.0,
+       1
+      ]
+     ]
+    },
+    "de": [
+     640,
+     1000,
+     1.5
+    ],
+    "a": [
+     740,
+     990,
+     2.2
+    ]
+   }
+  },
+  {
+   "id": "i",
+   "voz": "N",
+   "texto": "Buscaron por toda la casa. Y en una habitación, abrieron el armario.",
+   "despues": 0.5,
+   "efectos": [
+    [
+     "crujido",
+     3.0
+    ],
+    [
+     "susto",
+     3.9
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "dormjp",
+      "p": {
+       "duerme": 0,
+       "poli": 1,
+       "luz": 0.5
+      },
+      "de": [
+       540,
+       960,
+       1.0
+      ],
+      "a": [
+       540,
+       900,
+       1.15
+      ]
+     }
+    ],
+    [
+     2.3,
+     {
+      "dibujo": "dormjp",
+      "p": {
+       "duerme": 0,
+       "luz": 0.7,
+       "abre": [
+        [
+         1.0,
+         0
+        ],
+        [
+         2.0,
+         1
+        ]
+       ],
+       "ella": 1
+      },
+      "de": [
+       600,
+       700,
+       1.3
+      ],
+      "a": [
+       690,
+       640,
+       1.8
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "j",
+   "voz": "N",
+   "texto": "Había una mujer. Encogida, en la parte de arriba. Con su propio colchón.",
+   "despues": 0.45,
+   "plano": {
+    "dibujo": "dormjp",
+    "p": {
+     "duerme": 0,
+     "luz": 0.8,
+     "abre": 1,
+     "ella": 1,
+     "mira": [
+      [
+       0,
+       -0.6
+      ],
+      [
+       1.5,
+       0.2
+      ]
+     ]
+    },
+    "de": [
+     700,
+     640,
+     1.9
+    ],
+    "a": [
+     720,
+     640,
+     2.3
+    ]
+   }
+  },
+  {
+   "id": "k",
+   "voz": "N",
+   "texto": "No tenía casa. Entró un día en que él se dejó la puerta abierta.",
+   "despues": 0.4,
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "primer",
+      "p": {
+       "quien": "sin",
+       "expr": "normal",
+       "calida": 0,
+       "my": 0.5
+      },
+      "de": [
+       540,
+       920,
+       1.0
+      ],
+      "a": [
+       540,
+       890,
+       1.12
+      ]
+     }
+    ],
+    [
+     1.5,
+     {
+      "dibujo": "casa",
+      "p": {},
+      "de": [
+       540,
+       1150,
+       1.6
+      ],
+      "a": [
+       540,
+       1170,
+       2.0
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "m",
+   "voz": "N",
+   "texto": "De eso hacía un año.",
+   "despues": 0.9,
+   "efectos": [
+    [
+     "golpe",
+     0.9
+    ]
+   ],
+   "plano": {
+    "dibujo": "primer",
+    "p": {
+     "quien": "solo",
+     "expr": "susto",
+     "calida": 0
+    },
+    "de": [
+     540,
+     890,
+     1.1
+    ],
+    "a": [
+     540,
+     860,
+     1.4
+    ]
+   }
+  }
+ ]
+}

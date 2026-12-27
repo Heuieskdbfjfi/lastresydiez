@@ -1,0 +1,384 @@
+{
+ "id": "voz-1977",
+ "titulo": "Una voz interrumpió las noticias. Nunca se supo quién era | Caso real",
+ "descripcion": "El 26 de noviembre de 1977, a las 17:10, una voz sustituyó durante unos minutos el sonido de las noticias en el sur de Inglaterra. Nadie fue identificado.\n\nFuentes: Wikipedia (Southern Television broadcast interruption, con prensa de la época) y Discovery UK. La frase que se oye es una recreación: los periódicos no se pusieron de acuerdo en las palabras exactas.\n\nBasado en hechos reales. Recreación con dibujos hechos por ordenador y voz sintética. Voces: Supertonic 3.",
+ "comentario": "¿Qué prefieres, A o B? A: pensar que fue una broma. B: pensar que fue un aviso. Vuelve a mirar la antena: hay alguien.",
+ "giro": "Al acabar, la televisión siguió con dibujos animados; nadie supo quién fue",
+ "etiquetas": [
+  "casosreales",
+  "misterio",
+  "terror"
+ ],
+ "voces": {
+  "N": 9,
+  "V": 11
+ },
+ "musica": {
+  "estilo": "pulso",
+  "semilla": 53
+ },
+ "miniatura": {
+  "dibujo": "tele",
+  "p": {
+   "onda": 1
+  },
+  "lineas": [
+   "¿QUIÉN",
+   "HABLABA?"
+  ],
+  "etiqueta": "CASO REAL · 1977",
+  "foco": [
+   540,
+   860,
+   1.12
+  ],
+  "brillo": 1.3
+ },
+ "fin": {
+  "pregunta": "¿Qué prefieres,|A o B?",
+  "A": "Pensar que fue una broma",
+  "B": "Pensar que fue un aviso",
+  "pie": "",
+  "quien": "hija",
+  "voz": "¿Qué prefieres? ¿A, o be?",
+  "seg": 2.8,
+  "tras": 0.45
+ },
+ "lineas": [
+  {
+   "id": "a",
+   "voz": "N",
+   "texto": "Una voz se coló en las noticias. Casi cincuenta años después, nadie sabe de quién era.",
+   "despues": 0.4,
+   "efectos": [
+    [
+     "golpe",
+     1.4
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "tele",
+      "p": {
+       "onda": [
+        [
+         0.8,
+         0
+        ],
+        [
+         1.4,
+         1
+        ]
+       ]
+      },
+      "de": [
+       540,
+       960,
+       1.0
+      ],
+      "a": [
+       500,
+       860,
+       1.35
+      ]
+     }
+    ],
+    [
+     3.4,
+     {
+      "dibujo": "antena",
+      "p": {},
+      "de": [
+       540,
+       900,
+       1.0
+      ],
+      "a": [
+       540,
+       760,
+       1.15
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "b",
+   "voz": "N",
+   "texto": "Inglaterra, mil novecientos setenta y siete. Sábado, cinco y diez de la tarde.",
+   "despues": 0.35,
+   "plano": {
+    "dibujo": "tele",
+    "p": {},
+    "de": [
+     540,
+     1050,
+     1.0
+    ],
+    "a": [
+     520,
+     960,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "voz": "N",
+   "texto": "El presentador sigue moviendo los labios. Pero ya no se oye su voz.",
+   "despues": 0.5,
+   "efectos": [
+    [
+     "click",
+     2.1
+    ]
+   ],
+   "plano": {
+    "dibujo": "tele",
+    "p": {
+     "onda": [
+      [
+       2.0,
+       0
+      ],
+      [
+       3.0,
+       0.55
+      ]
+     ],
+     "familia": 0
+    },
+    "de": [
+     490,
+     850,
+     1.5
+    ],
+    "a": [
+     485,
+     850,
+     1.9
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "voz": "N",
+   "texto": "Se oye otra.",
+   "despues": 0.4,
+   "efectos": [
+    [
+     "susto",
+     0.7
+    ]
+   ],
+   "plano": {
+    "dibujo": "tele",
+    "p": {
+     "onda": 1,
+     "familia": 0
+    },
+    "de": [
+     485,
+     850,
+     1.9
+    ],
+    "a": [
+     485,
+     850,
+     2.2
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "voz": "V",
+   "texto": "Dejad las armas. Os queda poco tiempo.",
+   "despues": 0.6,
+   "tel": 1,
+   "plano": {
+    "dibujo": "tele",
+    "p": {
+     "onda": 1
+    },
+    "de": [
+     540,
+     980,
+     1.0
+    ],
+    "a": [
+     520,
+     900,
+     1.2
+    ]
+   }
+  },
+  {
+   "id": "f",
+   "voz": "N",
+   "texto": "Decía venir de fuera de la Tierra. Y habló durante varios minutos.",
+   "despues": 0.4,
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "primer",
+      "p": {
+       "quien": "hija",
+       "expr": "susto",
+       "calida": 0,
+       "mx": -0.3
+      },
+      "de": [
+       540,
+       900,
+       1.05
+      ],
+      "a": [
+       540,
+       880,
+       1.2
+      ]
+     }
+    ],
+    [
+     2.3,
+     {
+      "dibujo": "tele",
+      "p": {
+       "onda": 1
+      },
+      "de": [
+       520,
+       900,
+       1.2
+      ],
+      "a": [
+       500,
+       870,
+       1.4
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "g",
+   "voz": "N",
+   "texto": "Luego, se fue. Y empezaron los dibujos animados.",
+   "despues": 0.6,
+   "efectos": [
+    [
+     "click",
+     0.05
+    ]
+   ],
+   "plano": {
+    "dibujo": "tele",
+    "p": {
+     "pantalla": "dibujos"
+    },
+    "de": [
+     540,
+     960,
+     1.05
+    ],
+    "a": [
+     520,
+     900,
+     1.25
+    ]
+   }
+  },
+  {
+   "id": "h",
+   "voz": "N",
+   "texto": "La policía recibió decenas de llamadas.",
+   "despues": 0.35,
+   "efectos": [
+    [
+     "tono",
+     0
+    ]
+   ],
+   "plano": {
+    "movil": {
+     "v": "call",
+     "nombre": "Policía",
+     "ck": "17:20",
+     "desde": 12
+    },
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "i",
+   "voz": "N",
+   "texto": "Los técnicos descubrieron cómo se hizo. Alguien había puesto un pequeño emisor, muy cerca de esta antena.",
+   "despues": 0.45,
+   "efectos": [
+    [
+     "pisa",
+     2.9
+    ]
+   ],
+   "plano": {
+    "dibujo": "antena",
+    "p": {
+     "hombre": [
+      [
+       2.6,
+       0
+      ],
+      [
+       4.2,
+       1
+      ]
+     ]
+    },
+    "de": [
+     540,
+     820,
+     1.0
+    ],
+    "a": [
+     380,
+     1250,
+     1.45
+    ]
+   }
+  },
+  {
+   "id": "j",
+   "voz": "N",
+   "texto": "Lo que nunca descubrieron fue quién.",
+   "despues": 0.9,
+   "efectos": [
+    [
+     "golpe",
+     1.6
+    ]
+   ],
+   "plano": {
+    "dibujo": "antena",
+    "p": {
+     "hombre": 1
+    },
+    "de": [
+     300,
+     1350,
+     1.7
+    ],
+    "a": [
+     230,
+     1350,
+     2.5
+    ]
+   }
+  }
+ ]
+}

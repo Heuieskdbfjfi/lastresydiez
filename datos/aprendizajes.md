@@ -10,3 +10,6 @@
 - Palabras que las voces dicen mal: «escayola», «eché», «lo oí». Mejor decirlo de otra manera.
 - 27-12-2026: Artur quiere voces nuevas: hombre maduro, grave, castellano, muy expresivo (le gustan Damián, Martin Osborne y Javier de ElevenLabs). Se le han enviado seis propias, A a F (`kit/voces_nuevas/seis.py`). NO usarlas en vídeos hasta que él elija; mientras tanto siguen las 9, 11, 12, 22 y 24. Tampoco copiar las de ElevenLabs.
 - 27-12-2026 (15:18): Artur decide dejar las voces como estaban. Siguen las 9, 11, 12, 22 y 24; las de prueba A a F no se usan y no hay que volver a proponerlas si él no lo pide.
+
+- 27-12-2026 (investigación): ideas muy copiadas en YouTube, no usar: «normas para una noche en una casa», «41 horas en un ascensor» (decenas de copias con unas 1.000 visitas). Con mucha demanda: «qué hacer si…» (hay un Short con 14 millones) y vídeos sobre secuestros (1,8 a 2,5 millones). No se encontró ninguno que se juegue a decisiones A o B: esa es nuestra diferencia. La demanda del tema no garantiza nuestras visitas.
+- 27-12-2026: Artur abre el canal a casos reales y a «¿qué hacer si…?», sin que tengan que ser de terror. Primera tanda: 4 Shorts a las 17:40 (hueco extra) y el largo «¿Sobrevivirías a un secuestro?». Comparar con las historias inventadas cuando haya 10 vídeos y 48 h.

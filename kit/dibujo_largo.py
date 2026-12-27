@@ -355,7 +355,8 @@ def grano(a,i):
 def escena(n,p,t,cam=(960,540,1),tl=0):
     s=C.ImageSurface(C.FORMAT_RGB24,W,H);c=C.Context(s);x,y,z=cam;x+=math.sin(t*.9)*3;y+=math.sin(t*1.3+1)*3;c.translate(W/2,H/2);c.scale(z,z);c.translate(-x,-y);ES[n](L(c,t),P(p,_t=tl))
     a=np.frombuffer(s.get_data(),np.uint8).reshape(H,W,4)[...,:3].copy();return cv2.multiply(a,_V[1 if n in CLARA else 0],scale=max(p.get("luz",1) if not isinstance(p.get("luz",1),list) else 1,.0)**.6/255 if n in("salon","cocina") else 1/255)
-def final(t,A,B,fondo,pie="Te leo en los comentarios"):
+FINAL={}
+def final(t,A,B,fondo,pie="Te leo en los comentarios",quien="adri"):
     u=ease(t/.4);f=cv2.resize(cv2.GaussianBlur(cv2.resize(fondo,(W//4,H//4),interpolation=cv2.INTER_AREA),(0,0),9),(W,H));f=cv2.addWeighted(fondo,1-u,cv2.convertScaleAbs(f,alpha=.40),u,0)
     buf=bytearray(np.dstack([f,np.full((H,W),255,np.uint8)]).tobytes());s=C.ImageSurface.create_for_data(buf,C.FORMAT_RGB24,W,H,W*4);c=C.Context(s);l=L(c,t);salto=lambda x:(lambda x:1+2.2*(x-1)**3+1.2*(x-1)**2)(min(1,max(0,x)))
     if t>.1:u=ease((t-.1)/.3);l.txt(960,206+(1-u)*30,"¿Qué prefieres, A o B?",112,(0,0,0),centro=True,al=.7*u);l.txt(960,200+(1-u)*30,"¿Qué prefieres, A o B?",112,(1,1,1),centro=True,al=u)
@@ -365,5 +366,6 @@ def final(t,A,B,fondo,pie="Te leo en los comentarios"):
             xc=520+i*880;z=salto(x)*(1+.012*math.sin(t*4+i*2));c.save();c.translate(xc,380);c.scale(z,z);c.translate(-xc,-380);l.red(xc-400,290,800,180,52,(.10,.13,.21),0);l.red(xc-400,290,800,180,52,None,10,col);l.circ(xc-306,380,60,col,0);l.txt(xc-306,410,k,84,INK,centro=True);l.txt(xc-215,400,tx,58,(1,1,1));c.restore()
     if t>1.4:l.txt(960,570,pie,50,CAL,centro=True,al=ease((t-1.4)/.3))
     u=ease((t-.3)/.45)
-    if u>0:y=800+(1-u)*420;mx=-.9 if (t%1.8)<.9 else .9;l.pts([(700,1300),(740,y+210),(870,y+150),(1050,y+150),(1180,y+210),(1220,1300)],13,INK,True,VERDE);l.pts([(960,y+80),(960,y+160)],62,INK);l.pts([(960,y+80),(960,y+160)],44,PIEL);cara(l,960,y,130,"adri","normal",(mx,-.8));pelo(l,960,y,130,False,(mx,-.8));etiqueta(l,960,y+158,1.6)
+    if u>0 and quien in FINAL:FINAL[quien](l,c,t,u)
+    elif u>0:y=800+(1-u)*420;mx=-.9 if (t%1.8)<.9 else .9;l.pts([(700,1300),(740,y+210),(870,y+150),(1050,y+150),(1180,y+210),(1220,1300)],13,INK,True,VERDE);l.pts([(960,y+80),(960,y+160)],62,INK);l.pts([(960,y+80),(960,y+160)],44,PIEL);cara(l,960,y,130,"adri","normal",(mx,-.8));pelo(l,960,y,130,False,(mx,-.8));etiqueta(l,960,y+158,1.6)
     return np.frombuffer(s.get_data(),np.uint8).reshape(H,W,4)[...,:3].copy()
