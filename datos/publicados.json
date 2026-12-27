@@ -10,10 +10,10 @@
    "historiasdeterror",
    "suspense"
   ],
-  "estado": "programado",
+  "estado": "publicado",
   "fecha": "2026-12-26 14:10",
   "via": "Metricool",
-  "enlace": null
+  "enlace": "https://www.youtube.com/shorts/aIhncrZn50k"
  },
  {
   "id": "la-foto-1",
@@ -26,10 +26,10 @@
    "historiasdeterror",
    "suspense"
   ],
-  "estado": "programado",
+  "estado": "publicado",
   "fecha": "2026-12-26 21:10",
   "via": "Metricool",
-  "enlace": null
+  "enlace": "https://www.youtube.com/shorts/RkqrfyfHuaw"
  },
  {
   "id": "turno-de-noche-2",
@@ -127,5 +127,55 @@
   "fecha": "2026-12-27 19:10",
   "via": "Metricool",
   "enlace": null
+ },
+ {
+  "id": "el-taxi",
+  "titulo": "El taxista ya sabía mi dirección. Yo no se la había dicho",
+  "descripcion": "Coge un taxi de madrugada. El conductor ya lo ha llevado a casa esa misma noche. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
+  "comentario": "¿Qué prefieres, A o B? A: bajarme y subir a casa. B: quedarme en el taxi. Y vuelve al principio: ¿viste lo que había en el asiento, a su lado?",
+  "giro": "El taxista ya había llevado a casa a otro igual que él, que le pidió no traer al siguiente",
+  "etiquetas": [
+   "terror",
+   "historiasdeterror",
+   "suspense"
+  ],
+  "estado": "programado",
+  "fecha": "2026-12-29 14:10",
+  "via": "Buffer",
+  "enlace": null
+ },
+ {
+  "id": "los-pasos-1",
+  "titulo": "Mi vecina dice que corro de madrugada. Tengo la pierna rota | Parte 1",
+  "descripcion": "No se ha levantado del sofá en tres semanas. Pero alguien corre por su casa cada noche. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
+  "comentario": "¿Qué prefieres, A o B? A: mirar debajo del sofá. B: llamar a mi vecina. La opción más votada será la parte 2. Y mira otra vez el sofá del principio.",
+  "giro": "Las huellas en la harina acaban debajo del sofá donde duerme",
+  "etiquetas": [
+   "terror",
+   "historiasdeterror",
+   "suspense"
+  ],
+  "estado": "programado",
+  "fecha": "2026-12-30 14:10",
+  "via": "Buffer",
+  "enlace": null,
+  "votos": null
+ },
+ {
+  "id": "el-cartel-1",
+  "titulo": "Hay un cartel de desaparecida en mi portal. La de la foto soy yo | Parte 1",
+  "descripcion": "Llama al número del cartel para decir que está bien. Y le contestan que ese cartel no debería estar ahí todavía. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
+  "comentario": "¿Qué prefieres, A o B? A: contestar la llamada. B: tirar el abrigo y huir. La opción más votada será la parte 2. Y vuelve al principio: ¿quién estaba detrás del cristal?",
+  "giro": "El cartel no se ponía hasta mañana, y el abrigo rojo la espera en su puerta",
+  "etiquetas": [
+   "terror",
+   "historiasdeterror",
+   "suspense"
+  ],
+  "estado": "programado",
+  "fecha": "2026-12-30 21:10",
+  "via": "Metricool",
+  "enlace": null,
+  "votos": null
  }
 ]

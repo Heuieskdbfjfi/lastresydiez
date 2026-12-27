@@ -1,0 +1,553 @@
+{
+ "id": "los-pasos-1",
+ "titulo": "Mi vecina dice que corro de madrugada. Tengo la pierna rota | Parte 1",
+ "descripcion": "No se ha levantado del sofá en tres semanas. Pero alguien corre por su casa cada noche. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
+ "comentario": "¿Qué prefieres, A o B? A: mirar debajo del sofá. B: llamar a mi vecina. La opción más votada será la parte 2. Y mira otra vez el sofá del principio.",
+ "giro": "Las huellas en la harina acaban debajo del sofá donde duerme",
+ "etiquetas": [
+  "terror",
+  "historiasdeterror",
+  "suspense"
+ ],
+ "voces": {
+  "N": 11,
+  "V": 24
+ },
+ "musica": {
+  "estilo": "caja",
+  "semilla": 41
+ },
+ "miniatura": {
+  "dibujo": "bajo",
+  "p": {
+   "ojos": 1
+  },
+  "lineas": [
+   "NO ERAN",
+   "MIS PASOS"
+  ],
+  "etiqueta": "PARTE 1",
+  "foco": [
+   560,
+   1000,
+   1.05
+  ],
+  "brillo": 1.0
+ },
+ "fin": {
+  "pregunta": "¿Qué prefieres,|A o B?",
+  "A": "Mirar debajo del sofá",
+  "B": "Llamar a mi vecina",
+  "pie": "Seguimos con la más votada",
+  "quien": "pata",
+  "voz": "¿Qué prefieres? ¿A, o be?",
+  "seg": 2.8,
+  "tras": 0.45
+ },
+ "lineas": [
+  {
+   "id": "a",
+   "voz": "N",
+   "texto": "Mi vecina dice que corro por casa de madrugada. Tengo la pierna rota.",
+   "despues": 0.4,
+   "efectos": [
+    [
+     "golpe",
+     3.3
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "rellano",
+      "p": {
+       "expr": "normal",
+       "manos": [
+        [
+         0,
+         0.2
+        ],
+        [
+         0.8,
+         1
+        ]
+       ]
+      },
+      "de": [
+       620,
+       960,
+       1.15
+      ],
+      "a": [
+       560,
+       960,
+       1.05
+      ]
+     }
+    ],
+    [
+     2.3,
+     {
+      "dibujo": "sala",
+      "p": {
+       "bajo": [
+        [
+         0.7,
+         0
+        ],
+        [
+         1.0,
+         1
+        ]
+       ],
+       "luz": 0.7
+      },
+      "de": [
+       560,
+       960,
+       1.05
+      ],
+      "a": [
+       680,
+       1040,
+       1.5
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "b",
+   "voz": "N",
+   "texto": "Llevo tres semanas durmiendo en el sofá.",
+   "despues": 0.4,
+   "plano": {
+    "dibujo": "sala",
+    "p": {
+     "baja": 0.7,
+     "luz": 0.7
+    },
+    "de": [
+     600,
+     960,
+     1.35
+    ],
+    "a": [
+     580,
+     940,
+     1.2
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "voz": "V",
+   "texto": "Anoche, otra vez. A las tres y diez. De una punta a la otra.",
+   "despues": 0.35,
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "primer",
+      "p": {
+       "quien": "vecina",
+       "expr": "normal",
+       "calida": 0,
+       "mx": -0.4
+      },
+      "de": [
+       540,
+       930,
+       1.0
+      ],
+      "a": [
+       540,
+       900,
+       1.12
+      ]
+     }
+    ],
+    [
+     2.4,
+     {
+      "dibujo": "rellano",
+      "p": {
+       "manos": 1
+      },
+      "de": [
+       640,
+       950,
+       1.2
+      ],
+      "a": [
+       640,
+       940,
+       1.3
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "d",
+   "voz": "N",
+   "texto": "Le señalé la pierna. Y se quedó blanca.",
+   "despues": 0.5,
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "rellano",
+      "p": {
+       "expr": "normal",
+       "baja_v": [
+        [
+         0.6,
+         0
+        ],
+        [
+         1.1,
+         1
+        ]
+       ]
+      },
+      "de": [
+       400,
+       1250,
+       1.6
+      ],
+      "a": [
+       400,
+       1290,
+       1.8
+      ]
+     }
+    ],
+    [
+     1.5,
+     {
+      "dibujo": "primer",
+      "p": {
+       "quien": "vecina",
+       "expr": "susto",
+       "calida": 0,
+       "my": [
+        [
+         0,
+         1
+        ],
+        [
+         0.9,
+         0
+        ]
+       ]
+      },
+      "de": [
+       540,
+       900,
+       1.05
+      ],
+      "a": [
+       540,
+       870,
+       1.2
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "e",
+   "voz": "V",
+   "texto": "Entonces, ¿quién baja cada mañana a pedirme perdón?",
+   "despues": 0.8,
+   "efectos": [
+    [
+     "susto",
+     2.4
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "primer",
+      "p": {
+       "quien": "vecina",
+       "expr": "fija",
+       "calida": 0
+      },
+      "de": [
+       540,
+       890,
+       1.15
+      ],
+      "a": [
+       540,
+       860,
+       1.35
+      ]
+     }
+    ],
+    [
+     2.2,
+     {
+      "dibujo": "primer",
+      "p": {
+       "quien": "pata",
+       "expr": "susto",
+       "calida": 0
+      },
+      "de": [
+       540,
+       890,
+       1.05
+      ],
+      "a": [
+       540,
+       870,
+       1.2
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "e2",
+   "voz": "N",
+   "texto": "Yo no había bajado ni una sola vez.",
+   "despues": 0.5,
+   "plano": {
+    "dibujo": "rellano",
+    "p": {
+     "expr": "susto",
+     "expr_v": "susto",
+     "manos": 0.3
+    },
+    "de": [
+     540,
+     960,
+     1.1
+    ],
+    "a": [
+     480,
+     940,
+     1.3
+    ]
+   }
+  },
+  {
+   "id": "f",
+   "voz": "N",
+   "texto": "Esa noche, llené el pasillo de harina. Y apagué la luz.",
+   "despues": 0.4,
+   "plano": {
+    "dibujo": "harina",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     900,
+     1.2
+    ]
+   }
+  },
+  {
+   "id": "g",
+   "voz": "N",
+   "texto": "A las tres y diez, alguien corrió.",
+   "despues": 2.0,
+   "efectos": [
+    [
+     "corre",
+     1.75
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "sala",
+      "p": {
+       "luz": 0.12,
+       "harina": 1,
+       "expr": "fija",
+       "mira": -0.9
+      },
+      "de": [
+       480,
+       960,
+       1.15
+      ],
+      "a": [
+       330,
+       900,
+       1.5
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "h",
+   "voz": "N",
+   "texto": "Encendí la luz. Había huellas.",
+   "despues": 0.5,
+   "efectos": [
+    [
+     "click",
+     0.6
+    ],
+    [
+     "golpe",
+     1.4
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "harina",
+      "p": {
+       "luz": [
+        [
+         0.55,
+         0
+        ],
+        [
+         0.75,
+         1
+        ]
+       ],
+       "n": [
+        [
+         0.55,
+         0
+        ],
+        [
+         2.6,
+         10
+        ]
+       ]
+      },
+      "de": [
+       540,
+       800,
+       1.35
+      ],
+      "a": [
+       540,
+       1000,
+       1.0
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "i",
+   "voz": "N",
+   "texto": "Venían hacia mí. Y no volvían.",
+   "despues": 0.5,
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "harina",
+      "p": {
+       "luz": 1,
+       "n": 10
+      },
+      "de": [
+       540,
+       900,
+       1.05
+      ],
+      "a": [
+       540,
+       1150,
+       1.35
+      ]
+     }
+    ],
+    [
+     1.35,
+     {
+      "dibujo": "primer",
+      "p": {
+       "quien": "pata",
+       "expr": "susto",
+       "calida": 0,
+       "my": [
+        [
+         0.3,
+         0
+        ],
+        [
+         1.1,
+         1
+        ]
+       ]
+      },
+      "de": [
+       540,
+       880,
+       1.1
+      ],
+      "a": [
+       540,
+       860,
+       1.3
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "j",
+   "voz": "N",
+   "texto": "Acababan debajo de mi sofá.",
+   "despues": 1.0,
+   "efectos": [
+    [
+     "susto",
+     1.3
+    ],
+    [
+     "crujido",
+     1.9
+    ]
+   ],
+   "plano": {
+    "dibujo": "bajo",
+    "p": {
+     "n": [
+      [
+       0,
+       2
+      ],
+      [
+       1.6,
+       7
+      ]
+     ]
+    },
+    "de": [
+     540,
+     1150,
+     1.0
+    ],
+    "a": [
+     560,
+     900,
+     1.45
+    ]
+   }
+  }
+ ]
+}

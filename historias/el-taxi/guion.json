@@ -1,0 +1,539 @@
+{
+ "id": "el-taxi",
+ "titulo": "El taxista ya sabía mi dirección. Yo no se la había dicho",
+ "descripcion": "Coge un taxi de madrugada. El conductor ya lo ha llevado a casa esa misma noche. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
+ "comentario": "¿Qué prefieres, A o B? A: bajarme y subir a casa. B: quedarme en el taxi. Y vuelve al principio: ¿viste lo que había en el asiento, a su lado?",
+ "giro": "El taxista ya había llevado a casa a otro igual que él, que le pidió no traer al siguiente",
+ "etiquetas": [
+  "terror",
+  "historiasdeterror",
+  "suspense"
+ ],
+ "voces": {
+  "N": 9,
+  "C": 12
+ },
+ "musica": {
+  "estilo": "pulso",
+  "semilla": 31
+ },
+ "miniatura": {
+  "dibujo": "retro",
+  "p": {},
+  "lineas": [
+   "YA TE HE",
+   "LLEVADO"
+  ],
+  "etiqueta": "3:10 · TAXI",
+  "foco": [
+   540,
+   860,
+   1.12
+  ],
+  "brillo": 1.35
+ },
+ "fin": {
+  "pregunta": "¿Qué prefieres,|A o B?",
+  "A": "Bajarme y subir a casa",
+  "B": "Quedarme en el taxi",
+  "pie": "",
+  "quien": "viajero",
+  "voz": "¿Qué prefieres? ¿A, o be?",
+  "seg": 2.8,
+  "tras": 0.45
+ },
+ "lineas": [
+  {
+   "id": "a",
+   "voz": "N",
+   "texto": "Cogí un taxi de madrugada. Y el conductor ya sabía mi dirección.",
+   "despues": 0.35,
+   "efectos": [
+    [
+     "golpe",
+     2.9
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "taxi",
+      "p": {},
+      "de": [
+       540,
+       960,
+       1.06
+      ],
+      "a": [
+       540,
+       930,
+       1.2
+      ]
+     }
+    ],
+    [
+     1.75,
+     {
+      "dibujo": "retro",
+      "p": {},
+      "de": [
+       540,
+       800,
+       1.0
+      ],
+      "a": [
+       540,
+       740,
+       1.2
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "b",
+   "voz": "N",
+   "texto": "Yo no se la había dicho.",
+   "despues": 0.4,
+   "plano": {
+    "dibujo": "primer",
+    "p": {
+     "quien": "viajero",
+     "expr": "fija",
+     "calida": 0,
+     "mx": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0.6
+      ]
+     ]
+    },
+    "de": [
+     540,
+     900,
+     1.0
+    ],
+    "a": [
+     540,
+     870,
+     1.2
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "voz": "C",
+   "texto": "Calle del Olmo, once. ¿Verdad?",
+   "despues": 0.5,
+   "plano": {
+    "dibujo": "retro",
+    "p": {
+     "mx": [
+      [
+       0,
+       0
+      ],
+      [
+       1.4,
+       -0.5
+      ]
+     ]
+    },
+    "de": [
+     540,
+     740,
+     1.15
+    ],
+    "a": [
+     540,
+     720,
+     1.32
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "voz": "N",
+   "texto": "Le pregunté cómo lo sabía.",
+   "despues": 0.35,
+   "plano": {
+    "dibujo": "taxi",
+    "p": {
+     "mira_c": -0.4
+    },
+    "de": [
+     470,
+     900,
+     1.25
+    ],
+    "a": [
+     420,
+     880,
+     1.45
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "voz": "C",
+   "texto": "Porque a usted ya le he llevado esta noche.",
+   "despues": 0.6,
+   "efectos": [
+    [
+     "susto",
+     2.0
+    ]
+   ],
+   "plano": {
+    "dibujo": "retro",
+    "p": {
+     "expr": "fija"
+    },
+    "de": [
+     540,
+     730,
+     1.2
+    ],
+    "a": [
+     540,
+     710,
+     1.5
+    ]
+   }
+  },
+  {
+   "id": "f",
+   "voz": "N",
+   "texto": "Abrí el móvil. Había un viaje a mi nombre.",
+   "despues": 0.2,
+   "efectos": [
+    [
+     "mensaje",
+     1.4
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "taxi",
+      "p": {
+       "expr": "susto",
+       "movil": 1,
+       "baja": 0.8
+      },
+      "de": [
+       430,
+       930,
+       1.4
+      ],
+      "a": [
+       400,
+       960,
+       1.7
+      ]
+     }
+    ],
+    [
+     1.3,
+     {
+      "movil": {
+       "v": "lock",
+       "nombre": "Taxi",
+       "h": "3:10",
+       "d": "martes, 29 de diciembre",
+       "p": "Viaje terminado a las 2:10",
+       "entra": 0.1
+      },
+      "zoom": [
+       1.0,
+       1.06
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "g",
+   "voz": "N",
+   "texto": "Había terminado una hora antes.",
+   "despues": 0.5,
+   "efectos": [
+    [
+     "golpe",
+     0.3
+    ]
+   ],
+   "plano": {
+    "movil": {
+     "v": "lock",
+     "nombre": "Taxi",
+     "h": "3:10",
+     "d": "martes, 29 de diciembre",
+     "p": "Viaje terminado a las 2:10",
+     "entra": -2
+    },
+    "zoom": [
+     1.06,
+     1.14
+    ]
+   }
+  },
+  {
+   "id": "h",
+   "voz": "C",
+   "texto": "Iba usted muy callado. Con esa misma bufanda.",
+   "despues": 0.6,
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "retro",
+      "p": {
+       "mx": -0.3
+      },
+      "de": [
+       540,
+       730,
+       1.2
+      ],
+      "a": [
+       540,
+       720,
+       1.32
+      ]
+     }
+    ],
+    [
+     1.6,
+     {
+      "dibujo": "primer",
+      "p": {
+       "quien": "viajero",
+       "expr": "susto",
+       "calida": 0,
+       "my": [
+        [
+         0.3,
+         0
+        ],
+        [
+         1.0,
+         1
+        ]
+       ]
+      },
+      "de": [
+       540,
+       960,
+       1.0
+      ],
+      "a": [
+       540,
+       1140,
+       1.45
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "i",
+   "voz": "N",
+   "texto": "Llegamos a mi calle. Mi ventana tenía la luz encendida.",
+   "despues": 0.35,
+   "efectos": [
+    [
+     "click",
+     1.7
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "calle",
+      "p": {
+       "luzv": [
+        [
+         1.6,
+         0
+        ],
+        [
+         1.9,
+         1
+        ]
+       ]
+      },
+      "de": [
+       540,
+       1050,
+       1.05
+      ],
+      "a": [
+       560,
+       900,
+       1.25
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "j",
+   "voz": "N",
+   "texto": "Y había alguien dentro. Con mi bufanda.",
+   "despues": 0.7,
+   "efectos": [
+    [
+     "susto",
+     1.0
+    ]
+   ],
+   "plano": {
+    "dibujo": "calle",
+    "p": {
+     "luzv": 1,
+     "otro": [
+      [
+       0.5,
+       0
+      ],
+      [
+       1.2,
+       1
+      ]
+     ],
+     "mano": [
+      [
+       1.9,
+       0
+      ],
+      [
+       3.0,
+       1
+      ]
+     ]
+    },
+    "de": [
+     570,
+     720,
+     1.7
+    ],
+    "a": [
+     585,
+     690,
+     2.9
+    ]
+   }
+  },
+  {
+   "id": "k",
+   "voz": "C",
+   "texto": "Al bajar, me pidió una cosa.",
+   "despues": 0.45,
+   "plano": {
+    "dibujo": "taxi",
+    "p": {
+     "expr": "susto",
+     "mira_c": -0.5,
+     "mira": 0.9
+    },
+    "de": [
+     700,
+     960,
+     1.25
+    ],
+    "a": [
+     760,
+     930,
+     1.5
+    ]
+   }
+  },
+  {
+   "id": "m",
+   "voz": "C",
+   "texto": "Me dijo: si luego se sube otro igual que yo, no lo traiga.",
+   "despues": 0.45,
+   "plano": {
+    "dibujo": "retro",
+    "p": {
+     "expr": "fija"
+    },
+    "de": [
+     540,
+     730,
+     1.25
+    ],
+    "a": [
+     540,
+     705,
+     1.75
+    ]
+   }
+  },
+  {
+   "id": "n",
+   "voz": "N",
+   "texto": "Y el taxi cerró los seguros.",
+   "despues": 0.6,
+   "efectos": [
+    [
+     "click",
+     1.35
+    ],
+    [
+     "click",
+     1.45
+    ],
+    [
+     "golpe",
+     1.5
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "primer",
+      "p": {
+       "quien": "viajero",
+       "expr": "susto",
+       "calida": 0,
+       "mx": [
+        [
+         0,
+         -0.7
+        ],
+        [
+         0.8,
+         0.8
+        ],
+        [
+         1.6,
+         -0.7
+        ]
+       ]
+      },
+      "de": [
+       540,
+       880,
+       1.1
+      ],
+      "a": [
+       540,
+       860,
+       1.35
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

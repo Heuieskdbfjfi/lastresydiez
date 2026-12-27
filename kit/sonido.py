@@ -27,6 +27,9 @@ def llaves(t,g=.12):
         f=rng.uniform(2300,6800);x=tt(.4);add("F",(np.sin(2*np.pi*f*x)+.5*np.sin(2*np.pi*f*1.51*x))*np.exp(-x*rng.uniform(14,34)),t+rng.uniform(0,.75),g*rng.uniform(.3,1))
 def golpes(t,g=.55):
     for i in range(3):x=tt(.3);add("F",wet(np.sin(2*np.pi*np.cumsum(95*np.exp(-x*9))/sr)*np.exp(-x*22)+.25*lp(rng.standard_normal(len(x)),900)*np.exp(-x*60),.3)[:sr],t+i*.27,g)
+def pasos(t,n=9,d=.17,g=.42):
+    """alguien que corre por la casa: golpes sordos que se acercan"""
+    for i in range(n):x=tt(.22);add("F",wet((np.sin(2*np.pi*np.cumsum((88+9*(i%2))*np.exp(-x*8))/sr)*np.exp(-x*26)+.3*lp(rng.standard_normal(len(x)),700)*np.exp(-x*70)),.3)[:sr],t+i*d+rng.uniform(-.012,.012),g*(.35+.65*(i+1)/n))
 def latido(a,b,g0=.2,g1=.42,bpm=62):
     t=a
     while t<b:

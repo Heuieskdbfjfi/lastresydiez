@@ -56,7 +56,7 @@ Solo cuando Artur los pide; la tarea programada no los hace. Son horizontales (1
 - Buffer gratis: 1 Short al día y 10 en cola; sin miniatura propia ni primer comentario. Probado el 25-12-2026 con un vídeo privado («Prueba privada 2», se puede borrar si Artur lo dice).
 - Horas de salida: 14:10 y 21:10. Es una suposición: cámbiala cuando haya datos. Las partes de una historia salen en orden, un día sí y otro no.
 - Los vídeos se dejan en la rama `subidas`. Metricool hace su propia copia al programar (comprobado el 25-12-2026); con Buffer, no borrar ninguno hasta que esté publicado.
-- Diciembre de 2026: 8 publicaciones usadas en Metricool (7 vídeos y una prueba privada, snLnA5hSEaE, que se puede borrar si Artur lo dice).
+- Diciembre de 2026: 10 publicaciones usadas en Metricool (9 vídeos y una prueba privada, snLnA5hSEaE, que se puede borrar si Artur lo dice).
 - **Reparto:** el vídeo de las 21:10 con Metricool mientras queden publicaciones del mes; el de las 14:10 con Buffer (organización 6b2ed68683bf5bf96a63a941, canal 6b2ed6b801be4a856cfa4a6a; primero `upload_asset` con el enlace, luego `create_post` en modo customScheduled, categoryId 24, isAiGenerated true). Entre los dos no llegan a dos diarios todos los días del mes: cuando se acaben, uno al día y se avisa a Artur.
 
 ## Dinero

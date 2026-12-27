@@ -28,7 +28,7 @@ for i,p in enumerate(PL):p.append(PL[i+1][0] if i+1<len(PL) else FIN)
 if M_=="sonido":
     import sonido as z
     z.empieza(END);z.sub(.02,.8,55)
-    F={"golpe":lambda t:(z.riser(t,1.4,.2),z.sub(t,.85,66)),"golpes":z.golpes,"crujido":lambda t:z.creak(t,1.1,.28),"mensaje":z.msg,"vibra":z.buzz,"click":z.click,"llaves":z.llaves,"tecla":lambda t:z.tick(t,.16),"susto":lambda t:(z.riser(t,2.2,.3),z.sub(t,1.1,70)),"tono":lambda t:z.add("F",z.bp(z.np.sin(2*z.np.pi*425*z.tt(1.1)),300,3000),t,.11)}
+    F={"golpe":lambda t:(z.riser(t,1.4,.2),z.sub(t,.85,66)),"golpes":z.golpes,"crujido":lambda t:z.creak(t,1.1,.28),"mensaje":z.msg,"vibra":z.buzz,"corre":z.pasos,"pisa":lambda t:z.pasos(t,3,.42,.3),"click":z.click,"llaves":z.llaves,"tecla":lambda t:z.tick(t,.16),"susto":lambda t:(z.riser(t,2.2,.3),z.sub(t,1.1,70)),"tono":lambda t:z.add("F",z.bp(z.np.sin(2*z.np.pi*425*z.tt(1.1)),300,3000),t,.11)}
     for l in LN:
         for n,o in l.get("efectos",[]):F[n](s(l["id"])+o)
         if l.get("tel"):z.linea(s(l["id"]),e(l["id"]))

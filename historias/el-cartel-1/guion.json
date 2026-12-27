@@ -1,0 +1,459 @@
+{
+ "id": "el-cartel-1",
+ "titulo": "Hay un cartel de desaparecida en mi portal. La de la foto soy yo | Parte 1",
+ "descripcion": "Llama al número del cartel para decir que está bien. Y le contestan que ese cartel no debería estar ahí todavía. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
+ "comentario": "¿Qué prefieres, A o B? A: contestar la llamada. B: tirar el abrigo y huir. La opción más votada será la parte 2. Y vuelve al principio: ¿quién estaba detrás del cristal?",
+ "giro": "El cartel no se ponía hasta mañana, y el abrigo rojo la espera en su puerta",
+ "etiquetas": [
+  "terror",
+  "historiasdeterror",
+  "suspense"
+ ],
+ "voces": {
+  "N": 24,
+  "P": 9
+ },
+ "musica": {
+  "estilo": "piano",
+  "semilla": 51
+ },
+ "miniatura": {
+  "dibujo": "cartel",
+  "p": {
+   "y": 110
+  },
+  "lineas": [
+   "ESA SOY YO"
+  ],
+  "etiqueta": "PARTE 1",
+  "foco": [
+   540,
+   860,
+   1.02
+  ],
+  "brillo": 1.0
+ },
+ "fin": {
+  "pregunta": "¿Qué prefieres,|A o B?",
+  "A": "Contestar la llamada",
+  "B": "Tirar el abrigo y huir",
+  "pie": "Seguimos con la más votada",
+  "quien": "lara",
+  "voz": "¿Qué prefieres? ¿A, o be?",
+  "seg": 2.8,
+  "tras": 0.45
+ },
+ "lineas": [
+  {
+   "id": "a",
+   "voz": "N",
+   "texto": "En mi portal hay un cartel de desaparecida. La de la foto soy yo.",
+   "despues": 0.4,
+   "efectos": [
+    [
+     "golpe",
+     2.7
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "portal",
+      "p": {
+       "otro": [
+        [
+         1.6,
+         1
+        ],
+        [
+         2.2,
+         0
+        ]
+       ]
+      },
+      "de": [
+       560,
+       900,
+       1.05
+      ],
+      "a": [
+       560,
+       860,
+       1.2
+      ]
+     }
+    ],
+    [
+     2.5,
+     {
+      "dibujo": "cartel",
+      "p": {},
+      "de": [
+       540,
+       1050,
+       1.05
+      ],
+      "a": [
+       540,
+       1075,
+       1.2
+      ],
+      "sub_y": 1440
+     }
+    ]
+   ]
+  },
+  {
+   "id": "b",
+   "voz": "N",
+   "texto": "Decía: vista por última vez, con un abrigo rojo.",
+   "despues": 0.4,
+   "plano": {
+    "dibujo": "cartel",
+    "p": {},
+    "de": [
+     540,
+     1075,
+     1.2
+    ],
+    "a": [
+     540,
+     1095,
+     1.32
+    ],
+    "sub_y": 1440
+   }
+  },
+  {
+   "id": "c",
+   "voz": "N",
+   "texto": "Yo no tengo ningún abrigo rojo.",
+   "despues": 0.4,
+   "plano": {
+    "dibujo": "primer",
+    "p": {
+     "quien": "lara",
+     "expr": "fija",
+     "calida": 0
+    },
+    "de": [
+     540,
+     930,
+     1.0
+    ],
+    "a": [
+     540,
+     900,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "voz": "N",
+   "texto": "Llamé al número. Contestó un hombre.",
+   "despues": 0.35,
+   "efectos": [
+    [
+     "tono",
+     0.9
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "portal",
+      "p": {
+       "telefono": 1,
+       "expr": "normal"
+      },
+      "de": [
+       400,
+       900,
+       1.3
+      ],
+      "a": [
+       370,
+       880,
+       1.45
+      ]
+     }
+    ],
+    [
+     1.3,
+     {
+      "movil": {
+       "v": "call",
+       "nombre": "Número del cartel",
+       "ck": "3:11",
+       "desde": 0
+      },
+      "zoom": [
+       1.0,
+       1.08
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "f",
+   "voz": "P",
+   "texto": "¿La ha encontrado?",
+   "tel": true,
+   "despues": 0.35,
+   "plano": {
+    "movil": {
+     "v": "call",
+     "nombre": "Número del cartel",
+     "ck": "3:11",
+     "desde": 2
+    },
+    "zoom": [
+     1.0,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "g",
+   "voz": "N",
+   "texto": "Soy yo. Estoy bien. Estoy delante del cartel.",
+   "despues": 0.7,
+   "plano": {
+    "dibujo": "portal",
+    "p": {
+     "telefono": 1,
+     "expr": "normal"
+    },
+    "de": [
+     420,
+     880,
+     1.4
+    ],
+    "a": [
+     440,
+     860,
+     1.55
+    ]
+   }
+  },
+  {
+   "id": "h",
+   "voz": "P",
+   "texto": "Qué raro.",
+   "tel": true,
+   "despues": 0.6,
+   "plano": {
+    "movil": {
+     "v": "call",
+     "nombre": "Número del cartel",
+     "ck": "3:11",
+     "desde": 9
+    },
+    "zoom": [
+     1.0,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "i",
+   "voz": "P",
+   "texto": "Ese cartel no se pone hasta mañana.",
+   "tel": true,
+   "despues": 0.7,
+   "efectos": [
+    [
+     "susto",
+     1.5
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "movil": {
+       "v": "call",
+       "nombre": "Número del cartel",
+       "ck": "3:11",
+       "desde": 11
+      },
+      "zoom": [
+       1.05,
+       1.12
+      ]
+     }
+    ],
+    [
+     1.2,
+     {
+      "dibujo": "primer",
+      "p": {
+       "quien": "lara",
+       "expr": "susto",
+       "calida": 0
+      },
+      "de": [
+       540,
+       890,
+       1.05
+      ],
+      "a": [
+       540,
+       860,
+       1.3
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "j",
+   "voz": "N",
+   "texto": "Colgué, y subí corriendo a casa.",
+   "despues": 0.9,
+   "efectos": [
+    [
+     "corre",
+     1.2
+    ]
+   ],
+   "plano": {
+    "dibujo": "portal",
+    "p": {
+     "expr": "susto",
+     "mira": -0.8
+    },
+    "de": [
+     330,
+     900,
+     1.45
+    ],
+    "a": [
+     250,
+     860,
+     1.7
+    ]
+   }
+  },
+  {
+   "id": "k",
+   "voz": "N",
+   "texto": "En mi puerta había una caja. Dentro, un abrigo rojo. De mi talla.",
+   "despues": 0.5,
+   "efectos": [
+    [
+     "crujido",
+     1.6
+    ],
+    [
+     "golpe",
+     2.4
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "caja",
+      "p": {
+       "lara": 1,
+       "expr": "fija"
+      },
+      "de": [
+       480,
+       960,
+       1.05
+      ],
+      "a": [
+       520,
+       1000,
+       1.15
+      ]
+     }
+    ],
+    [
+     1.75,
+     {
+      "dibujo": "caja",
+      "p": {
+       "lara": 1,
+       "abre": [
+        [
+         0.1,
+         0
+        ],
+        [
+         0.7,
+         1
+        ]
+       ]
+      },
+      "de": [
+       500,
+       1080,
+       1.35
+      ],
+      "a": [
+       540,
+       1110,
+       1.7
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "m",
+   "voz": "N",
+   "texto": "Y en el bolsillo, empezó a sonar un móvil.",
+   "despues": 1.3,
+   "efectos": [
+    [
+     "vibra",
+     1.2
+    ],
+    [
+     "vibra",
+     1.8
+    ],
+    [
+     "vibra",
+     2.9
+    ],
+    [
+     "vibra",
+     3.5
+    ]
+   ],
+   "plano": {
+    "dibujo": "abrigo",
+    "p": {
+     "suena": [
+      [
+       1.0,
+       0
+      ],
+      [
+       1.3,
+       1
+      ]
+     ]
+    },
+    "de": [
+     540,
+     900,
+     1.0
+    ],
+    "a": [
+     660,
+     960,
+     1.6
+    ]
+   }
+  }
+ ]
+}

@@ -46,19 +46,41 @@ class L:
         if centro:e=c.text_extents(t);x-=e[2]/2+e[0]
         c.move_to(x,y);c.set_source_rgba(*col,al);c.show_text(t);c.new_path()
 PELO=dict(hija=(.36,.16,.14),mujer=(.13,.11,.17))
+# personajes añadidos: se dibujan como uno de los de siempre (base) con otro pelo, otra ropa y algún rasgo propio
+NV=dict(viajero=dict(base="chico",pelo=(.10,.10,.14),ropa=(.32,.38,.48),bufanda=1),taxista=dict(base="chico",pelo=(.52,.52,.56),ropa=(.22,.29,.25),bigote=1),
+ pata=dict(base="chico",pelo=(.60,.40,.18),ropa=(.34,.50,.45)),vecina=dict(base="madre",ropa=(.50,.36,.54),gafas=1),lara=dict(base="mujer",pelo=(.34,.16,.10),ropa=(.36,.52,.56)))
+ROPA=dict(mujer=(.86,.84,.90),hija=(.80,.25,.22),madre=(.35,.42,.58),guardia=(.16,.24,.42),chico=(.70,.45,.20),otro=(0,0,.01));ROPA.update({k:v["ropa"] for k,v in NV.items()})
+CHICO=[(.30,.20,.13)]
+def bufanda(l,x,y,s,cola=1):
+    if cola:l.pts([(x+20*s,y),(x+34*s,y+60*s),(x+26*s,y+125*s)],38*s,INK);l.pts([(x+20*s,y),(x+34*s,y+60*s),(x+26*s,y+122*s)],25*s,ROJO)
+    l.pts([(x-40*s,y-6*s),(x,y+12*s),(x+40*s,y-6*s)],44*s,INK);l.pts([(x-40*s,y-6*s),(x,y+12*s),(x+40*s,y-6*s)],30*s,ROJO)
 def cara(l,x,y,r,tipo="hija",expr="normal",mira=(0,0),espalda=False,som=False,boca=None,parp=True):
-    """cabeza de radio r. tipo: hija madre guardia chico otro"""
+    """cabeza de radio r. tipo: hija madre guardia chico otro, o uno de NV"""
+    if tipo in NV:
+        q=NV[tipo];b=q["base"];g0=(CHICO[0],PELO.get(b))
+        if "pelo" in q:
+            if b=="chico":CHICO[0]=q["pelo"]
+            else:PELO[b]=q["pelo"]
+        cara(l,x,y,r,b,expr,mira,espalda,som,boca,parp);CHICO[0]=g0[0]
+        if g0[1]:PELO[b]=g0[1]
+        if espalda:return
+        mx,my=mira[0]*r*.28,mira[1]*r*.2;w=max(3,r*.07)
+        if q.get("bigote"):l.pts([(x+mx-r*.34,y+r*.46+my),(x+mx-r*.16,y+r*.33+my),(x+mx,y+r*.38+my),(x+mx+r*.16,y+r*.33+my),(x+mx+r*.34,y+r*.46+my),(x+mx,y+r*.47+my)],w*.6,INK,True,q["pelo"],a=.8)
+        if q.get("gafas"):
+            for k in(-1,1):l.circ(x+k*r*.36+mx,y+r*.08+my,r*.30,None,w,(.20,.16,.24),a=.9)
+            l.pts([(x+mx-r*.08,y+r*.04+my),(x+mx+r*.08,y+r*.04+my)],w,(.20,.16,.24),a=.9)
+        return
     f=INK if tipo=="otro" else PIEL;w=max(4,r*.11)
     if tipo in PELO:l.pts([(x-r*1.02,y+r*1.62),(x-r*1.30,y+r*.5),(x-r*1.18,y-r*.6),(x-r*.7,y-r*1.22),(x,y-r*1.38),(x+r*.7,y-r*1.22),(x+r*1.18,y-r*.6),(x+r*1.30,y+r*.5),(x+r*1.02,y+r*1.62),(x+r*.66,y+r*1.60),(x+r*.86,y+r*.8),(x+r*.5,y+r*.2),(x-r*.5,y+r*.2),(x-r*.86,y+r*.8),(x-r*.66,y+r*1.60)],w,INK,True,PELO[tipo])
     if tipo=="madre":l.circ(x,y-r*1.25,r*.48,(.62,.62,.66),w)
-    if espalda and tipo in("chico","guardia"):f=(.30,.20,.13)
+    if espalda and tipo in("chico","guardia"):f=CHICO[0] if tipo=="chico" else (.30,.20,.13)
     l.circ(x,y,r,f,w,(.02,.02,.03) if tipo!="otro" else (.0,.0,.01))
     if tipo in PELO:
         if espalda:l.circ(x,y,r*1.04,PELO[tipo],w)
         else:l.pts([(x-r*.98,y-r*.1),(x-r*.8,y-r*.75),(x-r*.1,y-r*1.02),(x+r*.8,y-r*.75),(x+r*.98,y-r*.1),(x+r*.55,y-r*.5),(x-r*.35,y-r*.55)],w*.7,INK,True,PELO[tipo])
     if tipo=="madre":l.pts([(x-r*1.02,y-r*.0),(x-r*.85,y-r*.8),(x,y-r*1.06),(x+r*.85,y-r*.8),(x+r*1.02,y-r*.0),(x+r*.6,y-r*.55),(x,y-r*.62),(x-r*.6,y-r*.55)] if not espalda else [(x-r,y),(x-r*.7,y-r*.8),(x,y-r*1.04),(x+r*.7,y-r*.8),(x+r,y),(x+r*.6,y+r*.7),(x,y+r*.9),(x-r*.6,y+r*.7)],w*.7,INK,True,(.62,.62,.66))
     if tipo in("chico",):
-        l.pts([(x-r*1.0,y-r*.15),(x-r*.9,y-r*.9),(x-r*.2,y-r*1.25),(x+r*.6,y-r*1.15),(x+r*1.02,y-r*.2),(x+r*.5,y-r*.55),(x,y-r*.45),(x-r*.5,y-r*.6)] if not espalda else [(x-r,y+r*.2),(x-r*.9,y-r*.8),(x,y-r*1.18),(x+r*.9,y-r*.8),(x+r,y+r*.2),(x+r*.5,y+r*.6),(x-r*.5,y+r*.6)],w*.7,INK,True,(.30,.20,.13))
+        l.pts([(x-r*1.0,y-r*.15),(x-r*.9,y-r*.9),(x-r*.2,y-r*1.25),(x+r*.6,y-r*1.15),(x+r*1.02,y-r*.2),(x+r*.5,y-r*.55),(x,y-r*.45),(x-r*.5,y-r*.6)] if not espalda else [(x-r,y+r*.2),(x-r*.9,y-r*.8),(x,y-r*1.18),(x+r*.9,y-r*.8),(x+r,y+r*.2),(x+r*.5,y+r*.6),(x-r*.5,y+r*.6)],w*.7,INK,True,CHICO[0])
     if tipo in("guardia",):
         g=(.16,.24,.42);l.pts([(x-r*1.05,y-r*.35),(x-r*1.1,y-r*1.05),(x,y-r*1.45),(x+r*1.1,y-r*1.05),(x+r*1.05,y-r*.35)],w,INK,True,g)
         if not espalda:l.red(x-r*1.15,y-r*.52,r*2.3,r*.26,r*.12,(.08,.12,.22),w*.7);l.circ(x,y-r*.92,r*.17,CAL,w*.5)
@@ -81,19 +103,23 @@ def cara(l,x,y,r,tipo="hija",expr="normal",mira=(0,0),espalda=False,som=False,bo
     else:l.pts([(bx-r*.16,by),(bx,by+r*.015),(bx+r*.16,by)],w*.7,INK)
 def muneco(l,x,y,s=1,tipo="hija",pose="pie",expr="normal",mira=(0,0),espalda=False,ropa=None,bi=(20,10),bd=(-20,-10),boca=None,inclina=0):
     """x,y = cadera. brazos bi/bd = (hombro, codo) en grados, 0 = hacia abajo, positivo hacia la izquierda de la imagen"""
-    f=(.0,.0,.01) if tipo=="otro" else PIEL;w=26*s;ropa=ropa or dict(mujer=(.86,.84,.90),hija=(.80,.25,.22),madre=(.35,.42,.58),guardia=(.16,.24,.42),chico=(.70,.45,.20),otro=(.0,.0,.01))[tipo]
+    f=(.0,.0,.01) if tipo=="otro" else PIEL;w=26*s;ropa=ropa or ROPA[tipo]
     r=math.radians;pt=lambda p,a,d:(p[0]-math.sin(r(a))*d,p[1]+math.cos(r(a))*d);br=math.sin(l.t*2.1)*3*s
     cu=(x+inclina*s,y-215*s+br)
     def seg(q,col,ww):l.pts(q,ww+13*s,INK if tipo!="otro" else (.0,.0,.01));l.pts(q,ww,col)
     if pose=="pie":
         for k in(-1,1):seg([(x+k*16*s,y),(x+k*34*s,y+125*s),(x+k*38*s,y+250*s)],f if tipo=="otro" else (.13,.15,.22),w);l.pts([(x+k*38*s,y+250*s),(x+k*66*s,y+254*s)],w,INK)
+    elif pose=="pata":   # una pierna escayolada, en alto
+        seg([(x-22*s,y),(x-62*s,y+70*s),(x-56*s,y+205*s)],(.13,.15,.22),w);q=[(x+22*s,y),(x+130*s,y+16*s),(x+265*s,y+34*s)];seg(q,(.92,.92,.89),w*1.9);seg([q[2],(x+276*s,y-22*s)],(.92,.92,.89),w*1.5)
+        l.pts([(x+110*s,y+2*s),(x+128*s,y+26*s),(x+146*s,y+4*s)],5*s,(.25,.35,.60));l.pts([(x+180*s,y+10*s),(x+206*s,y+34*s)],5*s,(.25,.35,.60));l.pts([(x+206*s,y+10*s),(x+180*s,y+34*s)],5*s,(.25,.35,.60))
     else:
         for k in(-1,1):seg([(x+k*22*s,y),(x+k*62*s,y+70*s),(x+k*56*s,y+205*s)],f if tipo=="otro" else (.13,.15,.22),w)
-    fal=(tipo=="mujer" and pose=="pie")
+    fal=(tipo in("mujer","lara") and pose=="pie")
     if fal:l.pts([(cu[0]-40*s,cu[1]+20*s),(cu[0],cu[1]),(cu[0]+40*s,cu[1]+20*s),(x+60*s,y+20*s),(x+92*s,y+160*s),(x,y+172*s),(x-92*s,y+160*s),(x-60*s,y+20*s)],9*s,INK,True,ropa)
     else:l.pts([(cu[0]-46*s,cu[1]+22*s),(cu[0],cu[1]+2*s),(cu[0]+46*s,cu[1]+22*s),(x+44*s,y+8*s),(x,y+22*s),(x-44*s,y+8*s)],9*s,INK,True,ropa)
     for (h,c),k in((bi,-1),(bd,1)):
         a=(cu[0]+k*42*s,cu[1]+32*s);b=pt(a,h,98*s);d=pt(b,h+c,92*s);seg([a,b,d],ropa if tipo!="otro" else f,w*.95);l.circ(*d,17*s,f,7*s)
+    if NV.get(tipo,{}).get("bufanda"):bufanda(l,cu[0],cu[1]+6*s,s)
     cara(l,cu[0]+inclina*.4*s,cu[1]-74*s,80*s,tipo,expr,mira,espalda,boca=boca);return cu
 def suelo(l,y,pared,su):
     l.c.set_source_rgb(*pared);l.c.rectangle(-800,-800,2700,3600);l.c.fill();l.c.set_source_rgb(*su);l.c.rectangle(-800,y,2700,3000);l.c.fill();l.pts([(-700,y),(540,y+2),(1800,y)],9,INK)
@@ -111,8 +137,9 @@ def fsofa(l,p):
         l.red(300,1075,80,128,14,(.03,.04,.06),9);l.luz(340,1080,330,(.45,.95,.8),.45)
 def fprimer(l,p):
     q=p.get("quien","madre");suelo(l,2600,p.get("fondo",(.075,.095,.16)),(0,0,0));l.luz(860,500,1100,CAL if p.get("calida",1) else FRIO,.30)
-    y=860;rp=dict(mujer=(.86,.84,.90),hija=(.80,.25,.22),madre=(.35,.42,.58),guardia=(.16,.24,.42),chico=(.70,.45,.20),otro=(0,0,.01))[q]
+    y=860;rp=p.get("ropa") or ROPA[q]
     l.pts([(120,1900),(180,1440),(420,1290),(660,1290),(900,1440),(960,1900)],18,INK,True,rp);l.pts([(540,1090),(540,1310)],110,INK);l.pts([(540,1090),(540,1310)],84,PIEL if q!="otro" else (0,0,.01))
+    if NV.get(q,{}).get("bufanda"):bufanda(l,540,1262,3.2)
     cara(l,540+p.v("ladeo",0)*40,y+math.sin(l.t*1.7)*5,300,q,p.get("expr","normal"),(p.v("mx",0),p.v("my",0)),p.get("espalda",False),boca=p.v("sonrisa",0) or None)
 def fpuerta(l,p):
     suelo(l,1400,(.12,.13,.18),(.06,.065,.10));g=0
@@ -219,7 +246,167 @@ def fllaves(l,p):
     for i in range(N):
         a=i*2.39996;m=[(.80,.62,.30),(.72,.74,.80),(.55,.42,.30)][i%3];c=l.c;c.save();c.translate(540+R*math.cos(a),830+R*math.sin(a));c.rotate(a+math.sin(l.t*3+i)*.05);lg=170+(i*37)%70
         l.pts([(30,0),(lg,0)],26,INK);l.pts([(30,0),(lg,0)],14,m);[l.pts([(lg-12-24*k,0),(lg-12-24*k,26+(i*7+k*11)%14)],13,m) for k in range(3)];l.circ(22,0,30,None,24,INK);l.circ(22,0,30,None,13,m);c.restore()
-ES=dict(sofa=fsofa,primer=fprimer,puerta=fpuerta,pasillo=fpasillo,control=fcontrol,salon=fsalon,cama=fcama,armario=farmario,llaves=fllaves)
+# ---------- El taxi
+def _luces(l,x,y,w,h,vel=120):
+    c=l.c;c.save();c.rectangle(x,y,w,h);c.clip()
+    for i in range(9):
+        u=((i*137+l.t*vel*(1+.3*(i%3)))%(w+300))-150;yy=y+h*(.25+.5*((i*53)%100)/100);co=[CAL,FRIO,(.9,.85,.7)][i%3];l.luz(x+u,yy,70+20*(i%3),co,.55);l.circ(x+u,yy,9,co,0)
+    c.restore()
+def ftaxi(l,p):
+    suelo(l,2600,(.055,.065,.11),(0,0,0));l.red(40,190,1000,1500,150,(.10,.11,.16),16);l.red(200,420,680,300,70,(.05,.08,.17),14);_luces(l,215,435,650,270)
+    l.red(110,770,860,640,70,(.23,.17,.20),14)
+    for x in(230,650):l.red(x,700,200,110,40,(.23,.17,.20),12)
+    l.pts([(560,800),(556,1300)],7,(.13,.09,.12))
+    if p.get("otra",1):
+        for w,c in((58,INK),(42,ROJO)):l.pts([(528,762),(520,850),(530,950)],w,c);l.pts([(588,762),(596,830),(588,905)],w,c);l.pts([(528,760),(558,750),(588,760)],w,c)
+        for x,y in((514,962),(530,966),(546,962),(572,917),(588,921),(604,917)):l.pts([(x,y),(x,y+24)],6,ROJO)
+    if p.get("pasajero",1):muneco(l,390,1165,1.12,"viajero","sent",p.get("expr","normal"),(p.v("mira",.5),p.v("baja",0)),bi=(16,-70),bd=(-16,70),inclina=p.v("inclina",0))
+    if p.get("movil"):l.red(352,1075,76,120,14,(.03,.04,.06),9);l.luz(390,1070,300,(.45,.85,1),.5)
+    l.red(120,1270,360,700,60,(.17,.13,.16),14);l.red(200,1160,200,130,40,(.17,.13,.16),12);l.red(640,1130,360,840,60,(.17,.13,.16),14)
+    muneco(l,800,1500,1.55,"taxista","sent",p.get("expr_c","normal"),(p.v("mira_c",0),p.v("baja_c",0)),bi=(24,20),bd=(-24,-20),boca=p.v("sonrisa",0) or None)
+    l.circ(800,1560,190,None,46,INK);l.circ(800,1560,190,None,26,(.20,.21,.26));l.pts([(615,1570),(985,1570)],24,(.20,.21,.26))
+    l.caja(-60,1720,1200,300,(.08,.085,.12),14);l.red(400,1640,210,88,14,(.02,.05,.04),9);l.txt(424,1702,"3:10",58,(.45,1,.62),True)
+    l.pts([(540,190),(540,250)],16,INK);l.red(410,245,260,84,30,(.20,.24,.34),11)
+    u=(l.t*.55)%1;x=-300+1700*u;l.luz(x,800,520,CAL,.34)
+def fretro(l,p):
+    suelo(l,2600,(.045,.06,.115),(0,0,0));c=l.c
+    c.set_source_rgb(.03,.035,.055);[c.line_to(*q) for q in((-700,2300),(470,1010),(610,1010),(1800,2300))];c.fill()
+    for i in range(6):
+        u=((i/6+l.t*.42)%1)**2.2;y=1015+u*1100;l.pts([(540,y),(540,y+18+110*u)],5+26*u,(.75,.75,.70),al=.8)
+    for i in range(7):
+        u=((i/7+l.t*.30)%1)**2.4
+        for k in(-1,1):x=540+k*(110+900*u);y=1000-560*u;l.pts([(x,1010+u*620),(x,y),(x-k*60*(.2+u),y-10)],4+16*u,INK);l.luz(x-k*60*(.2+u),y,80+420*u,CAL,.55)
+    l.pts([(540,-60),(540,520)],34,INK);l.red(90,500,900,390,110,(.06,.065,.09),22);c.save();c.rectangle(130,535,820,320);c.clip();c.set_source_rgb(.10,.12,.19);c.rectangle(100,500,900,400);c.fill();l.luz(300,600,560,FRIO,.25)
+    q=p.get("quien","taxista")
+    if q:cara(l,540,650+math.sin(l.t*1.7)*3,262,q,p.get("expr","normal"),(p.v("mx",0),p.v("my",0)),boca=None)
+    c.restore();l.luz(-200+1500*((l.t*.5)%1),700,500,CAL,.28);l.red(118,524,844,342,96,None,8,(.30,.34,.44))
+def fcalle(l,p):
+    n=p.v("luzv",0);suelo(l,1500,(.05,.07,.14),(.07,.075,.11));l.circ(170,190,58,(.93,.91,.80),0);l.luz(170,190,300,FRIO,.4)
+    l.caja(190,120,820,1385,(.21,.18,.22),16);l.caja(160,90,880,60,(.15,.13,.17),12)
+    for f in range(3):
+        for k in range(3):
+            x=265+k*245;y=230+f*330;lit=(k==1 and f==1);a=n if lit else 0
+            l.caja(x-14,y-14,188,258,(.12,.10,.13),9);l.caja(x,y,160,230,(.07+.93*a,.10+.70*a,.18+.30*a),9)
+            if lit:
+                if n>.05:l.luz(x+80,y+115,520,CAL,.55*n)
+                o=p.v("otro",0)
+                if o>0:
+                    c=l.c;c.save();c.rectangle(x+4,y+4,152,222);c.clip();c.push_group();muneco(l,x+80,y+285,.86,"viajero","pie","fija",(p.v("mo",0),.9),bi=(16,10),bd=(-16-p.v("mano",0)*130,-10));c.pop_group_to_source();c.paint_with_alpha(o);c.restore()
+            if not lit or not p.v("otro",0):l.pts([(x+80,y),(x+80,y+230)],7,INK)
+            l.caja(x-22,y+240,204,20,(.28,.25,.30),7)
+    l.caja(500,1215,200,290,(.17,.11,.09),14);l.circ(672,1370,11,(.72,.56,.30),5);l.caja(560,1150,80,54,(.90,.88,.82),7);l.txt(600,1194,"11",40,INK,centro=True)
+    if p.get("coche",1):
+        l.pts([(150,1610),(170,1490),(330,1470),(420,1360),(700,1360),(800,1475),(950,1500),(965,1610)],14,INK,True,(.86,.86,.84),curva=False)
+        l.pts([(365,1470),(435,1385),(545,1385),(545,1470)],9,INK,True,(.10,.14,.24),curva=False);l.pts([(572,1470),(572,1385),(690,1385),(765,1470)],9,INK,True,(.10,.14,.24),curva=False)
+        l.red(490,1306,140,52,12,(.10,.30,.18),9);l.txt(560,1345,"TAXI",34,(.6,1,.7),centro=True);l.luz(560,1330,170,(.4,1,.6),.35)
+        for x in(300,810):l.circ(x,1615,70,(.05,.05,.07),12);l.circ(x,1615,28,(.5,.52,.56),7)
+        l.luz(985,1540,420,CAL,.5)
+# ---------- Los pasos
+def zapato(l,x,y,s,giro=0,col=(.36,.38,.46),al=1):
+    c=l.c;c.save();c.translate(x,y);c.scale(s,s*.62);c.rotate(giro);l.pts([(-22,-60),(0,-74),(24,-56),(26,-8),(16,22),(-14,22),(-24,-8)],0,INK,True,col,1,al=al);l.pts([(-14,38),(14,38),(16,72),(0,82),(-15,72)],0,INK,True,col,1,al=al);c.restore()
+def fsala(l,p):
+    suelo(l,1330,(.13,.145,.20),(.085,.08,.11));lu=p.v("luz",.8)
+    l.caja(70,360,290,970,(.02,.024,.04),16,(.20,.18,.20))
+    o=p.v("otro",0)
+    if o>0:c=l.c;c.save();c.rectangle(80,370,270,950);c.clip();muneco(l,215,1130,.95,"otro","pie");c.restore()
+    l.caja(560,330,330,230,(.17,.20,.29),12,(.24,.27,.38));l.pts([(590,520),(660,430),(720,500),(790,410),(860,520)],7,(.34,.38,.50))
+    l.pts([(985,1330),(980,820)],16,INK);l.pts([(910,820),(945,690),(1020,690),(1055,820)],9,INK,True,tuple(q*lu for q in CAL),curva=False);l.luz(980,800,820,CAL,.45*lu)
+    s=(.20,.27,.25);l.caja(330,1210,640,90,(.012,.014,.025),0)
+    b=p.v("bajo",0)
+    if b>0:
+        for x in(560,612):l.circ(x,1258,12,(1,1,1),0,al=b);l.circ(x+2,1258,5,INK,0,al=b)
+    for x in(345,950):l.pts([(x,1200),(x,1300)],22,INK)
+    l.red(330,850,640,300,60,s,14);l.red(310,1080,680,130,40,(.24,.32,.30),14);l.red(270,960,120,250,46,s,14);l.red(910,960,120,250,46,s,14)
+    l.red(790,1240,190,90,30,(.40,.27,.18),12)
+    muneco(l,575,1130,1.05,"pata","pata",p.get("expr","normal"),(p.v("mira",0),p.v("baja",0)),bi=(24,-60),bd=(-24,60),boca=None)
+    l.pts([(1010,1330),(1045,760)],20,INK);l.pts([(1010,1330),(1045,760)],9,(.66,.52,.34));l.pts([(1005,770),(1082,775)],24,INK)
+    if p.get("harina"):l.pts([(60,1335),(370,1335),(420,1480),(-60,1480)],0,INK,True,(.84,.85,.90),curva=False)
+def frellano(l,p):
+    suelo(l,1430,(.17,.19,.20),(.10,.105,.13));fl=1 if math.sin(l.t*17)<.93 else .35;l.caja(440,170,200,34,(.9*fl,.95*fl,.85*fl),7);l.luz(540,200,1000,(.85,1,.9),.36*fl)
+    l.caja(120,400,430,1030,(.03,.035,.055),24,(.13,.09,.08));l.luz(330,800,420,CAL,.25);l.caja(20,410,112,1015,(.30,.17,.13),12)
+    l.caja(600,560,110,64,(.80,.66,.36),8);l.txt(655,607,"4 B",40,INK,centro=True)
+    for i in range(5):l.pts([(760+i*70,1430-i*74),(760+i*70,1356-i*74),(830+i*70,1356-i*74)],11,INK,curva=False)
+    l.pts([(740,1180),(1100,800)],16,(.30,.22,.17))
+    muneco(l,335,1170,1.14,"pata","pie",p.get("expr","normal"),(p.v("mira",.8),0),bi=(30,6),bd=(-30,-6))
+    x,y,s=335,1170,1.14;q=[(x+16*s,y+30),(x+34*s,y+125*s),(x+38*s,y+240*s)];l.pts(q,70,INK);l.pts(q,54,(.92,.92,.89));l.pts([(x+20,y+110),(x+42,y+136)],6,(.25,.35,.60));l.pts([(x+44,y+108),(x+20,y+138)],6,(.25,.35,.60))
+    for k in(-1,1):l.pts([(335+k*88,985),(335+k*122,1425)],22,INK);l.pts([(335+k*88,985),(335+k*122,1425)],10,(.66,.52,.34))
+    m=p.v("manos",0);muneco(l,745,1180,1.14,"vecina","pie",p.get("expr_v","normal"),(-.8,p.v("baja_v",0)),bi=(16+30*m,10+95*m),bd=(-16-10*m,-10-110*m))
+def fharina(l,p):
+    c=l.c;g=p.v("luz",0);b=[q*(.55+.75*g) for q in(.19,.21,.29)];c.set_source_rgb(*b);c.rectangle(-900,-900,2900,3700);c.fill()
+    c.set_source_rgb(*[q*.75 for q in b]);[c.line_to(*q) for q in((-700,-600),(420,470),(660,470),(1780,-600))];c.fill();h=[q*(.55+.45*g) for q in(.86,.87,.92)];c.set_source_rgb(*h);[c.line_to(*q) for q in((-700,2300),(420,900),(660,900),(1780,2300))];c.fill()
+    l.caja(420,470,240,430,(.012,.014,.024),10)
+    for a in((-700,2300,420,900),(1780,2300,660,900),(-700,-600,420,470),(1780,-600,660,470)):l.pts([a[:2],a[2:]],10,INK)
+    for d in(.12,.40):
+        X=lambda u:420-1120*u
+        l.pts([(X(d),900+d*1400),(X(d),560-d*340),(X(d*.45),530-d*60),(X(d*.45),900+d*.45*1400)],10,INK,True,(.12,.09,.10),curva=False)
+    o=p.v("otro",0)
+    if o>0:muneco(l,540,790,.62,"otro","pie")
+    N=p.v("n",0)
+    for i in range(int(N)):
+        u=(i+1)/10;z=.16+1.15*u**1.7;zapato(l,540+(-1)**i*(26+120*u**1.5),925+820*u**1.7,z,math.pi+.08*(-1)**i,tuple(q*.42 for q in h))
+    if g>0:l.luz(540,300,1200,CAL,.25*g)
+    else:l.luz(300,500,1100,FRIO,.16)
+def fbajo(l,p):
+    suelo(l,900,(.13,.145,.20),(.80,.81,.86));l.luz(980,300,1100,CAL,.35);s=(.20,.27,.25);l.c.set_source_rgb(.012,.014,.025);l.c.rectangle(-300,690,1700,300);l.c.fill()
+    l.red(-260,60,1600,420,60,s,16);l.red(-300,420,1680,300,50,(.24,.32,.30),16)
+    for i in range(28):l.pts([(-280+i*62,716),(-282+i*62,762)],7,(.30,.36,.33))
+    for x in(60,1020):l.pts([(x,730),(x,985)],54,INK)
+    l.c.set_source_rgba(0,0,0,.35);l.c.rectangle(-300,985,1700,40);l.c.fill()
+    for i in range(7):
+        if i<p.v("n",7):u=i/6;zapato(l,300+u*240+(-1)**i*88*(1-.35*u),1800-u*770,1.55-.62*u,.25,(.40,.41,.50))
+    b=p.v("ojos",0)
+    if b>0:
+        for x in(520,610):l.circ(x,850,20,(1,1,1),0,al=b);l.circ(x,852,8,INK,0,al=b)
+# ---------- El cartel
+def papel(l,x,y,w,ropa=None,tira=1):
+    h=w*1.42;l.caja(x,y,w,h,(.93,.92,.87),max(5,w*.014),a=1.6);k=w/600
+    l.caja(x+30*k,y+34*k,540*k,104*k,INK,0,a=1);l.txt(x+300*k,y+108*k,"DESAPARECIDA",62*k,(.96,.95,.90),centro=True)
+    c=l.c;l.caja(x+120*k,y+165*k,360*k,380*k,(.42,.50,.60),7*k,a=1.4);c.save();c.rectangle(x+124*k,y+169*k,352*k,372*k);c.clip()
+    l.pts([(x+150*k,y+560*k),(x+190*k,y+470*k),(x+300*k,y+440*k),(x+410*k,y+470*k),(x+450*k,y+560*k)],9*k,INK,True,ropa or ROPA["lara"]);l.pts([(x+300*k,y+400*k),(x+300*k,y+460*k)],40*k,PIEL);cara(l,x+300*k,y+335*k,92*k,"lara","normal",parp=False);c.restore()
+    l.txt(x+300*k,y+612*k,"Vista por última vez con",37*k,INK,centro=True);l.txt(x+300*k,y+668*k,"un abrigo rojo",52*k,(.78,.10,.08),centro=True);l.txt(x+300*k,y+722*k,"Si la has visto, llama",34*k,INK,centro=True)
+    if tira:
+        for i in range(8):
+            xx=x+(12+i*72)*k;l.pts([(xx,y+752*k),(xx,y+h)],4*k,INK,a=1)
+            for j in range(3):l.pts([(xx+(20+j*15)*k,y+770*k),(xx+(20+j*15)*k,y+836*k)],5*k,(.4,.4,.45),a=1)
+    for a,b in((.04,.0),(.86,.0)):l.caja(x+a*w,y-14*k,62*k,34*k,(.80,.76,.55),0,al=.85)
+def fcartel(l,p):
+    suelo(l,2600,(.21,.20,.19),(0,0,0))
+    for i in range(12):l.pts([(-100,i*190+30),(1200,i*190+36)],5,(.15,.145,.14))
+    l.luz(300,250,1300,CAL,.30);l.c.set_source_rgba(0,0,0,.35);l.c.rectangle(168,p.get("y",320)+22,770,1090);l.c.fill();papel(l,150,p.get("y",320),770)
+    f=(l.t%5.2)
+    if f<.12:l.c.set_source_rgba(0,0,0,.45);l.c.rectangle(-200,-200,1700,2600);l.c.fill()
+def fportal(l,p):
+    suelo(l,1420,(.20,.19,.185),(.10,.095,.11));l.caja(380,120,240,40,(.95,.86,.62),8);l.luz(500,150,1150,CAL,.42)
+    for f in range(4):
+        for k in range(3):l.caja(50+k*108,520+f*92,102,86,(.42,.36,.28),7);l.pts([(68+k*108,546+f*92),(134+k*108,546+f*92)],6,INK);l.circ(128+k*108,582+f*92,6,INK,0)
+    l.caja(735,330,330,1090,(.05,.075,.15),22,(.30,.24,.18));l.luz(900,760,460,FRIO,.30);l.pts([(790,1405),(1010,360)],5,(.4,.5,.7),al=.35)
+    o=p.v("otro",0)
+    if o>0:c=l.c;c.save();c.rectangle(748,343,304,1064);c.clip();muneco(l,925,1190,1.02,"otro","pie",bi=(14,10),bd=(-20,-70));l.caja(822,1080,70,96,(.80,.80,.78),6);c.restore()
+    l.pts([(806,340),(806,1410)],16,INK);l.pts([(778,840),(778,960)],18,(.72,.56,.30))
+    papel(l,425,560,230,tira=1)
+    if p.get("lara",1):
+        mano=p.v("telefono",0);muneco(l,p.get("x",330),1185,1.18,"lara","pie",p.get("expr","normal"),(p.v("mira",.7),p.v("baja",0)),espalda=p.get("espalda",False),bi=(16,8),bd=(-18-26*mano,-8-128*mano))
+def abrigo(l,x,y,s):
+    r=(.93,.20,.17);l.pts([(x-70*s,y),(x-190*s,y+60*s),(x-270*s,y+500*s),(x-186*s,y+520*s),(x-135*s,y+190*s)],12*s,INK,True,tuple(q*.9 for q in r),curva=False);l.pts([(x+70*s,y),(x+190*s,y+60*s),(x+270*s,y+500*s),(x+186*s,y+520*s),(x+135*s,y+190*s)],12*s,INK,True,tuple(q*.9 for q in r),curva=False)
+    l.pts([(x-90*s,y),(x+90*s,y),(x+150*s,y+90*s),(x+185*s,y+640*s),(x-185*s,y+640*s),(x-150*s,y+90*s)],13*s,INK,True,r,curva=False);l.pts([(x,y+120*s),(x,y+636*s)],8*s,(.45,.05,.05))
+    for k in(-1,1):l.pts([(x+k*88*s,y),(x,y+130*s),(x+k*36*s,y+175*s),(x+k*120*s,y+60*s)],9*s,INK,True,tuple(q*.78 for q in r),curva=False);l.red(x+(k*98-52)*s,y+400*s,104*s,120*s,14*s,tuple(q*.86 for q in r),8*s)
+    for i in range(3):l.circ(x+26*s,y+(230+i*110)*s,13*s,(.12,.05,.06),4*s)
+def fcaja(l,p):
+    suelo(l,1330,(.17,.19,.20),(.10,.105,.13));l.luz(540,150,1100,(.9,1,.92),.34);l.caja(250,210,580,1120,(.10,.12,.11),24,(.08,.09,.09));l.caja(280,240,520,1088,(.15,.30,.29),10)
+    for y,h in((320,360),(790,430)):l.caja(345,y,390,h,(.12,.25,.245),9)
+    l.circ(540,470,20,(.05,.05,.06),9,(.62,.48,.26));l.circ(755,770,26,(.72,.56,.30),8);l.pts([(170,1370),(910,1370),(980,1520),(100,1520)],10,INK,True,(.33,.25,.19),curva=False)
+    a=p.v("abre",0);x,y=310,1130;l.caja(x,y,460,300,(.62,.47,.31),13);l.caja(x+205,y,50,300,(.50,.37,.24),0,a=1)
+    if a>0:
+        l.c.set_source_rgb(.10,.07,.06);l.c.rectangle(x+10,y-34*a,440,40*a);l.c.fill();l.pts([(x+30,y+14),(x+90,y-46*a),(x+190,y-30*a),(x+280,y-62*a),(x+400,y-34*a),(x+430,y+14)],11,INK,True,(.93,.20,.17));l.luz(x+230,y-20,330,ROJO,.35*a)
+        for k,xx in((-1,x),(1,x+460)):l.pts([(xx,y),(xx+k*130*a,y-90*a),(xx+k*150*a,y-50*a),(xx,y+26)],11,INK,True,(.68,.52,.35),curva=False)
+    else:l.pts([(x-12,y),(x+472,y),(x+472,y+44),(x-12,y+44)],12,INK,True,(.68,.52,.35),curva=False)
+    if p.get("lara"):muneco(l,150,1180,1.18,"lara","pie",p.get("expr","susto"),(.8,.8),bi=(16,8),bd=(-18,-20))
+def fabrigo(l,p):
+    suelo(l,2600,(.12,.14,.18),(0,0,0));l.luz(540,300,1200,(.9,1,.92),.28)
+    m=p.v("suena",0);c=l.c;abrigo(l,540,330,1.45)
+    if m>0:
+        g=math.sin(l.t*70)*5*m if (l.t%1.1)<.6 else 0;x,y=682,985;c.save();c.translate(g,0);l.red(x-46,y-120,92,150,16,(.03,.04,.06),9);l.red(x-34,y-104,68,90,8,(.55,.9,1),0);l.pts([(x-74,y-20),(x+74,y-20),(x+70,y+92),(x-70,y+92)],10,INK,True,(.80,.17,.146),curva=False);c.restore();l.luz(x,y-70,360,(.5,.85,1),.75*m)
+ES=dict(taxi=ftaxi,retro=fretro,calle=fcalle,sala=fsala,rellano=frellano,harina=fharina,bajo=fbajo,cartel=fcartel,portal=fportal,caja=fcaja,abrigo=fabrigo,sofa=fsofa,primer=fprimer,puerta=fpuerta,pasillo=fpasillo,control=fcontrol,salon=fsalon,cama=fcama,armario=farmario,llaves=fllaves)
 try:_V
 except NameError:
     yy,xx=np.mgrid[0:H,0:W];_V=(255*(1-.60*np.clip(np.hypot((xx-W/2)/W*1.1,(yy-H*.47)/H*1.1)-.20,0,1)**1.2)).astype(np.uint8)[...,None].repeat(3,2)
@@ -267,8 +454,10 @@ def final(t,preg,A,B,pie="",quien="chico",fondo=None):
     if pie and t>1.7:l.txt(540,y0+120,pie,44,(.80,.86,.97),centro=True,al=ease((t-1.7)/.3))
     u=ease((t-.3)/.45)
     if u>0:
-        yy=1500+(1-u)*520;mx=-.9 if (t%1.8)<.9 else .9;rp=dict(mujer=(.86,.84,.90),hija=(.80,.25,.22),madre=(.35,.42,.58),guardia=(.16,.24,.42),chico=(.70,.45,.20),otro=(0,0,.01)).get(quien,(.7,.45,.2))
-        l.pts([(330,2050),(360,yy+190),(470,yy+140),(610,yy+140),(720,yy+190),(750,2050)],13,INK,True,rp);l.pts([(540,yy+80),(540,yy+150)],62,INK);l.pts([(540,yy+80),(540,yy+150)],44,PIEL if quien!="otro" else (0,0,.01));cara(l,540,yy,125,quien,"normal",(mx,-.7))
+        yy=1500+(1-u)*520;mx=-.9 if (t%1.8)<.9 else .9;rp=ROPA.get(quien,(.7,.45,.2))
+        l.pts([(330,2050),(360,yy+190),(470,yy+140),(610,yy+140),(720,yy+190),(750,2050)],13,INK,True,rp);l.pts([(540,yy+80),(540,yy+150)],62,INK);l.pts([(540,yy+80),(540,yy+150)],44,PIEL if quien!="otro" else (0,0,.01))
+        if NV.get(quien,{}).get("bufanda"):bufanda(l,540,yy+150,1.4)
+        cara(l,540,yy,125,quien,"normal",(mx,-.7))
     return np.frombuffer(s.get_data(),np.uint8).reshape(H,W,4)[...,:3].copy()
 def votada(fr,t,letra,texto):
     """cartel de los primeros segundos: «La opción más votada fue...». Solo con votos reales contados."""
