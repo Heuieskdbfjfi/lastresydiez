@@ -33,3 +33,11 @@ cast/
 /p3/dbg*
 /p3/f?.png
 historias/*/mini_base.png
+largos/*/vo/
+largos/*/tr/
+largos/*/*.mp4
+largos/*/*.wav
+largos/*/*.m4a
+largos/*/l.txt
+largos/*/hoja.png
+__pycache__/

@@ -10,7 +10,7 @@ for p in json.load(open("/home/claude/canal/datos/publicados.json")):
         for e in(".mp4",".jpg"):
             if os.path.exists(p["id"]+e):os.remove(p["id"]+e)
 P
-for i in "$@"; do cp /home/claude/canal/historias/$i/video.mp4 $i.mp4; cp /home/claude/canal/historias/$i/miniatura.jpg $i.jpg; done
+for i in "$@"; do if [ -d /home/claude/canal/largos/$i ]; then cp /home/claude/canal/largos/$i/subida.mp4 $i.mp4; cp /home/claude/canal/largos/$i/miniatura.jpg $i.jpg; else cp /home/claude/canal/historias/$i/video.mp4 $i.mp4; cp /home/claude/canal/historias/$i/miniatura.jpg $i.jpg; fi; done
 git checkout -q --orphan nueva; git add -A; git -c user.name="${GIT_AUTHOR_NAME:-Claude}" -c user.email="${GIT_AUTHOR_EMAIL:-noreply@anthropic.com}" commit -qm "Vídeos pendientes"; git push -qf origin nueva:subidas
 B=$(echo "$R" | sed -E 's#.*github.com[:/]##; s#\.git$##')
 for i in "$@"; do for e in mp4 jpg; do echo "https://raw.githubusercontent.com/$B/subidas/$i.$e"; done; done

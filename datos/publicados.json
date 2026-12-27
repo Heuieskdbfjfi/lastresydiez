@@ -110,5 +110,22 @@
   "fecha": "2026-12-29 21:10",
   "via": "Metricool",
   "enlace": null
+ },
+ {
+  "id": "alguien-alquila",
+  "formato": "largo (5:43, horizontal)",
+  "titulo": "Alguien alquila una habitación en mi piso. Vivo solo",
+  "descripcion": "Adrián vive solo. Una noche, a las 3:10, encuentra su propio piso en una página de alquileres. No se alquila la casa: se alquila una habitación que él no tiene.\n\n¿Qué prefieres, A o B? A: mirar en el techo. B: irme sin mirar. Te leo en los comentarios.\n\n0:00 El anuncio\n0:16 Vivo solo\n0:40 Las tres y diez\n1:33 Nueve metros\n2:25 La foto número siete\n2:54 Escribo al anuncio\n3:45 El espejo\n4:45 Tres semanas después\n\nHistoria de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
+  "comentario": "¿Qué prefieres, A o B? A: mirar en el techo. B: irme sin mirar. Y vuelve al principio: ¿viste quién había en la ventana de al lado?",
+  "giro": "La compañera secreta subarrienda su habitación oculta; el nuevo inquilino está encima de la cama",
+  "etiquetas": [
+   "terror",
+   "historiasdeterror",
+   "terrorpsicologico"
+  ],
+  "estado": "programado",
+  "fecha": "2026-12-27 19:10",
+  "via": "Metricool",
+  "enlace": null
  }
 ]

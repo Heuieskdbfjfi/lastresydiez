@@ -27,6 +27,13 @@ Artur escribe más o menos cada dos días, cuando quedan dos vídeos por salir. 
 8. **Guardar:** actualiza `datos/publicados.json`, marca la idea, `git add -A && git commit && git push` a main.
 9. **Contar a Artur, en pocas líneas:** qué vídeos salen y a qué hora, cómo van los anteriores y qué vas a cambiar. Los lunes, un resumen de la semana.
 
+## Vídeos largos
+Solo cuando Artur los pide; la tarea programada no los hace. Son horizontales (1920x1080), de 5 a 7 minutos, una sola historia completa, y salen además de los dos Shorts del día.
+- Guion en `largos/<id>/guion.py`; escenarios en `kit/dibujo_largo.py`; montaje con `python3 kit/largo.py <id> voces`, `tiempos`, `hoja 1,5,9`, `sonido`, `video` (repetir hasta «quedan 0») y `unir`. Modelo: `largos/alguien-alquila`.
+- Para subirlo, el archivo `subida.mp4` tiene que pesar menos de 100 MB (dos pasadas a unos 2.080k). `kit/subir.sh` lo reconoce. En Metricool: `type` «video». La descripción lleva capítulos.
+- Mismas voces, dibujo, música, efectos y final. La primera frase cuenta ya lo imposible; cada minuto trae una revelación.
+- Ideas gastadas en YouTube: listas de normas para una noche, sillas o platos de más, cuartos sin puerta.
+
 ## Reglas que no se saltan
 - Historias originales y de ficción. Nada de sangre, monstruos, menores en peligro, suicidio, personas reales, marcas ni personajes ajenos. No mencionar «Claude» ni «Anthropic».
 - Gancho en los 2 primeros segundos, una sola idea, frases cortas, final con giro. Un detalle escondido que invite a repetir el vídeo.
