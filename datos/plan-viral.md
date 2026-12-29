@@ -22,6 +22,17 @@ Aprobado por Artur el 29-12-2026 («quiero que esto se lleve a los canales de Yo
 - **«¿Qué hacer si…?»: 34 de 105 Shorts pasan de 10.000 visitas. Terror inventado con los ganchos de siempre: 3 de 84.** Las historias copiadas se quedan casi todas entre 1.000 y 1.500, que es donde estamos nosotros.
 - Los más vistos avisan de un error: «si te pasa esto, lo peor que puedes hacer es…». Los hay de 14, 15 y 21 millones, de un canal de dibujos con 464.000 suscriptores. Duran entre 66 y 171 segundos, hablan de tú y dan el porqué de cada paso.
 - Copiar esos títulos no sirve: las copias se quedan en 1.000-3.000. Se aprende la idea (peligro real, lo que haría todo el mundo y por qué falla), con otra situación, otro título y nuestro giro final.
+- **Tema por tema** (Shorts del último mes; media = las visitas del que queda en el centro de la lista):
+
+| Búsqueda | Media | Pasan de 10.000 |
+|---|---|---|
+| qué hacer si te siguen por la calle | 81.000 | 4 de 5 (dos con 1,7 millones) |
+| qué hacer si te secuestran | 4.900 | 2 de 5 (79.000) |
+| qué hacer si alguien entra en tu casa | 2.600 | 5 de 10 (181.000) |
+| qué hacer si te quedas encerrado en un ascensor | 1.100 | 4 de 25 (60.000) |
+| historia de terror animada | 1.100 | 5 de 25 (61.000, 55.000, 54.000) |
+| cámara oculta en la habitación de un hotel | 70 | 1 de 9, pero con 681.000 |
+
 - **La primera idea que se te ocurre la han hecho ya otros veinte.** Buscar SIEMPRE antes de escribir. Quemadas: la mirilla (también al revés), llamadas o mensajes de tu propio número, el robot aspirador, el armario, el espejo, el vecino que saluda, las 3:33, la madre que te llama desde otra habitación, el recibo del agua, las notas que aparecen en casa.
 
 ## Cómo es cada Short nuevo
@@ -41,9 +52,12 @@ Aprobado por Artur el 29-12-2026 («quiero que esto se lleve a los canales de Yo
 Siete «¿qué haces si…?», cuatro historias inventadas completas, dos casos reales y una prueba. Nunca dos del mismo tipo el mismo día si se puede evitar, y que cada tipo pase por las dos horas (3:10 y 21:10). Apuntar en `publicados.json` el campo `tipo`: `quehaces`, `ficcion`, `real` o `prueba`.
 
 ## Ideas (ver también `ideas.md`)
-Antes de hacer una: buscarla en YouTube y comprobar los consejos en fuentes oficiales.
+Antes de hacer una, **medirla**: `https://www.youtube.com/results?search_query=…&sp=EgIQCQ%253D%253D` (solo Shorts) o `&sp=EgQIBBAJ` (solo Shorts del último mes), y mirar las visitas de los 25 primeros. Se puede sin el ordenador de Artur, con el navegador en la nube y sin entrar en ninguna cuenta. Si la media no llega a 1.000 y ninguno pasa de 10.000, otra idea. Y comprobar los consejos en fuentes oficiales.
 | Situación | Lo que haría todo el mundo | Para empezar |
 |---|---|---|
+| Te despiertas y hay alguien dentro de casa | Salir a ver quién es | Policía Nacional o Guardia Civil. De lo que más se ve ahora: entrar con una situación que no esté hecha |
+| Llegas a casa y la puerta está abierta | Entrar | Policía: no entrar y llamar desde la calle. Comprobarlo |
+| Hay una lucecita en tu habitación de hotel | Taparla y dormir | Cámaras ocultas: Policía o INCIBE. Sin comprobar |
 | Un coche te sigue de noche | Ir a casa | Policía de Victoria (Australia): ir a una comisaría o a una gasolinera. Muy hecho: hace falta un giro propio |
 | Tu teléfono avisa de que un rastreador viaja contigo | Tirarlo | Ayuda de Apple y Google, y Policía |
 | Vas en un taxi y el conductor cambia de ruta | Callarte | Sin comprobar |
