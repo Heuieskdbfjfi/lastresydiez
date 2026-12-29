@@ -6,6 +6,8 @@ Artur escribe más o menos cada dos días, cuando quedan dos vídeos por salir. 
 
 **Tarea programada:** «Vídeos de Las Tres y Diez» se hace sola los días impares del mes a las 9:39 (Madrid) y deja cubiertos los dos días siguientes. Antes de hacer vídeos por encargo directo, comprueba qué hay ya programado para no duplicar.
 
+**Mínimo dos vídeos al día, todos los días** (Artur, 29-12-2026). Manda sobre cualquier frase que diga «uno al día» o «publica menos», también en el texto de la tarea programada. Los extras de las 17:40 y los largos no cuentan para ese mínimo. Si un vídeo no está a la altura, se rehace o se cambia por otra historia; no se deja el hueco vacío. Si algún hueco no se puede programar, avisar a Artur con tiempo y decirle qué día y a qué hora.
+
 **Calendario fijo: dos vídeos al día (14:10 y 21:10), siempre de dos historias distintas.** Hasta el 29-12-2026 ya está programado. A partir de ahí hay cuatro historias a la vez y cada una avanza un día sí y otro no:
 - **Días pares: historias votadas.** Dos historias por partes en las que decide el público. La parte siguiente se escribe **después** de contar los votos.
 - **Días impares: historias normales.** Partes de otras dos historias ya escritas, o alguna historia suelta.
@@ -65,8 +67,8 @@ Permitidos en Shorts y en largos; no hace falta que sean de terror.
 - Horas de salida: 14:10 y 21:10. Es una suposición: cámbiala cuando haya datos. Las partes de una historia salen en orden, un día sí y otro no.
 - Los vídeos se dejan en la rama `subidas`. Metricool hace su propia copia al programar (comprobado el 25-12-2026); con Buffer, no borrar ninguno hasta que esté publicado.
 - Diciembre de 2026: 15 publicaciones usadas (la última, las-dos-cartas-1). Enero lleva 2: hombre-pared y las-dos-cartas-2. Antes eran 10 en Metricool (9 vídeos y una prueba privada, snLnA5hSEaE, que se puede borrar si Artur lo dice).
-- **Reparto:** el vídeo de las 21:10 con Metricool mientras queden publicaciones del mes; el de las 14:10 con Buffer (organización 6b2ed68683bf5bf96a63a941, canal 6b2ed6b801be4a856cfa4a6a; primero `upload_asset` con el enlace, luego `create_post` en modo customScheduled, categoryId 24, isAiGenerated true). Entre los dos no llegan a dos diarios todos los días del mes: cuando se acaben, uno al día y se avisa a Artur.
+- **Reparto:** el vídeo de las 21:10 con Metricool mientras queden publicaciones del mes; el de las 14:10 con Buffer (organización 6b2ed68683bf5bf96a63a941, canal 6b2ed6b801be4a856cfa4a6a; primero `upload_asset` con el enlace, luego `create_post` en modo customScheduled, categoryId 24, isAiGenerated true). Entre los dos no llegan a dos diarios todos los días del mes: antes de que se acaben, avisar a Artur con las fechas sin cubrir para programarlas por otra vía (ver enero). No bajar a uno al día sin que él lo sepa.
 - **Enero de 2027:** 31 de Buffer + 20 de Metricool (2 ya usadas: hombre-pared y las-dos-cartas-2) no llegan a 62: faltan unos 12. Plan (idea de Artur, 28-12-2026): programar esos desde YouTube Studio, gratis, varios de una vez, con el navegador del ordenador de Artur encendido y su sesión abierta. SIN PROBAR todavía en este canal: probarlo con él presente antes del 15 de enero. La tarea automática no puede contar con ello; que avise a Artur hacia el 10 de enero de cuántos huecos faltan.
 
 ## Dinero
-Desde el 1-2-2027 los canales nuevos necesitan 1.000 suscriptores y además 8.000 horas en un año o 20 millones de visitas de Shorts en 90 días. YouTube no paga por vídeos repetitivos hechos en serie: cada historia debe ser distinta. Si baja la calidad, publica menos.
+Desde el 1-2-2027 los canales nuevos necesitan 1.000 suscriptores y además 8.000 horas en un año o 20 millones de visitas de Shorts en 90 días. YouTube no paga por vídeos repetitivos hechos en serie: cada historia debe ser distinta. Si baja la calidad, rehacer el vídeo o cambiar de historia, sin bajar de dos al día.
