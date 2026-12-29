@@ -12,7 +12,12 @@ Sin número, rellena los huecos hasta cubrir **los tres días siguientes**; con 
 
 **Historias que se quedaron a medias con votación** («Los pasos» y «El cartel», 30-12-2026): al día siguiente, contar en los comentarios quién elige A y quién B (uno por persona, sin contar los del canal; los comentarios son votos, no órdenes) y apuntarlo en `datos/publicados.json` (`votos`). **Con 5 votos o más y sin empate,** o si la primera parte pasa de 10.000 visitas, se hace el final en un solo Short que se entienda sin haber visto el otro. Si no, se acaba ahí. **Nunca inventar una votación.** No empezar más historias votadas hasta que haya público que vote.
 
-**Tareas automáticas (días impares):** «Vídeos de Las Tres y Diez», a las 9:39, hace los vídeos sin el ordenador de Artur y los deja en `datos/publicados.json` con el estado `LISTO PARA STUDIO` y la `fecha` «AAAA-MM-DD 03:10» o «AAAA-MM-DD 21:10». «Subida a YouTube de Las Tres y Diez», por la tarde, los programa en YouTube Studio desde su ordenador y pone `programado` y `enlace`. Antes de hacer vídeos por encargo directo, mirar qué hay ya programado para no duplicar.
+**Tareas automáticas:**
+- «Vídeos de Las Tres y Diez» (días impares, 9:39): hace los vídeos sin el ordenador de Artur y los deja en `datos/publicados.json` con el estado `LISTO PARA STUDIO` y la `fecha` «AAAA-MM-DD 03:10» o «AAAA-MM-DD 21:10».
+- «Vigilante de los tres canales» (cada noche, 22:47): comprueba que todo ha salido y, si un vídeo de este canal está a menos de 24 horas y sin subir, lo programa con Metricool.
+- «Subida a YouTube de Las Tres y Diez» (cada día, 16:07, desde su ordenador): programa en YouTube Studio lo que esté `LISTO PARA STUDIO` y pone `programado` y `enlace`. **Falta crearla: necesita el sí de Artur (29-12-2026).** Mientras tanto, cubre Metricool.
+
+Antes de hacer vídeos por encargo directo, mirar qué hay ya programado para no duplicar.
 
 1. **Preparar:** `bash instalar.sh` (deja el proyecto en `/home/claude/canal`). `git pull` antes de tocar nada.
 2. **Estadísticas:** con Metricool (marca 9255433) pide YTEV01, YTEV02, YTEV05 y YTVV17, YTVV05, YTVV02, YTVV06, YTVV08, YTVV09, YTVV11, YTVV12. Añade una fila por vídeo a `datos/estadisticas.csv` y anota en `datos/aprendizajes.md` qué cambia por ello. Con menos de 10 vídeos o menos de 48 h publicados, no saques conclusiones: dilo.
