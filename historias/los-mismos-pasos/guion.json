@@ -1,0 +1,709 @@
+{
+ "id": "los-mismos-pasos",
+ "titulo": "Llevas tres calles oyendo los mismos pasos. No vayas a casa",
+ "descripcion": "Qué hacer si crees que alguien te sigue andando, paso a paso.\n\nFuentes: ProtectUK y Policía de Irlanda del Norte (qué hacer si te siguen), Policía Montada de Canadá, Universidad de Kent (no ir a casa) y Policía Nacional (llamar a emergencias con cinco toques, 2023).\nMira hoy en los ajustes de tu teléfono si la llamada de emergencia con el botón está activada. En España, 112. En México, 911.\n\nSituación inventada con consejos reales. Dibujos hechos por ordenador y voz sintética. Voces: Supertonic 3.",
+ "comentario": "¿Qué prefieres, A o B? A: quedarme en la tienda. B: salir corriendo. Y vuelve atrás: mira bien la nevera.",
+ "giro": "Quien la seguía ya no está en la calle: ha entrado con ella",
+ "etiquetas": [
+  "seguridad",
+  "terror",
+  "suspense"
+ ],
+ "voces": {
+  "N": 9,
+  "T": 11
+ },
+ "musica": {
+  "estilo": "pulso",
+  "semilla": 101
+ },
+ "miniatura": {
+  "dibujo": "acera",
+  "p": {
+   "d": 0.75,
+   "el": 770,
+   "yo": 360,
+   "expr": "susto"
+  },
+  "lineas": [
+   "NO VAYAS",
+   "A TU CASA"
+  ],
+  "etiqueta": "TE SIGUEN",
+  "foco": [
+   540,
+   980,
+   1.1
+  ],
+  "brillo": 1.5
+ },
+ "fin": {
+  "pregunta": "¿Qué prefieres,|A o B?",
+  "A": "Quedarme en la tienda",
+  "B": "Salir corriendo",
+  "pie": "",
+  "quien": "irene",
+  "voz": "¿Qué prefieres? ¿A, o be?",
+  "corto": 1,
+  "tras": 1.35
+ },
+ "lineas": [
+  {
+   "id": "a",
+   "voz": "N",
+   "texto": "Llevas tres calles oyendo los mismos pasos.",
+   "antes": 0.15,
+   "despues": 0.35,
+   "efectos": [
+    [
+     "dospasos",
+     -0.1
+    ]
+   ],
+   "plano": {
+    "dibujo": "acera",
+    "p": {
+     "d": [
+      [
+       0,
+       0.05
+      ],
+      [
+       2.6,
+       0.22
+      ]
+     ],
+     "el": 650,
+     "yo": 380,
+     "mx": [
+      [
+       1.0,
+       0.2
+      ],
+      [
+       1.6,
+       1
+      ]
+     ]
+    },
+    "de": [
+     540,
+     960,
+     1.0
+    ],
+    "a": [
+     520,
+     1000,
+     1.16
+    ]
+   }
+  },
+  {
+   "id": "b",
+   "voz": "N",
+   "texto": "No corras a tu casa. Le enseñas dónde vives.",
+   "despues": 0.35,
+   "efectos": [
+    [
+     "golpe",
+     1.7
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "primer",
+      "p": {
+       "quien": "irene",
+       "expr": "susto",
+       "calida": 0,
+       "mx": [
+        [
+         0,
+         0
+        ],
+        [
+         0.5,
+         1
+        ]
+       ]
+      },
+      "de": [
+       540,
+       890,
+       1.03
+      ],
+      "a": [
+       540,
+       870,
+       1.15
+      ]
+     }
+    ],
+    [
+     1.45,
+     {
+      "dibujo": "mira",
+      "p": {
+       "fig": [
+        [
+         0.2,
+         0
+        ],
+        [
+         0.7,
+         1
+        ]
+       ]
+      },
+      "de": [
+       540,
+       1000,
+       1.0
+      ],
+      "a": [
+       520,
+       900,
+       1.14
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "c",
+   "voz": "N",
+   "texto": "Cruza la calle. Y vuelve a cruzar.",
+   "despues": 0.35,
+   "efectos": [
+    [
+     "dospasos",
+     0
+    ]
+   ],
+   "plano": {
+    "dibujo": "acera",
+    "p": {
+     "cebra": 1,
+     "d": 0.32,
+     "yo": [
+      [
+       0,
+       330
+      ],
+      [
+       1.0,
+       770
+      ],
+      [
+       1.45,
+       770
+      ],
+      [
+       2.4,
+       330
+      ]
+     ],
+     "el": [
+      [
+       0.55,
+       330
+      ],
+      [
+       1.5,
+       770
+      ],
+      [
+       1.9,
+       770
+      ],
+      [
+       2.9,
+       480
+      ]
+     ],
+     "expr": "susto",
+     "mx": [
+      [
+       0,
+       -0.6
+      ],
+      [
+       1.2,
+       0.6
+      ],
+      [
+       1.6,
+       -0.8
+      ]
+     ]
+    },
+    "de": [
+     540,
+     980,
+     1.02
+    ],
+    "a": [
+     540,
+     1000,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "voz": "N",
+   "texto": "Si él también cruza, no es casualidad.",
+   "despues": 0.4,
+   "efectos": [
+    [
+     "golpe",
+     1.3
+    ]
+   ],
+   "plano": {
+    "dibujo": "acera",
+    "p": {
+     "cebra": 1,
+     "d": [
+      [
+       0,
+       0.35
+      ],
+      [
+       2.2,
+       0.62
+      ]
+     ],
+     "el": [
+      [
+       0,
+       520
+      ],
+      [
+       1.0,
+       720
+      ]
+     ],
+     "yo": 350,
+     "expr": "susto",
+     "mx": 0.9
+    },
+    "de": [
+     540,
+     1000,
+     1.05
+    ],
+    "a": [
+     560,
+     960,
+     1.3
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "voz": "N",
+   "texto": "Ve donde haya luz y gente. Entra, y dilo: me están siguiendo.",
+   "despues": 0.4,
+   "efectos": [
+    [
+     "timbre",
+     1.7
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "fachada",
+      "p": {
+       "x": [
+        [
+         0,
+         420
+        ],
+        [
+         1.7,
+         790
+        ]
+       ],
+       "el": [
+        [
+         0,
+         60
+        ],
+        [
+         1.7,
+         300
+        ]
+       ],
+       "d": 0.15
+      },
+      "de": [
+       540,
+       1000,
+       1.0
+      ],
+      "a": [
+       640,
+       1000,
+       1.14
+      ]
+     }
+    ],
+    [
+     1.75,
+     {
+      "dibujo": "tienda",
+      "p": {
+       "refl": 0.22,
+       "x": [
+        [
+         0,
+         560
+        ],
+        [
+         0.4,
+         500
+        ]
+       ],
+       "senala": [
+        [
+         1.0,
+         0
+        ],
+        [
+         1.4,
+         1
+        ]
+       ]
+      },
+      "de": [
+       560,
+       980,
+       1.05
+      ],
+      "a": [
+       600,
+       960,
+       1.18
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "f",
+   "voz": "N",
+   "texto": "Y llama. Ciento doce en España. Nueve once en México.",
+   "sub": "Y llama. 112 en España. 911 en México.",
+   "despues": 0.35,
+   "efectos": [
+    [
+     "tecla",
+     0.3
+    ],
+    [
+     "tecla",
+     2.3
+    ]
+   ],
+   "plano": {
+    "dibujo": "numeros",
+    "p": {
+     "filas": [
+      [
+       "112",
+       "España"
+      ],
+      [
+       "911",
+       "México"
+      ]
+     ],
+     "n": [
+      [
+       0.05,
+       0
+      ],
+      [
+       0.35,
+       1
+      ],
+      [
+       2.1,
+       1
+      ],
+      [
+       2.4,
+       2
+      ]
+     ]
+    },
+    "de": [
+     540,
+     900,
+     1.0
+    ],
+    "a": [
+     540,
+     880,
+     1.08
+    ],
+    "sub_y": 1440
+   }
+  },
+  {
+   "id": "g",
+   "voz": "N",
+   "texto": "En muchos teléfonos, cinco toques al botón de encendido llaman solos.",
+   "despues": 0.4,
+   "efectos": [
+    [
+     "click",
+     1.1
+    ],
+    [
+     "click",
+     1.5
+    ],
+    [
+     "click",
+     1.9
+    ],
+    [
+     "click",
+     2.35
+    ],
+    [
+     "click",
+     2.8
+    ]
+   ],
+   "plano": {
+    "dibujo": "boton",
+    "p": {
+     "n": [
+      [
+       1.0,
+       0
+      ],
+      [
+       3.1,
+       5
+      ]
+     ]
+    },
+    "de": [
+     540,
+     900,
+     1.0
+    ],
+    "a": [
+     560,
+     820,
+     1.12
+    ],
+    "sub_y": 1440
+   }
+  },
+  {
+   "id": "h",
+   "voz": "N",
+   "texto": "Miras a la calle. Ya no hay nadie.",
+   "despues": 0.55,
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "tienda",
+      "p": {
+       "refl": 0.35,
+       "mx": [
+        [
+         0,
+         0.8
+        ],
+        [
+         0.5,
+         -0.2
+        ]
+       ],
+       "expr": "fija"
+      },
+      "de": [
+       640,
+       980,
+       1.15
+      ],
+      "a": [
+       660,
+       960,
+       1.25
+      ]
+     }
+    ],
+    [
+     0.85,
+     {
+      "dibujo": "tienda",
+      "p": {
+       "refl": 0.5,
+       "ella": 0
+      },
+      "de": [
+       600,
+       900,
+       1.6
+      ],
+      "a": [
+       596,
+       880,
+       2.1
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "i",
+   "voz": "T",
+   "texto": "¿Quién? ¿El que ha entrado contigo?",
+   "efectos": [
+    [
+     "golpe",
+     0.7
+    ],
+    [
+     "susto",
+     1.55
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "tienda",
+      "p": {
+       "refl": 0.6,
+       "mt": [
+        [
+         0,
+         -0.6
+        ],
+        [
+         0.5,
+         -1
+        ]
+       ],
+       "expr_t": "fija",
+       "ella": 0
+      },
+      "de": [
+       800,
+       960,
+       1.7
+      ],
+      "a": [
+       790,
+       940,
+       1.85
+      ]
+     }
+    ],
+    [
+     0.7,
+     {
+      "dibujo": "tienda",
+      "p": {
+       "refl": [
+        [
+         0,
+         0.6
+        ],
+        [
+         0.35,
+         1
+        ]
+       ],
+       "sonrisa": [
+        [
+         0.5,
+         0
+        ],
+        [
+         0.8,
+         0.7
+        ]
+       ],
+       "expr": "fija",
+       "mx": -0.9
+      },
+      "de": [
+       330,
+       900,
+       1.55
+      ],
+      "a": [
+       260,
+       870,
+       1.95
+      ]
+     }
+    ],
+    [
+     1.55,
+     {
+      "dibujo": "tras",
+      "p": {
+       "quien": "irene",
+       "expr": "susto",
+       "otro": [
+        [
+         0,
+         0.25
+        ],
+        [
+         0.22,
+         1
+        ]
+       ],
+       "sonrisa": [
+        [
+         0.45,
+         0
+        ],
+        [
+         0.85,
+         0.85
+        ]
+       ],
+       "mx": [
+        [
+         0,
+         0
+        ],
+        [
+         0.4,
+         1
+        ]
+       ]
+      },
+      "de": [
+       540,
+       900,
+       1.0
+      ],
+      "a": [
+       600,
+       820,
+       1.22
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

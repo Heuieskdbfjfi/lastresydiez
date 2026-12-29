@@ -1,0 +1,601 @@
+{
+ "id": "el-perro",
+ "titulo": "Mi perro lleva una hora gruñendo. Yo no tengo perro",
+ "descripcion": "Aparece un perro en su casa a las 3:10, con todo cerrado por dentro. En el collar pone su dirección. Historia completa. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
+ "comentario": "¿Qué prefieres, A o B? A: quedarme con Bruno. B: salir corriendo. Y vuelve al principio: mira bien el espejo.",
+ "giro": "El perro murió hace seis años cuidando esa casa; no gruñe a la puerta, gruñe a lo que el espejo enseña detrás de ella",
+ "etiquetas": [
+  "terror",
+  "historiasdeterror",
+  "suspense"
+ ],
+ "voces": {
+  "N": 24
+ },
+ "musica": {
+  "estilo": "pulso",
+  "semilla": 94
+ },
+ "miniatura": {
+  "dibujo": "perrop",
+  "p": {
+   "dientes": 0.8
+  },
+  "lineas": [
+   "YO NO TENGO",
+   "PERRO"
+  ],
+  "etiqueta": "3:10",
+  "foco": [
+   540,
+   860,
+   1.05
+  ],
+  "brillo": 1.45
+ },
+ "fin": {
+  "pregunta": "¿Qué prefieres,|A o B?",
+  "A": "Quedarme con Bruno",
+  "B": "Salir corriendo",
+  "pie": "",
+  "quien": "vera",
+  "voz": "¿Qué prefieres? ¿A, o be?",
+  "corto": 1,
+  "tras": 0.8
+ },
+ "lineas": [
+  {
+   "id": "a",
+   "voz": "N",
+   "texto": "Mi perro lleva una hora gruñéndole a la puerta.",
+   "antes": 0.3,
+   "despues": 0.3,
+   "efectos": [
+    [
+     "grune",
+     -0.3
+    ]
+   ],
+   "plano": {
+    "dibujo": "entrada",
+    "p": {
+     "ojos": 0.42
+    },
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     570,
+     1010,
+     1.15
+    ]
+   }
+  },
+  {
+   "id": "b",
+   "voz": "N",
+   "texto": "Yo no tengo perro.",
+   "despues": 0.5,
+   "efectos": [
+    [
+     "golpe",
+     0.12
+    ]
+   ],
+   "plano": {
+    "dibujo": "primer",
+    "p": {
+     "quien": "vera",
+     "expr": "fija",
+     "calida": 0
+    },
+    "de": [
+     540,
+     890,
+     1.02
+    ],
+    "a": [
+     540,
+     870,
+     1.16
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "voz": "N",
+   "texto": "Apareció a las tres y diez. Con todo cerrado por dentro.",
+   "despues": 0.35,
+   "efectos": [
+    [
+     "grune",
+     0.1
+    ],
+    [
+     "llaves",
+     2.3
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "perrop",
+      "p": {
+       "mx": [
+        [
+         0,
+         -0.5
+        ],
+        [
+         0.8,
+         0.1
+        ]
+       ]
+      },
+      "de": [
+       540,
+       900,
+       1.0
+      ],
+      "a": [
+       540,
+       850,
+       1.13
+      ]
+     }
+    ],
+    [
+     1.95,
+     {
+      "dibujo": "entrada",
+      "p": {
+       "ojos": 0.42
+      },
+      "de": [
+       870,
+       770,
+       1.9
+      ],
+      "a": [
+       880,
+       750,
+       2.3
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "d",
+   "voz": "N",
+   "texto": "En el collar pone Bruno. Y mi dirección.",
+   "despues": 0.4,
+   "efectos": [
+    [
+     "golpe",
+     1.9
+    ]
+   ],
+   "plano": {
+    "dibujo": "chapa",
+    "p": {
+     "n": [
+      [
+       1.75,
+       1
+      ],
+      [
+       2.1,
+       2
+      ]
+     ],
+     "dedo": [
+      [
+       0,
+       0.2
+      ],
+      [
+       0.5,
+       1
+      ]
+     ]
+    },
+    "de": [
+     540,
+     900,
+     1.0
+    ],
+    "a": [
+     540,
+     960,
+     1.22
+    ],
+    "sub_y": 1440
+   }
+  },
+  {
+   "id": "e",
+   "voz": "N",
+   "texto": "Le escribo a mi casero.",
+   "despues": 0.35,
+   "efectos": [
+    [
+     "tecla",
+     0.1
+    ],
+    [
+     "tecla",
+     0.25
+    ]
+   ],
+   "plano": {
+    "movil": {
+     "v": "ch2",
+     "nombre": "Casero",
+     "ck": "3:24",
+     "st": "en línea",
+     "ms": [
+      {
+       "de": "me",
+       "t": "Hay un perro negro en mi casa. Collar rojo. ¿Es tuyo?",
+       "h": "3:23",
+       "en": 0.1
+      },
+      {
+       "esc": 1,
+       "en": 0.9
+      }
+     ]
+    },
+    "zoom": [
+     1,
+     1.015
+    ]
+   }
+  },
+  {
+   "id": "f",
+   "voz": "N",
+   "texto": "Y me contesta: Bruno murió hace seis años. Cuidando esa casa.",
+   "despues": 0.5,
+   "efectos": [
+    [
+     "mensaje",
+     0.05
+    ],
+    [
+     "mensaje",
+     1.15
+    ],
+    [
+     "mensaje",
+     2.9
+    ]
+   ],
+   "plano": {
+    "movil": {
+     "v": "ch2",
+     "nombre": "Casero",
+     "ck": "3:24",
+     "st": "en línea",
+     "ms": [
+      {
+       "de": "me",
+       "t": "Hay un perro negro en mi casa. Collar rojo. ¿Es tuyo?",
+       "h": "3:23"
+      },
+      {
+       "de": "ot",
+       "t": "¿Bruno?",
+       "h": "3:24"
+      },
+      {
+       "de": "ot",
+       "t": "Murió hace seis años.",
+       "h": "3:24",
+       "en": 1.15
+      },
+      {
+       "de": "ot",
+       "t": "Cuidando esa casa.",
+       "h": "3:24",
+       "en": 2.9
+      }
+     ]
+    },
+    "zoom": [
+     1,
+     1.015
+    ]
+   }
+  },
+  {
+   "id": "g",
+   "voz": "N",
+   "texto": "Vuelvo a mirarlo. Y entonces lo entiendo.",
+   "despues": 0.35,
+   "efectos": [
+    [
+     "grune",
+     1.0
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "primer",
+      "p": {
+       "quien": "vera",
+       "expr": "fija",
+       "calida": 0,
+       "my": [
+        [
+         0,
+         0.2
+        ],
+        [
+         0.6,
+         0.9
+        ]
+       ]
+      },
+      "de": [
+       540,
+       890,
+       1.05
+      ],
+      "a": [
+       540,
+       870,
+       1.14
+      ]
+     }
+    ],
+    [
+     1.25,
+     {
+      "dibujo": "perrop",
+      "p": {
+       "mx": [
+        [
+         0,
+         0.1
+        ],
+        [
+         0.7,
+         0.8
+        ]
+       ],
+       "my": [
+        [
+         0,
+         0
+        ],
+        [
+         0.7,
+         -0.9
+        ]
+       ],
+       "dientes": 0.25
+      },
+      "de": [
+       540,
+       880,
+       1.05
+      ],
+      "a": [
+       540,
+       820,
+       1.25
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "h",
+   "voz": "N",
+   "texto": "No mira la puerta. Mira el espejo.",
+   "despues": 0.35,
+   "efectos": [
+    [
+     "golpe",
+     1.2
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "entrada",
+      "p": {
+       "ojos": 0.42
+      },
+      "de": [
+       540,
+       1000,
+       1.0
+      ],
+      "a": [
+       610,
+       930,
+       1.22
+      ]
+     }
+    ],
+    [
+     1.15,
+     {
+      "dibujo": "espejo",
+      "p": {
+       "otro": 0,
+       "expr": "fija",
+       "mx": [
+        [
+         0,
+         0
+        ],
+        [
+         1.2,
+         0.8
+        ]
+       ]
+      },
+      "de": [
+       540,
+       900,
+       1.0
+      ],
+      "a": [
+       560,
+       820,
+       1.12
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "i",
+   "voz": "N",
+   "texto": "Mira lo que hay detrás de mí.",
+   "despues": 0.8,
+   "efectos": [
+    [
+     "susto",
+     0.95
+    ]
+   ],
+   "plano": {
+    "dibujo": "espejo",
+    "p": {
+     "otro": [
+      [
+       0.55,
+       0
+      ],
+      [
+       1.3,
+       1
+      ]
+     ],
+     "cerca": [
+      [
+       1.2,
+       0
+      ],
+      [
+       2.6,
+       0.55
+      ]
+     ],
+     "expr": "susto",
+     "mx": 0.8
+    },
+    "de": [
+     560,
+     820,
+     1.12
+    ],
+    "a": [
+     610,
+     760,
+     1.32
+    ]
+   }
+  },
+  {
+   "id": "j",
+   "voz": "N",
+   "texto": "Y Bruno se pone delante de mí.",
+   "despues": 0.7,
+   "efectos": [
+    [
+     "grune",
+     0.0
+    ],
+    [
+     "grune",
+     1.4
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "entrada",
+      "p": {
+       "fig": 1,
+       "expr": "susto",
+       "x": [
+        [
+         0,
+         170
+        ],
+        [
+         0.7,
+         340
+        ]
+       ],
+       "boca": [
+        [
+         0.6,
+         0
+        ],
+        [
+         1.0,
+         1
+        ]
+       ],
+       "sonrisa": 0.5
+      },
+      "de": [
+       560,
+       1010,
+       1.0
+      ],
+      "a": [
+       560,
+       1010,
+       1.12
+      ]
+     }
+    ],
+    [
+     1.35,
+     {
+      "dibujo": "perrop",
+      "p": {
+       "dientes": [
+        [
+         0,
+         0.3
+        ],
+        [
+         0.45,
+         1
+        ]
+       ],
+       "my": -0.3,
+       "mx": 0.5
+      },
+      "de": [
+       540,
+       900,
+       1.05
+      ],
+      "a": [
+       540,
+       880,
+       1.35
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

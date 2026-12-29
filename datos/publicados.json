@@ -13,7 +13,8 @@
   "estado": "publicado",
   "fecha": "2026-12-26 14:10",
   "via": "Metricool",
-  "enlace": "https://www.youtube.com/shorts/aIhncrZn50k"
+  "enlace": "https://www.youtube.com/shorts/aIhncrZn50k",
+  "tipo": "ficcion"
  },
  {
   "id": "la-foto-1",
@@ -29,7 +30,8 @@
   "estado": "publicado",
   "fecha": "2026-12-26 21:10",
   "via": "Metricool",
-  "enlace": "https://www.youtube.com/shorts/RkqrfyfHuaw"
+  "enlace": "https://www.youtube.com/shorts/RkqrfyfHuaw",
+  "tipo": "ficcion"
  },
  {
   "id": "turno-de-noche-2",
@@ -45,7 +47,8 @@
   "estado": "publicado",
   "fecha": "2026-12-27 14:10",
   "via": "Metricool",
-  "enlace": "https://www.youtube.com/shorts/-doav0Ywj5g"
+  "enlace": "https://www.youtube.com/shorts/-doav0Ywj5g",
+  "tipo": "ficcion"
  },
  {
   "id": "la-foto-2",
@@ -61,7 +64,8 @@
   "estado": "publicado",
   "fecha": "2026-12-27 21:10",
   "via": "Metricool",
-  "enlace": "https://www.youtube.com/shorts/WvIrPWoFWqs"
+  "enlace": "https://www.youtube.com/shorts/WvIrPWoFWqs",
+  "tipo": "ficcion"
  },
  {
   "id": "turno-de-noche-3",
@@ -77,7 +81,8 @@
   "estado": "publicado",
   "fecha": "2026-12-28 14:10",
   "via": "Metricool",
-  "enlace": "https://www.youtube.com/shorts/qV5VvesYbh0"
+  "enlace": "https://www.youtube.com/shorts/qV5VvesYbh0",
+  "tipo": "ficcion"
  },
  {
   "id": "la-foto-3",
@@ -93,7 +98,8 @@
   "estado": "publicado",
   "fecha": "2026-12-28 21:10",
   "via": "Metricool",
-  "enlace": "https://www.youtube.com/shorts/DCRZKrCAOlE"
+  "enlace": "https://www.youtube.com/shorts/DCRZKrCAOlE",
+  "tipo": "ficcion"
  },
  {
   "id": "la-nota-de-voz",
@@ -109,7 +115,8 @@
   "estado": "programado",
   "fecha": "2026-12-29 21:10",
   "via": "Metricool",
-  "enlace": null
+  "enlace": null,
+  "tipo": "ficcion"
  },
  {
   "id": "alguien-alquila",
@@ -126,7 +133,8 @@
   "estado": "publicado",
   "fecha": "2026-12-27 19:10",
   "via": "Metricool",
-  "enlace": "https://www.youtube.com/watch?v=DKCfRuviQyw"
+  "enlace": "https://www.youtube.com/watch?v=DKCfRuviQyw",
+  "tipo": "ficcion"
  },
  {
   "id": "el-taxi",
@@ -142,7 +150,8 @@
   "estado": "programado",
   "fecha": "2026-12-29 14:10",
   "via": "Metricool",
-  "enlace": null
+  "enlace": null,
+  "tipo": "ficcion"
  },
  {
   "id": "los-pasos-1",
@@ -156,10 +165,11 @@
    "suspense"
   ],
   "estado": "programado",
-  "fecha": "2026-12-30 14:10",
+  "fecha": "2026-12-30 03:10",
   "via": "Metricool",
   "enlace": null,
-  "votos": null
+  "votos": null,
+  "tipo": "ficcion"
  },
  {
   "id": "el-cartel-1",
@@ -176,7 +186,8 @@
   "fecha": "2026-12-30 21:10",
   "via": "Metricool",
   "enlace": null,
-  "votos": null
+  "votos": null,
+  "tipo": "ficcion"
  },
  {
   "id": "ruido-en-casa",
@@ -193,7 +204,8 @@
   "fecha": "2026-12-28 17:40",
   "via": "Metricool",
   "enlace": "https://www.youtube.com/shorts/v22wlKOYwe0",
-  "votos": null
+  "votos": null,
+  "tipo": "quehaces"
  },
  {
   "id": "armario-japon",
@@ -210,7 +222,8 @@
   "fecha": "2026-12-29 17:40",
   "via": "Metricool",
   "enlace": null,
-  "votos": null
+  "votos": null,
+  "tipo": "real"
  },
  {
   "id": "voz-1977",
@@ -227,7 +240,8 @@
   "fecha": "2026-12-31 17:40",
   "via": "Metricool",
   "enlace": null,
-  "votos": null
+  "votos": null,
+  "tipo": "real"
  },
  {
   "id": "hombre-pared",
@@ -244,7 +258,8 @@
   "fecha": "2027-01-01 17:40",
   "via": "Metricool",
   "enlace": null,
-  "votos": null
+  "votos": null,
+  "tipo": "real"
  },
  {
   "id": "secuestro",
@@ -261,7 +276,8 @@
   "fecha": "2026-12-30 19:10",
   "via": "Metricool",
   "enlace": null,
-  "votos": null
+  "votos": null,
+  "tipo": "quehaces"
  },
  {
   "id": "el-movil-del-mar",
@@ -275,10 +291,11 @@
    "suspense"
   ],
   "estado": "programado",
-  "fecha": "2026-12-31 14:10",
+  "fecha": "2026-12-31 03:10",
   "via": "Metricool",
   "enlace": null,
-  "votos": null
+  "votos": null,
+  "tipo": "ficcion"
  },
  {
   "id": "las-dos-cartas-1",
@@ -295,7 +312,8 @@
   "fecha": "2026-12-31 21:10",
   "via": "Metricool",
   "enlace": null,
-  "votos": null
+  "votos": null,
+  "tipo": "ficcion"
  },
  {
   "id": "el-ascensor",
@@ -309,10 +327,11 @@
    "suspense"
   ],
   "estado": "programado",
-  "fecha": "2027-01-01 14:10",
+  "fecha": "2027-01-01 03:10",
   "via": "Metricool",
   "enlace": null,
-  "votos": null
+  "votos": null,
+  "tipo": "ficcion"
  },
  {
   "id": "las-dos-cartas-2",
@@ -329,6 +348,7 @@
   "fecha": "2027-01-01 21:10",
   "via": "Metricool",
   "enlace": null,
-  "votos": null
+  "votos": null,
+  "tipo": "ficcion"
  }
 ]

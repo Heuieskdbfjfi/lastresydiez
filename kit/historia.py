@@ -17,9 +17,10 @@ if M_=="voces":
     graba([(l["id"],l["texto"],GU["voces"][l["voz"]]) for l in LN]+([("z",GU["fin"]["voz"],GU["voces"]["N"])] if GU["fin"].get("voz") else []),"vo");sys.exit()
 from motor import *
 import dibujo as dib
-ZF=GU["fin"].get("voz")
-if ZF:LN=LN+[dict(id="z",voz="N",texto=ZF,antes=GU["fin"].get("tras",.6)+.35,despues=0,nosub=1)]
-T,X,END=tiempos("vo/",[(l["id"],l.get("antes",.05 if i==0 else 0),l.get("despues",.45)) for i,l in enumerate(LN)],GU["fin"].get("seg",2.2))
+ZF=GU["fin"].get("voz");CO=GU["fin"].get("corto",0)   # corto=1 (29-12-2026): la misma tarjeta en unos 2 segundos, animada más deprisa
+if CO:LN=LN[:-1]+[dict(LN[-1],despues=0)]
+if ZF:LN=LN+[dict(id="z",voz="N",texto=ZF,antes=GU["fin"].get("tras",.6)+(.1 if CO else .35),despues=0,nosub=1)]
+T,X,END=tiempos("vo/",[(l["id"],l.get("antes",.05 if i==0 else 0),l.get("despues",.45)) for i,l in enumerate(LN)],GU["fin"].get("seg",.7 if CO else 2.2))
 s=lambda k:T[k][0];e=lambda k:T[k][1];TEL=[l["id"] for l in LN if l.get("tel")];UL=LN[-2 if ZF else -1]["id"];FIN=e(UL)+GU["fin"].get("tras",.6)
 PL=[]
 for i,l in enumerate(LN):
@@ -28,10 +29,13 @@ for i,p in enumerate(PL):p.append(PL[i+1][0] if i+1<len(PL) else FIN)
 if M_=="sonido":
     import sonido as z
     z.empieza(END);z.sub(.02,.8,55)
-    F={"campanada":z.campanada,"ding":z.ding,"gota":z.gota,"ola":z.ola,"motor":z.motor,"fuegos":z.fuegos,"golpe":lambda t:(z.riser(t,1.4,.2),z.sub(t,.85,66)),"golpes":z.golpes,"crujido":lambda t:z.creak(t,1.1,.28),"mensaje":z.msg,"vibra":z.buzz,"corre":z.pasos,"pisa":lambda t:z.pasos(t,3,.42,.3),"click":z.click,"llaves":z.llaves,"tecla":lambda t:z.tick(t,.16),"susto":lambda t:(z.riser(t,2.2,.3),z.sub(t,1.1,70)),"tono":lambda t:z.add("F",z.bp(z.np.sin(2*z.np.pi*425*z.tt(1.1)),300,3000),t,.11)}
+    F={"campanada":z.campanada,"ding":z.ding,"gota":z.gota,"ola":z.ola,"motor":z.motor,"fuegos":z.fuegos,"grune":z.grunido,"ring":z.ring,"dospasos":z.dospasos,"plic":z.plic,"timbre":z.timbre,"golpe":lambda t:(z.riser(t,1.4,.2),z.sub(t,.85,66)),"golpes":z.golpes,"crujido":lambda t:z.creak(t,1.1,.28),"mensaje":z.msg,"vibra":z.buzz,"corre":z.pasos,"pisa":lambda t:z.pasos(t,3,.42,.3),"click":z.click,"llaves":z.llaves,"tecla":lambda t:z.tick(t,.16),"susto":lambda t:(z.riser(t,2.2,.3),z.sub(t,1.1,70)),"tono":lambda t:z.add("F",z.bp(z.np.sin(2*z.np.pi*425*z.tt(1.1)),300,3000),t,.11)}
     for l in LN:
         for n,o in l.get("efectos",[]):F[n](s(l["id"])+o)
         if l.get("tel"):z.linea(s(l["id"]),e(l["id"]))
+    for l in LN:   # efectos en la voz: "tiembla":1 (llora), "robot":1 (acaba sonando a máquina)
+        for q,g in(("tiembla",z.temblor),("robot",z.maquina)):
+            if l.get(q):X[l["id"]]=g(X[l["id"]])
     a,b=[l["id"] for l in LN][len(LN)//2],UL;z.latido(s(a),e(b)+.3);z.riser(FIN,1.4,.2);z.sub(FIN,1.2,48);[z.tick(FIN+.5+k*.5,0.05 if k%2 else .08) for k in range(int((END-FIN-.6)/.5))];import musica as mu;ms=GU.get("musica",{});z.termina(X,T,TEL,corte=FIN,mus=mu.musica(END,ms.get("estilo","caja"),ms.get("semilla",1),FIN),gm=ms.get("volumen",.26));salir();sys.exit()
 if M_=="portada":
     from portada import portada
@@ -81,7 +85,7 @@ def frame(i):
             try:_FO
             except NameError:
                 q=PL[-1];_FO=pinta(q[1],FIN-.04,q[0],q[3],int(FIN*30)-1,q[2]).copy()
-            fr=grade(dib.final(t-FIN,f_["pregunta"],f_["A"],f_["B"],f_.get("pie",""),f_.get("quien","chico"),_FO),i,5,1,False)
+            fr=grade(dib.final((t-FIN)*(2.1 if CO else 1),f_["pregunta"],f_["A"],f_["B"],f_.get("pie",""),f_.get("quien","chico"),_FO),i,5,1,False)
         else:fr=np.zeros((H,W,3),np.uint8)
     else:
         q=[p for p in PL if p[0]<=t][-1];fr=pinta(q[1],t,q[0],q[3],i,q[2]).copy()

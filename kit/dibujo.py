@@ -109,12 +109,14 @@ def muneco(l,x,y,s=1,tipo="hija",pose="pie",expr="normal",mira=(0,0),espalda=Fal
     def seg(q,col,ww):l.pts(q,ww+13*s,INK if tipo!="otro" else (.0,.0,.01));l.pts(q,ww,col)
     if pose=="pie":
         for k in(-1,1):seg([(x+k*16*s,y),(x+k*34*s,y+125*s),(x+k*38*s,y+250*s)],f if tipo=="otro" else (.13,.15,.22),w);l.pts([(x+k*38*s,y+250*s),(x+k*66*s,y+254*s)],w,INK)
+    elif pose=="anda":   # andando hacia la cámara (29-12-2026)
+        for k in(-1,1):u=max(0,math.sin(l.t*7.4+(0 if k<0 else math.pi)));seg([(x+k*16*s,y),(x+k*(32+10*u)*s,y+(125-26*u)*s),(x+k*(34+2*u)*s,y+(250-58*u)*s)],f if tipo=="otro" else (.13,.15,.22),w);l.pts([(x+k*(34+2*u)*s,y+(250-58*u)*s),(x+k*(58+2*u)*s,y+(256-58*u)*s)],w,INK)
     elif pose=="pata":   # una pierna escayolada, en alto
         seg([(x-22*s,y),(x-62*s,y+70*s),(x-56*s,y+205*s)],(.13,.15,.22),w);q=[(x+22*s,y),(x+130*s,y+16*s),(x+265*s,y+34*s)];seg(q,(.92,.92,.89),w*1.9);seg([q[2],(x+276*s,y-22*s)],(.92,.92,.89),w*1.5)
         l.pts([(x+110*s,y+2*s),(x+128*s,y+26*s),(x+146*s,y+4*s)],5*s,(.25,.35,.60));l.pts([(x+180*s,y+10*s),(x+206*s,y+34*s)],5*s,(.25,.35,.60));l.pts([(x+206*s,y+10*s),(x+180*s,y+34*s)],5*s,(.25,.35,.60))
     else:
         for k in(-1,1):seg([(x+k*22*s,y),(x+k*62*s,y+70*s),(x+k*56*s,y+205*s)],f if tipo=="otro" else (.13,.15,.22),w)
-    fal=(tipo in("mujer","lara","novia") and pose=="pie")
+    fal=(tipo in("mujer","lara","novia") and pose in("pie","anda"))
     if fal:l.pts([(cu[0]-40*s,cu[1]+20*s),(cu[0],cu[1]),(cu[0]+40*s,cu[1]+20*s),(x+60*s,y+20*s),(x+92*s,y+160*s),(x,y+172*s),(x-92*s,y+160*s),(x-60*s,y+20*s)],9*s,INK,True,ropa)
     else:l.pts([(cu[0]-46*s,cu[1]+22*s),(cu[0],cu[1]+2*s),(cu[0]+46*s,cu[1]+22*s),(x+44*s,y+8*s),(x,y+22*s),(x-44*s,y+8*s)],9*s,INK,True,ropa)
     for (h,c),k in((bi,-1),(bd,1)):
@@ -510,6 +512,7 @@ def fantena(l,p):
         x=200+(1-h)*-300;muneco(l,x,1500,.8,"otro","pie",mira=(.6,-.4),bi=(20,8),bd=(-40,-20));l.caja(x+80,1590,130,100,(.20,.22,.26),10);l.pts([(x+190,1590),(x+225,1450)],8,(.7,.72,.78));l.circ(x+110,1625,9,(.4,1,.6),0);l.pts([(x+250,1480),(x+290,1440)],7,(.45,1,.72));l.pts([(x+262,1520),(x+330,1470)],7,(.45,1,.72))
 ES.update(nevera=fnevera,dormjp=fdormjp,casa=fcasa,hueco=fhueco,agujero=fagujero,sol=fsol,tele=ftele,antena=fantena)
 import dibujo3   # escenarios del 29-12-2026
+import dibujo4   # escenarios del 29-12-2026 (plan viral)
 try:_V
 except NameError:
     yy,xx=np.mgrid[0:H,0:W];_V=(255*(1-.60*np.clip(np.hypot((xx-W/2)/W*1.1,(yy-H*.47)/H*1.1)-.20,0,1)**1.2)).astype(np.uint8)[...,None].repeat(3,2)

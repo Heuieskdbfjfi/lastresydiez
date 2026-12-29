@@ -1,0 +1,601 @@
+{
+ "id": "el-plastico",
+ "titulo": "Si encuentras este plástico en tu puerta, no lo quites",
+ "descripcion": "Así comprueban algunos ladrones si una casa está vacía. Esto es lo que pide hacer la Policía si lo encuentras.\n\nFuentes: Policía Nacional y Ministerio del Interior (notas del 30 de junio de 2022 y del 17 de agosto de 2026).\nEn España, 091 o 112. En México, 911.\n\nSituación inventada con consejos reales. Dibujos hechos por ordenador y voz sintética. Voces: Supertonic 3.",
+ "comentario": "¿Qué prefieres, A o B? A: llamar a la policía. B: llamar a esa puerta. Y vuelve atrás: mira de dónde sale el lunes.",
+ "giro": "Todas las puertas del rellano tienen la marca menos una: la de quien las pone",
+ "etiquetas": [
+  "seguridad",
+  "terror",
+  "suspense"
+ ],
+ "voces": {
+  "N": 12
+ },
+ "musica": {
+  "estilo": "piano",
+  "semilla": 97
+ },
+ "miniatura": {
+  "dibujo": "rendija",
+  "p": {},
+  "lineas": [
+   "NO LO",
+   "QUITES"
+  ],
+  "etiqueta": "MIRA TU PUERTA",
+  "foco": [
+   470,
+   860,
+   1.35
+  ],
+  "brillo": 1.35
+ },
+ "fin": {
+  "pregunta": "¿Qué prefieres,|A o B?",
+  "A": "Llamar a la policía",
+  "B": "Llamar a esa puerta",
+  "pie": "",
+  "quien": "hugo",
+  "voz": "¿Qué prefieres? ¿A, o be?",
+  "corto": 1,
+  "tras": 1.0
+ },
+ "lineas": [
+  {
+   "id": "a",
+   "voz": "N",
+   "texto": "Si encuentras este plástico en tu puerta, no lo quites.",
+   "antes": 0.12,
+   "despues": 0.35,
+   "efectos": [
+    [
+     "golpe",
+     0.1
+    ]
+   ],
+   "plano": {
+    "dibujo": "rendija",
+    "p": {
+     "tuya": [
+      [
+       1.3,
+       0
+      ],
+      [
+       2.1,
+       0.8
+      ],
+      [
+       2.5,
+       0.8
+      ],
+      [
+       3.0,
+       0.55
+      ]
+     ]
+    },
+    "de": [
+     560,
+     900,
+     1.02
+    ],
+    "a": [
+     500,
+     830,
+     1.28
+    ]
+   }
+  },
+  {
+   "id": "b",
+   "voz": "N",
+   "texto": "Alguien lo ha puesto ahí. Quiere saber si estás en casa.",
+   "despues": 0.4,
+   "efectos": [
+    [
+     "pisa",
+     -0.1
+    ],
+    [
+     "plic",
+     0.9
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "rendija",
+      "p": {
+       "mano": [
+        [
+         0,
+         0
+        ],
+        [
+         0.7,
+         1
+        ],
+        [
+         1.3,
+         1
+        ],
+        [
+         1.9,
+         0
+        ]
+       ],
+       "pon": [
+        [
+         0.5,
+         0
+        ],
+        [
+         0.9,
+         1
+        ]
+       ]
+      },
+      "de": [
+       500,
+       830,
+       1.05
+      ],
+      "a": [
+       470,
+       800,
+       1.22
+      ]
+     }
+    ],
+    [
+     1.75,
+     {
+      "dibujo": "desc",
+      "p": {
+       "fig": 60,
+       "linterna": [
+        [
+         0,
+         0
+        ],
+        [
+         0.3,
+         1
+        ]
+       ]
+      },
+      "de": [
+       90,
+       960,
+       1.05
+      ],
+      "a": [
+       120,
+       940,
+       1.25
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "c",
+   "voz": "N",
+   "texto": "Si abres, el plástico se cae.",
+   "despues": 0.35,
+   "efectos": [
+    [
+     "crujido",
+     0.35
+    ],
+    [
+     "plic",
+     1.55
+    ]
+   ],
+   "plano": {
+    "dibujo": "rendija",
+    "p": {
+     "abre": [
+      [
+       0.5,
+       0
+      ],
+      [
+       1.3,
+       0.7
+      ]
+     ],
+     "cae": [
+      [
+       0.75,
+       0
+      ],
+      [
+       1.6,
+       1
+      ]
+     ]
+    },
+    "de": [
+     500,
+     880,
+     1.05
+    ],
+    "a": [
+     500,
+     960,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "voz": "N",
+   "texto": "Y si dos días después sigue ahí, la casa está vacía.",
+   "despues": 0.4,
+   "efectos": [
+    [
+     "pisa",
+     0.1
+    ],
+    [
+     "click",
+     1.95
+    ],
+    [
+     "golpe",
+     2.6
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "desc",
+      "p": {
+       "dia": "LUNES",
+       "dx": 800,
+       "fig": [
+        [
+         0,
+         1130
+        ],
+        [
+         1.4,
+         640
+        ]
+       ],
+       "brazo": 0,
+       "abre": 0.55,
+       "mf": -0.9
+      },
+      "de": [
+       900,
+       960,
+       0.86
+      ],
+      "a": [
+       700,
+       960,
+       0.92
+      ]
+     }
+    ],
+    [
+     1.5,
+     {
+      "dibujo": "desc",
+      "p": {
+       "dia": "MIÉRCOLES",
+       "dx": 130,
+       "fig": 60,
+       "linterna": [
+        [
+         0.3,
+         0
+        ],
+        [
+         0.5,
+         1
+        ]
+       ],
+       "brilla": [
+        [
+         1.0,
+         2
+        ],
+        [
+         1.4,
+         3
+        ]
+       ]
+      },
+      "de": [
+       90,
+       960,
+       1.05
+      ],
+      "a": [
+       130,
+       960,
+       1.32
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "e",
+   "voz": "N",
+   "texto": "La policía los llama testigos.",
+   "despues": 0.4,
+   "efectos": [
+    [
+     "golpe",
+     1.2
+    ]
+   ],
+   "plano": {
+    "dibujo": "rendija",
+    "p": {
+     "tag": "TESTIGO",
+     "tagal": [
+      [
+       1.1,
+       0
+      ],
+      [
+       1.3,
+       1
+      ]
+     ]
+    },
+    "de": [
+     560,
+     860,
+     1.05
+    ],
+    "a": [
+     600,
+     800,
+     1.2
+    ]
+   }
+  },
+  {
+   "id": "f",
+   "voz": "N",
+   "texto": "No toques nada. Y llama.",
+   "despues": 0.15,
+   "plano": {
+    "dibujo": "rendija",
+    "p": {
+     "tuya": [
+      [
+       0,
+       0.8
+      ],
+      [
+       0.7,
+       0
+      ]
+     ]
+    },
+    "de": [
+     500,
+     830,
+     1.2
+    ],
+    "a": [
+     480,
+     800,
+     1.32
+    ]
+   }
+  },
+  {
+   "id": "g",
+   "voz": "N",
+   "texto": "Cero noventa y uno en España. Nueve once en México.",
+   "sub": "091 en España. 911 en México.",
+   "despues": 0.35,
+   "efectos": [
+    [
+     "tecla",
+     0.1
+    ],
+    [
+     "tecla",
+     2.0
+    ]
+   ],
+   "plano": {
+    "dibujo": "numeros",
+    "p": {
+     "filas": [
+      [
+       "091",
+       "España"
+      ],
+      [
+       "911",
+       "México"
+      ]
+     ],
+     "n": [
+      [
+       -0.1,
+       0
+      ],
+      [
+       0.2,
+       1
+      ],
+      [
+       1.85,
+       1
+      ],
+      [
+       2.15,
+       2
+      ]
+     ]
+    },
+    "de": [
+     540,
+     900,
+     1.0
+    ],
+    "a": [
+     540,
+     880,
+     1.08
+    ],
+    "sub_y": 1440
+   }
+  },
+  {
+   "id": "h",
+   "voz": "N",
+   "texto": "Y ahora, mira las puertas de tus vecinos.",
+   "despues": 0.3,
+   "efectos": [
+    [
+     "tecla",
+     0.5
+    ],
+    [
+     "tecla",
+     1.1
+    ],
+    [
+     "tecla",
+     1.7
+    ],
+    [
+     "tecla",
+     2.3
+    ]
+   ],
+   "plano": {
+    "dibujo": "desc",
+    "p": {
+     "brilla": [
+      [
+       0.3,
+       0
+      ],
+      [
+       2.4,
+       4
+      ]
+     ]
+    },
+    "de": [
+     -560,
+     960,
+     1.0
+    ],
+    "a": [
+     420,
+     960,
+     1.0
+    ]
+   }
+  },
+  {
+   "id": "i",
+   "voz": "N",
+   "texto": "Todas lo tienen.",
+   "despues": 0.45,
+   "efectos": [
+    [
+     "golpe",
+     0.2
+    ]
+   ],
+   "plano": {
+    "dibujo": "desc",
+    "p": {
+     "brilla": 4
+    },
+    "de": [
+     260,
+     960,
+     0.8
+    ],
+    "a": [
+     330,
+     960,
+     0.86
+    ]
+   }
+  },
+  {
+   "id": "j",
+   "voz": "N",
+   "texto": "Todas… menos una.",
+   "despues": 1.2,
+   "efectos": [
+    [
+     "crujido",
+     0.65
+    ],
+    [
+     "susto",
+     1.35
+    ]
+   ],
+   "plano": {
+    "dibujo": "desc",
+    "p": {
+     "brilla": 4,
+     "abre": [
+      [
+       0.7,
+       0
+      ],
+      [
+       1.45,
+       1
+      ]
+     ],
+     "ojos": [
+      [
+       1.15,
+       0
+      ],
+      [
+       1.55,
+       1
+      ]
+     ],
+     "sonrisa": [
+      [
+       1.75,
+       0
+      ],
+      [
+       2.2,
+       0.8
+      ]
+     ]
+    },
+    "de": [
+     980,
+     960,
+     1.02
+    ],
+    "a": [
+     1350,
+     860,
+     1.55
+    ]
+   }
+  }
+ ]
+}

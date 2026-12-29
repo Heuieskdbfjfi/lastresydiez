@@ -41,6 +41,32 @@ def ola(t,g=.30):x=tt(3.0);add("F",lp(rng.standard_normal(len(x)),1100)*np.sin(n
 def motor(t,d=2.6,g=.22):x=tt(d);add("F",(np.sin(2*np.pi*73*x+.6*np.sin(2*np.pi*5*x))+.5*np.sin(2*np.pi*146*x)+.5*lp(rng.standard_normal(len(x)),350))*np.sin(np.pi*x/d)**.5,t,g)
 def fuegos(t,g=.32):
     for i in range(4):x=tt(.7);add("F",lp(rng.standard_normal(len(x)),420+130*i)*np.exp(-x*9),t+i*.33+rng.uniform(0,.1),g)
+def grunido(t,d=2.5,g=.34):
+    """perro que gruñe bajo"""
+    x=tt(d);f=58+9*np.sin(2*np.pi*.6*x+1)+5*lp(rng.standard_normal(len(x)),5)*6;y=S.sawtooth(2*np.pi*np.cumsum(f)/sr)+.55*lp(rng.standard_normal(len(x)),1400);am=.35+.65*np.maximum(0,np.sin(2*np.pi*np.cumsum(24+3*np.sin(2*np.pi*1.3*x))/sr))**.7
+    y=y*am;y=bp(y,90,420)+.75*bp(y,520,980)+.30*bp(y,1500,2400);y/=np.abs(y).max();add("F",wet(y*np.minimum(1,x*4)*np.minimum(1,(d-x)*2.5),.12)[:len(x)+sr//2],t,g)
+def ring(t,g=.13,n=2):
+    """móvil que suena"""
+    for k in range(n):
+        for i,f in enumerate((784,988,1175,988,784,988)):x=tt(.30);add("F",wet((np.sin(2*np.pi*f*x)+.35*np.sin(4*np.pi*f*x)+.12*np.sin(6*np.pi*f*x))*np.exp(-x*9)*np.minimum(1,x*400),.10)[:int(.6*sr)],t+k*1.05+i*.13,g)
+def dospasos(t,d=2.6,g0=.22,g1=.42,v=.46):
+    """pasos propios (tacón) y, a destiempo, los de otro, cada vez más cerca"""
+    k=0
+    while k*v<d:
+        u=k*v/d;x=tt(.10);add("F",wet((bp(rng.standard_normal(len(x)),900,2600)*np.exp(-x*85)+.6*np.sin(2*np.pi*170*x)*np.exp(-x*60)),.16)[:sr//2],t+k*v,.17)
+        x=tt(.20);add("F",wet((np.sin(2*np.pi*np.cumsum(92*np.exp(-x*8))/sr)*np.exp(-x*24)+.35*lp(rng.standard_normal(len(x)),800)*np.exp(-x*60)),.34)[:sr],t+k*v+.21,g0+(g1-g0)*u);k+=1
+def plic(t,g=.20):
+    """una pieza de plástico que cae"""
+    for q,a in((0,1),(.11,.55),(.18,.3)):x=tt(.05);add("F",wet(bp(rng.standard_normal(len(x)),2600,7000)*np.exp(-x*150)+.4*np.sin(2*np.pi*3100*x)*np.exp(-x*140),.2)[:sr//3],t+q,g*a)
+def timbre(t,g=.16):
+    """campanilla de una tienda"""
+    for i,f in enumerate((1568,1245)):x=tt(.9);add("F",wet((np.sin(2*np.pi*f*x)+.4*np.sin(2*np.pi*f*2.76*x))*np.exp(-x*6),.2)[:sr],t+i*.16,g)
+def temblor(x,f=5.6,p=.022):
+    """la voz tiembla, como si llorara"""
+    n=np.arange(len(x));return np.interp(n+p*sr/(2*np.pi*f)*(1+np.sin(2*np.pi*f*n/sr)),n,x)*(1-.22*(.5+.5*np.sin(2*np.pi*f*n/sr+1)))
+def maquina(x,f=62):
+    """la voz se va volviendo de máquina hacia el final"""
+    n=np.arange(len(x));u=np.clip((n/len(n)-.35)/.45,0,1)**1.3;q=int(sr*.012);h=x[(n//q)*q];return x*(1-u)+u*(.75*x*np.sign(np.sin(2*np.pi*f*n/sr))+.35*h)
 def latido(a,b,g0=.2,g1=.42,bpm=62):
     t=a
     while t<b:

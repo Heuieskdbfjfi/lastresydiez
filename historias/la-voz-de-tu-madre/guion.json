@@ -1,0 +1,549 @@
+{
+ "id": "la-voz-de-tu-madre",
+ "titulo": "Te llama tu madre llorando. Está sentada a tu lado",
+ "descripcion": "La estafa de la voz clonada: cómo reconocerla y qué hacer.\n\nFuentes: INCIBE (caso real publicado el 17 de febrero de 2026), Comisión Federal de Comercio de Estados Unidos y Banco de España.\nSi te pasa: en España, 017 (INCIBE, gratis). En México, 088 (Guardia Nacional).\n\nSituación inventada con consejos reales. Dibujos hechos por ordenador y voz sintética. Voces: Supertonic 3.",
+ "comentario": "¿Qué prefieres, A o B? A: colgar enseguida. B: seguirle el juego. Y mándaselo a tu madre: mañana la pueden llamar a ella.",
+ "giro": "La siguiente llamada es para la madre, con la voz del hijo",
+ "etiquetas": [
+  "seguridad",
+  "terror",
+  "suspense"
+ ],
+ "voces": {
+  "N": 11,
+  "M": 24,
+  "T": 9
+ },
+ "musica": {
+  "estilo": "caja",
+  "semilla": 106
+ },
+ "miniatura": {
+  "dibujo": "mascara",
+  "p": {
+   "m": 1
+  },
+  "lineas": [
+   "NO ES",
+   "TU MADRE"
+  ],
+  "etiqueta": "3:10",
+  "foco": [
+   540,
+   840,
+   1.08
+  ],
+  "brillo": 1.35
+ },
+ "fin": {
+  "pregunta": "¿Qué prefieres,|A o B?",
+  "A": "Colgar enseguida",
+  "B": "Seguirle el juego",
+  "pie": "",
+  "quien": "dani",
+  "voz": "¿Qué prefieres? ¿A, o be?",
+  "corto": 1,
+  "tras": 0.9
+ },
+ "lineas": [
+  {
+   "id": "a",
+   "voz": "M",
+   "texto": "Hijo… soy yo. Ayúdame.",
+   "tel": true,
+   "tiembla": 1,
+   "antes": 0.12,
+   "despues": 0.3,
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "salita",
+      "p": {
+       "expr": "susto",
+       "mira": 0.35
+      },
+      "de": [
+       775,
+       885,
+       2.15
+      ],
+      "a": [
+       785,
+       880,
+       2.3
+      ]
+     }
+    ],
+    [
+     1.0,
+     {
+      "movil": {
+       "v": "call",
+       "nombre": "Número desconocido",
+       "ck": "3:10",
+       "desde": 1
+      },
+      "zoom": [
+       1.0,
+       1.05
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "b",
+   "voz": "N",
+   "texto": "Es la voz de tu madre. Llorando.",
+   "despues": 0.35,
+   "plano": {
+    "dibujo": "salita",
+    "p": {
+     "expr": "susto",
+     "mira": 0.2
+    },
+    "de": [
+     800,
+     900,
+     1.75
+    ],
+    "a": [
+     780,
+     900,
+     1.6
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "voz": "N",
+   "texto": "Y tu madre está sentada a tu lado.",
+   "despues": 0.6,
+   "efectos": [
+    [
+     "golpe",
+     1.35
+    ]
+   ],
+   "plano": {
+    "dibujo": "salita",
+    "p": {
+     "expr": "susto",
+     "mira": [
+      [
+       0.7,
+       0.2
+      ],
+      [
+       1.2,
+       -0.9
+      ]
+     ],
+     "mira_m": [
+      [
+       1.4,
+       0
+      ],
+      [
+       1.9,
+       0.8
+      ]
+     ]
+    },
+    "de": [
+     760,
+     900,
+     1.55
+    ],
+    "a": [
+     520,
+     940,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "voz": "N",
+   "texto": "No es ella. Es una máquina que le ha copiado la voz.",
+   "despues": 0.4,
+   "efectos": [
+    [
+     "susto",
+     1.7
+    ]
+   ],
+   "plano": {
+    "dibujo": "mascara",
+    "p": {
+     "m": [
+      [
+       1.2,
+       1
+      ],
+      [
+       2.2,
+       0
+      ]
+     ]
+    },
+    "de": [
+     540,
+     860,
+     1.12
+    ],
+    "a": [
+     540,
+     900,
+     1.0
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "voz": "N",
+   "texto": "Le basta con un audio corto.",
+   "despues": 0.35,
+   "efectos": [
+    [
+     "mensaje",
+     0.05
+    ]
+   ],
+   "plano": {
+    "movil": {
+     "v": "ch2",
+     "nombre": "Mamá",
+     "ck": "19:42",
+     "st": "en línea",
+     "ms": [
+      {
+       "de": "ot",
+       "t": "Hijo, compra pan",
+       "h": "19:40"
+      },
+      {
+       "audio": "0:08",
+       "suena": [
+        0.2,
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    "zoom": [
+     1,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "f",
+   "voz": "M",
+   "texto": "He tenido un accidente. Necesito dinero. No se lo digas a nadie.",
+   "tel": true,
+   "tiembla": 1,
+   "robot": 1,
+   "despues": 0.3,
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "mascara",
+      "p": {
+       "m": 1
+      },
+      "de": [
+       540,
+       880,
+       1.0
+      ],
+      "a": [
+       540,
+       850,
+       1.25
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "g",
+   "voz": "N",
+   "texto": "Prisa, dinero y secreto. Eso la delata.",
+   "despues": 0.35,
+   "efectos": [
+    [
+     "click",
+     0.2
+    ],
+    [
+     "click",
+     0.8
+    ],
+    [
+     "click",
+     1.4
+    ]
+   ],
+   "plano": {
+    "dibujo": "avisos",
+    "p": {
+     "n": [
+      [
+       0,
+       0
+      ],
+      [
+       0.25,
+       1
+      ],
+      [
+       0.6,
+       1
+      ],
+      [
+       0.85,
+       2
+      ],
+      [
+       1.2,
+       2
+      ],
+      [
+       1.45,
+       3
+      ]
+     ]
+    },
+    "de": [
+     540,
+     860,
+     1.0
+    ],
+    "a": [
+     540,
+     840,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "h",
+   "voz": "N",
+   "texto": "Cuelga. Y llama tú, a su número de siempre.",
+   "despues": 0.35,
+   "efectos": [
+    [
+     "click",
+     0.15
+    ],
+    [
+     "tono",
+     1.5
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "primer",
+      "p": {
+       "quien": "dani",
+       "expr": "fija",
+       "calida": 0,
+       "mx": [
+        [
+         0,
+         0.6
+        ],
+        [
+         0.5,
+         -0.2
+        ]
+       ]
+      },
+      "de": [
+       540,
+       890,
+       1.05
+      ],
+      "a": [
+       540,
+       870,
+       1.15
+      ]
+     }
+    ],
+    [
+     1.0,
+     {
+      "movil": {
+       "v": "call",
+       "nombre": "Mamá",
+       "ck": "3:12"
+      },
+      "zoom": [
+       1,
+       1.08
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "i",
+   "voz": "N",
+   "texto": "Y hoy mismo, acuerda con ella una palabra secreta.",
+   "despues": 0.4,
+   "efectos": [
+    [
+     "tecla",
+     1.6
+    ],
+    [
+     "tecla",
+     1.85
+    ],
+    [
+     "tecla",
+     2.1
+    ],
+    [
+     "tecla",
+     2.35
+    ],
+    [
+     "tecla",
+     2.6
+    ]
+   ],
+   "plano": {
+    "dibujo": "susurro",
+    "p": {
+     "n": [
+      [
+       1.4,
+       0
+      ],
+      [
+       2.8,
+       6
+      ]
+     ]
+    },
+    "de": [
+     540,
+     960,
+     1.0
+    ],
+    "a": [
+     540,
+     900,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "j",
+   "voz": "N",
+   "texto": "Porque mañana llamarán a tu madre.",
+   "despues": 0.45,
+   "efectos": [
+    [
+     "ring",
+     0.55
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "salita",
+      "p": {
+       "tel": "",
+       "expr": "normal",
+       "mira": -0.4
+      },
+      "de": [
+       420,
+       930,
+       1.35
+      ],
+      "a": [
+       360,
+       920,
+       1.6
+      ]
+     }
+    ],
+    [
+     1.75,
+     {
+      "dibujo": "salita",
+      "p": {
+       "tel": "ella",
+       "expr": "fija",
+       "mira": -0.9,
+       "mira_m": 0.1
+      },
+      "de": [
+       380,
+       900,
+       1.75
+      ],
+      "a": [
+       400,
+       900,
+       1.85
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "k",
+   "voz": "T",
+   "texto": "Mamá… soy yo. Ayúdame.",
+   "tel": true,
+   "tiembla": 1,
+   "despues": 0.9,
+   "efectos": [
+    [
+     "golpe",
+     0.9
+    ]
+   ],
+   "plano": {
+    "dibujo": "salita",
+    "p": {
+     "tel": "ella",
+     "expr": "susto",
+     "mira": -0.9,
+     "mira_m": [
+      [
+       0.8,
+       0
+      ],
+      [
+       1.4,
+       0.9
+      ]
+     ]
+    },
+    "de": [
+     420,
+     900,
+     1.7
+    ],
+    "a": [
+     690,
+     880,
+     1.85
+    ]
+   }
+  }
+ ]
+}
