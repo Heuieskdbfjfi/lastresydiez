@@ -13,3 +13,7 @@
 
 - 27-12-2026 (investigación): ideas muy copiadas en YouTube, no usar: «normas para una noche en una casa», «41 horas en un ascensor» (decenas de copias con unas 1.000 visitas). Con mucha demanda: «qué hacer si…» (hay un Short con 14 millones) y vídeos sobre secuestros (1,8 a 2,5 millones). No se encontró ninguno que se juegue a decisiones A o B: esa es nuestra diferencia. La demanda del tema no garantiza nuestras visitas.
 - 27-12-2026: Artur abre el canal a casos reales y a «¿qué hacer si…?», sin que tengan que ser de terror. Primera tanda: 4 Shorts a las 17:40 (hueco extra) y el largo «¿Sobrevivirías a un secuestro?». Comparar con las historias inventadas cuando haya 10 vídeos y 48 h.
+
+- 29-12-2026: publicados 8 vídeos (más la prueba privada), todos a su hora. Datos de Buffer del 28-12 a las 7:47: los cuatro primeros Shorts, entre 1.016 y 1.412 visitas; el largo «Alguien alquila», 16 visitas en unas 12 horas. Los del día 28 aún salen a cero. Uno de los comentarios de cada vídeo es el nuestro. Suscriptores según Metricool: 9 (día 27), 13 (28), 23 (29). Menos de 10 vídeos: sin conclusiones.
+- 29-12-2026: esta tarea sigue sin navegador en la nube y no puede abrir YouTube. Si el 31 pasa lo mismo, no se podrán contar los votos de «Los pasos» y «El cartel»: las partes 2 salen sin decir que ganó ninguna. La búsqueda de ideas parecidas se hizo con el buscador web, que apenas enseña Shorts.
+- Las voces: una frase muy corta por altavoz no se entiende si el timbre suena a la vez; dejar medio segundo entre los dos.

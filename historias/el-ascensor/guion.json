@@ -1,0 +1,698 @@
+{
+ "id": "el-ascensor",
+ "titulo": "Mi edificio tiene cinco pisos. El ascensor dijo: planta seis",
+ "descripcion": "Vuelve a casa de madrugada, solo, y el ascensor se para en una planta que no existe. Historia completa. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
+ "comentario": "¿Qué prefieres, A o B? A: salir yo primero. B: quedarme en el ascensor. Y vuelve al principio: mira bien el espejo.",
+ "giro": "El ascensor cuenta dos personas a bordo y pide que salga solo una",
+ "etiquetas": [
+  "terror",
+  "historiasdeterror",
+  "suspense"
+ ],
+ "voces": {
+  "N": 11,
+  "M": 22
+ },
+ "musica": {
+  "estilo": "piano",
+  "semilla": 83
+ },
+ "miniatura": {
+  "dibujo": "panel",
+  "p": {
+   "piso": "6",
+   "per": "2"
+  },
+  "lineas": [
+   "YO IBA",
+   "SOLO"
+  ],
+  "etiqueta": "3:10",
+  "foco": [
+   540,
+   640,
+   1.1
+  ],
+  "brillo": 1.2
+ },
+ "fin": {
+  "pregunta": "¿Qué prefieres,|A o B?",
+  "A": "Salir yo primero",
+  "B": "Quedarme en el ascensor",
+  "pie": "",
+  "quien": "lucas",
+  "voz": "¿Qué prefieres? ¿A, o be?",
+  "seg": 2.8,
+  "tras": 0.45
+ },
+ "lineas": [
+  {
+   "id": "a",
+   "voz": "M",
+   "texto": "Planta seis.",
+   "tel": true,
+   "antes": 0.5,
+   "despues": 0.3,
+   "efectos": [
+    [
+     "ding",
+     -0.48
+    ]
+   ],
+   "plano": {
+    "dibujo": "ascensor",
+    "p": {
+     "piso": "6",
+     "otro": 0.3
+    },
+    "de": [
+     540,
+     930,
+     1.0
+    ],
+    "a": [
+     540,
+     900,
+     1.1
+    ]
+   }
+  },
+  {
+   "id": "b",
+   "voz": "N",
+   "texto": "Mi edificio solo tiene cinco.",
+   "despues": 0.45,
+   "efectos": [
+    [
+     "golpe",
+     0.1
+    ]
+   ],
+   "plano": {
+    "dibujo": "panel",
+    "p": {
+     "piso": "6",
+     "boton": "3"
+    },
+    "de": [
+     540,
+     760,
+     1.0
+    ],
+    "a": [
+     540,
+     800,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "voz": "N",
+   "texto": "Volvía de madrugada, solo. Y había pulsado el tres.",
+   "despues": 0.4,
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "ascensor",
+      "p": {
+       "piso": "6",
+       "expr": "fija"
+      },
+      "de": [
+       480,
+       940,
+       1.05
+      ],
+      "a": [
+       440,
+       900,
+       1.2
+      ]
+     }
+    ],
+    [
+     1.9,
+     {
+      "dibujo": "panel",
+      "p": {
+       "piso": "6",
+       "boton": "3"
+      },
+      "de": [
+       600,
+       900,
+       1.2
+      ],
+      "a": [
+       680,
+       960,
+       1.55
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "d",
+   "voz": "N",
+   "texto": "Se abrieron las puertas. Era mi rellano. Mi planta. Mi felpudo.",
+   "despues": 0.4,
+   "efectos": [
+    [
+     "motor",
+     0.1
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "rell6",
+      "p": {
+       "abre": [
+        [
+         0.3,
+         0
+        ],
+        [
+         1.5,
+         1
+        ]
+       ]
+      },
+      "de": [
+       540,
+       900,
+       1.0
+      ],
+      "a": [
+       540,
+       900,
+       1.06
+      ]
+     }
+    ],
+    [
+     2.7,
+     {
+      "dibujo": "rell6",
+      "p": {},
+      "de": [
+       330,
+       1020,
+       1.45
+      ],
+      "a": [
+       480,
+       1280,
+       1.55
+      ],
+      "sub_y": 1500
+     }
+    ]
+   ]
+  },
+  {
+   "id": "e",
+   "voz": "N",
+   "texto": "Pero en la placa ponía: seis A.",
+   "despues": 0.45,
+   "efectos": [
+    [
+     "golpe",
+     1.5
+    ]
+   ],
+   "plano": {
+    "dibujo": "rell6",
+    "p": {},
+    "de": [
+     700,
+     800,
+     1.3
+    ],
+    "a": [
+     890,
+     640,
+     2.3
+    ]
+   }
+  },
+  {
+   "id": "f",
+   "voz": "N",
+   "texto": "Y mi puerta estaba abierta.",
+   "despues": 0.8,
+   "efectos": [
+    [
+     "crujido",
+     0.5
+    ]
+   ],
+   "plano": {
+    "dibujo": "rell6",
+    "p": {
+     "puerta": [
+      [
+       0.5,
+       0.1
+      ],
+      [
+       2.0,
+       0.5
+      ]
+     ],
+     "sombra": [
+      [
+       1.7,
+       0
+      ],
+      [
+       2.4,
+       1
+      ]
+     ]
+    },
+    "de": [
+     540,
+     900,
+     1.15
+    ],
+    "a": [
+     450,
+     860,
+     1.7
+    ]
+   }
+  },
+  {
+   "id": "f2",
+   "voz": "N",
+   "texto": "Dentro estaba puesta mi tele.",
+   "despues": 0.45,
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "primer",
+      "p": {
+       "quien": "lucas",
+       "expr": "fija",
+       "calida": 0,
+       "mx": [
+        [
+         0,
+         -0.5
+        ],
+        [
+         1,
+         0.3
+        ]
+       ]
+      },
+      "de": [
+       540,
+       900,
+       1.0
+      ],
+      "a": [
+       540,
+       870,
+       1.2
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "g",
+   "voz": "M",
+   "texto": "Puede salir. Le están esperando.",
+   "tel": true,
+   "despues": 0.5,
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "rell6",
+      "p": {
+       "puerta": 0.5,
+       "sombra": 1
+      },
+      "de": [
+       540,
+       800,
+       1.05
+      ],
+      "a": [
+       540,
+       760,
+       1.12
+      ]
+     }
+    ],
+    [
+     1.2,
+     {
+      "dibujo": "primer",
+      "p": {
+       "quien": "lucas",
+       "expr": "susto",
+       "calida": 0
+      },
+      "de": [
+       540,
+       900,
+       1.0
+      ],
+      "a": [
+       540,
+       870,
+       1.2
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "h",
+   "voz": "N",
+   "texto": "Pulsé el bajo. Otra vez. Y otra. Nada.",
+   "despues": 0.5,
+   "efectos": [
+    [
+     "click",
+     0.5
+    ],
+    [
+     "click",
+     1.3
+    ],
+    [
+     "click",
+     1.9
+    ]
+   ],
+   "plano": {
+    "dibujo": "panel",
+    "p": {
+     "piso": "6",
+     "pulsa": [
+      [
+       0.2,
+       0
+      ],
+      [
+       0.5,
+       1
+      ],
+      [
+       0.8,
+       0.4
+      ],
+      [
+       1.3,
+       1
+      ],
+      [
+       1.5,
+       0.4
+      ],
+      [
+       1.9,
+       1
+      ]
+     ]
+    },
+    "de": [
+     480,
+     950,
+     1.15
+    ],
+    "a": [
+     440,
+     1050,
+     1.35
+    ]
+   }
+  },
+  {
+   "id": "i",
+   "voz": "N",
+   "texto": "Entonces miré la pantalla de abajo.",
+   "despues": 0.35,
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "primer",
+      "p": {
+       "quien": "lucas",
+       "expr": "fija",
+       "calida": 0,
+       "my": [
+        [
+         0,
+         -0.3
+        ],
+        [
+         0.9,
+         0.9
+        ]
+       ]
+      },
+      "de": [
+       540,
+       900,
+       1.0
+      ],
+      "a": [
+       540,
+       870,
+       1.2
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "j",
+   "voz": "N",
+   "texto": "Personas a bordo: dos.",
+   "despues": 0.6,
+   "efectos": [
+    [
+     "golpe",
+     1.2
+    ]
+   ],
+   "plano": {
+    "dibujo": "panel",
+    "p": {
+     "piso": "6",
+     "per": "2"
+    },
+    "de": [
+     540,
+     760,
+     1.1
+    ],
+    "a": [
+     540,
+     740,
+     1.55
+    ]
+   }
+  },
+  {
+   "id": "k",
+   "voz": "N",
+   "texto": "Yo iba solo.",
+   "despues": 1.0,
+   "efectos": [
+    [
+     "susto",
+     1.1
+    ]
+   ],
+   "plano": {
+    "dibujo": "ascensor",
+    "p": {
+     "piso": "6",
+     "expr": "susto",
+     "otro": [
+      [
+       0.4,
+       0
+      ],
+      [
+       1.3,
+       1
+      ]
+     ],
+     "mira": [
+      [
+       0.2,
+       0
+      ],
+      [
+       1.0,
+       0.9
+      ]
+     ],
+     "falla": 0.92
+    },
+    "de": [
+     480,
+     860,
+     1.1
+    ],
+    "a": [
+     600,
+     760,
+     1.45
+    ]
+   }
+  },
+  {
+   "id": "k2",
+   "voz": "N",
+   "texto": "Me di la vuelta. No había nadie. En el espejo, sí.",
+   "despues": 0.8,
+   "efectos": [
+    [
+     "golpe",
+     1.9
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "primer",
+      "p": {
+       "quien": "lucas",
+       "expr": "susto",
+       "calida": 0,
+       "mx": [
+        [
+         0,
+         -0.9
+        ],
+        [
+         0.9,
+         0.9
+        ]
+       ]
+      },
+      "de": [
+       540,
+       890,
+       1.05
+      ],
+      "a": [
+       540,
+       870,
+       1.2
+      ]
+     }
+    ],
+    [
+     1.75,
+     {
+      "dibujo": "ascensor",
+      "p": {
+       "piso": "6",
+       "expr": "susto",
+       "otro": 1,
+       "mira": 0.9,
+       "mo": -0.9,
+       "sonrisa": [
+        [
+         0.8,
+         0
+        ],
+        [
+         1.6,
+         0.8
+        ]
+       ]
+      },
+      "de": [
+       560,
+       820,
+       1.25
+      ],
+      "a": [
+       720,
+       740,
+       1.8
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "m",
+   "voz": "M",
+   "texto": "Por favor. Que salga solo uno.",
+   "tel": true,
+   "despues": 0.7,
+   "efectos": [
+    [
+     "ding",
+     -0.2
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "ascensor",
+      "p": {
+       "piso": "6",
+       "expr": "susto",
+       "otro": 1,
+       "mira": 0.9,
+       "mo": -0.9,
+       "falla": 0.92
+      },
+      "de": [
+       600,
+       760,
+       1.35
+      ],
+      "a": [
+       660,
+       740,
+       1.6
+      ]
+     }
+    ],
+    [
+     1.0,
+     {
+      "dibujo": "panel",
+      "p": {
+       "piso": "6",
+       "per": "2",
+       "parpa": 1
+      },
+      "de": [
+       540,
+       740,
+       1.3
+      ],
+      "a": [
+       540,
+       740,
+       1.55
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

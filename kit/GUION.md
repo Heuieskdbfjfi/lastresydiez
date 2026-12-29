@@ -26,3 +26,6 @@ Escenarios del 27-12-2026: taxi (`otra` segunda bufanda, `movil`), retro (retrov
 
 ## Escenarios de casos reales (27-12-2026)
 `nevera`, `dormjp` (dormitorio con armario; `ojos`), `casa` (policías), `hueco` (escalera con escondite; `corte`), `agujero`, `sol`, `tele` (salón de los 70; `onda`), `antena`. Personajes: solo, sin, manuel, manuelv, juliana, novia, tu, locutor. Los guiones están en `kit/guiones_reales.py`.
+
+## Escenarios del 29-12-2026 (`kit/dibujo3.py`; guiones en `kit/guiones_2026_12_29.py`)
+`mapa` (`u` avance del punto, `estado`, `rojo`), `cuarto` (`mano`,`figura`), `playa` (`sale`,`mano`,`arena`), `pisadas` (`n`,`luzp`), `mirilla` (`cerca`,`sonrisa`), `mesa` (Nochevieja: `n` uvas, `luz`, `vela`, `h`,`m`, `invitada`, `quieto`), `cartap` (`fecha`,`lineas`,`ve`,`rayas`), `uvasp` (`n`,`roja`,`sola`,`arruga`), `relojp` (`golpe`,`quieto`), `plaza` (`quieto`,`nuria`), `ascensor` (`piso`,`otro`,`falla`,`sonrisa`), `panel` (`piso`,`per`,`boton`,`pulsa`), `rell6` (`abre`,`puerta`,`sombra`). Personajes: marino, nuria, invitada, lucas. Efectos: campanada, ding, gota, ola, motor, fuegos.

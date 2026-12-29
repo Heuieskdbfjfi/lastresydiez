@@ -1,0 +1,676 @@
+{
+ "id": "las-dos-cartas-2",
+ "titulo": "Sonó la campanada trece. Y todos se quedaron quietos | Parte 2",
+ "descripcion": "La carta decía: no te comas la última uva. Ella obedeció. Final de la historia. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
+ "comentario": "¿Qué prefieres, A o B? A: comerme la uva y dejarla sola. B: quedarme con ella. Y en la parte 1, mira qué silla está siempre vacía.",
+ "giro": "La carta la escribió una mujer atrapada un año en esa misma noche, para no estar sola",
+ "etiquetas": [
+  "terror",
+  "historiasdeterror",
+  "suspense"
+ ],
+ "voces": {
+  "N": 24,
+  "E": 22
+ },
+ "musica": {
+  "estilo": "caja",
+  "semilla": 78
+ },
+ "miniatura": {
+  "dibujo": "plaza",
+  "p": {
+   "quieto": 0
+  },
+  "lineas": [
+   "NADIE",
+   "SE MOVÍA"
+  ],
+  "etiqueta": "PARTE 2",
+  "foco": [
+   540,
+   860,
+   1.0
+  ],
+  "brillo": 1.35
+ },
+ "fin": {
+  "pregunta": "¿Qué prefieres,|A o B?",
+  "A": "Comerme la uva y dejarla sola",
+  "B": "Quedarme con ella",
+  "pie": "",
+  "quien": "nuria",
+  "voz": "¿Qué prefieres? ¿A, o be?",
+  "seg": 2.8,
+  "tras": 0.45
+ },
+ "lineas": [
+  {
+   "id": "a",
+   "voz": "N",
+   "texto": "Sonó la campanada trece. Y en la calle, todos se quedaron quietos.",
+   "despues": 0.4,
+   "efectos": [
+    [
+     "fuegos",
+     0
+    ],
+    [
+     "campanada",
+     0.1
+    ],
+    [
+     "golpe",
+     1.75
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "plaza",
+      "p": {
+       "quieto": 1.75
+      },
+      "de": [
+       540,
+       900,
+       1.0
+      ],
+      "a": [
+       540,
+       960,
+       1.12
+      ]
+     }
+    ],
+    [
+     3.2,
+     {
+      "dibujo": "plaza",
+      "p": {
+       "quieto": 0
+      },
+      "de": [
+       420,
+       1330,
+       1.5
+      ],
+      "a": [
+       560,
+       1330,
+       1.65
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "b",
+   "voz": "N",
+   "texto": "Los fuegos artificiales, también.",
+   "despues": 0.4,
+   "plano": {
+    "dibujo": "plaza",
+    "p": {
+     "quieto": 0
+    },
+    "de": [
+     360,
+     430,
+     1.4
+    ],
+    "a": [
+     640,
+     420,
+     1.55
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "voz": "N",
+   "texto": "El reloj no pasaba de las doce. Solo me movía yo.",
+   "despues": 0.4,
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "relojp",
+      "p": {
+       "quieto": 1,
+       "luz": 0
+      },
+      "de": [
+       540,
+       760,
+       1.05
+      ],
+      "a": [
+       540,
+       680,
+       1.25
+      ]
+     }
+    ],
+    [
+     1.9,
+     {
+      "dibujo": "plaza",
+      "p": {
+       "quieto": 0,
+       "nuria": 1
+      },
+      "de": [
+       540,
+       1000,
+       1.0
+      ],
+      "a": [
+       540,
+       1040,
+       1.12
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "d",
+   "voz": "N",
+   "texto": "La carta decía: no te comas la última uva. Y yo obedecí.",
+   "despues": 0.4,
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "cartap",
+      "p": {
+       "fecha": "31 de diciembre de 2027",
+       "lineas": [
+        "Esta noche se irá la luz.",
+        "A las doce sonarán",
+        "trece campanadas.",
+        [
+         "No te comas la última uva.",
+         "r"
+        ]
+       ],
+       "ve": 4,
+       "luz": [
+        0.85,
+        0.85
+       ]
+      },
+      "de": [
+       530,
+       800,
+       1.05
+      ],
+      "a": [
+       545,
+       860,
+       1.17
+      ],
+      "sub_y": 1440
+     }
+    ],
+    [
+     2.5,
+     {
+      "dibujo": "uvasp",
+      "p": {
+       "sola": 1,
+       "n": 1
+      },
+      "de": [
+       540,
+       880,
+       1.1
+      ],
+      "a": [
+       540,
+       840,
+       1.4
+      ],
+      "sub_y": 1440,
+      "luz": [
+       0.8,
+       0.8
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "e",
+   "voz": "N",
+   "texto": "Le di la vuelta. Por detrás había rayas, hechas a boli.",
+   "despues": 0.35,
+   "efectos": [
+    [
+     "tecla",
+     1.1
+    ],
+    [
+     "tecla",
+     1.5
+    ],
+    [
+     "tecla",
+     1.9
+    ],
+    [
+     "tecla",
+     2.3
+    ],
+    [
+     "tecla",
+     2.7
+    ]
+   ],
+   "plano": {
+    "dibujo": "cartap",
+    "p": {
+     "rayas": [
+      [
+       1.0,
+       20
+      ],
+      [
+       3.0,
+       365
+      ]
+     ]
+    },
+    "de": [
+     420,
+     560,
+     1.5
+    ],
+    "a": [
+     540,
+     760,
+     1.05
+    ],
+    "sub_y": 1440,
+    "luz": [
+     0.8,
+     0.8
+    ]
+   }
+  },
+  {
+   "id": "f",
+   "voz": "N",
+   "texto": "Trescientas sesenta y cinco. Una por noche.",
+   "despues": 0.45,
+   "efectos": [
+    [
+     "golpe",
+     2.1
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "cartap",
+      "p": {
+       "rayas": 365
+      },
+      "de": [
+       540,
+       760,
+       1.05
+      ],
+      "a": [
+       560,
+       900,
+       1.3
+      ],
+      "sub_y": 1440,
+      "luz": [
+       0.8,
+       0.8
+      ]
+     }
+    ],
+    [
+     2.0,
+     {
+      "dibujo": "primer",
+      "p": {
+       "quien": "nuria",
+       "expr": "susto",
+       "calida": 0,
+       "my": [
+        [
+         0,
+         1
+        ],
+        [
+         0.8,
+         0
+        ]
+       ]
+      },
+      "de": [
+       540,
+       900,
+       1.0
+      ],
+      "a": [
+       540,
+       870,
+       1.2
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "g",
+   "voz": "N",
+   "texto": "Alguien llevaba un año entero dentro de esta noche.",
+   "despues": 0.5,
+   "plano": {
+    "dibujo": "mesa",
+    "p": {
+     "luz": 0,
+     "vela": 1,
+     "h": 12,
+     "m": 0,
+     "quieto": 1,
+     "n": 1,
+     "expr": "fija",
+     "baja": 0,
+     "mira": [
+      [
+       0,
+       -0.4
+      ],
+      [
+       2.0,
+       0.9
+      ]
+     ]
+    },
+    "de": [
+     420,
+     960,
+     1.25
+    ],
+    "a": [
+     560,
+     950,
+     1.1
+    ]
+   }
+  },
+  {
+   "id": "h",
+   "voz": "N",
+   "texto": "Y crujió la silla de enfrente.",
+   "despues": 1.0,
+   "efectos": [
+    [
+     "crujido",
+     0.6
+    ],
+    [
+     "susto",
+     1.9
+    ]
+   ],
+   "plano": {
+    "dibujo": "mesa",
+    "p": {
+     "luz": 0,
+     "vela": 1,
+     "h": 12,
+     "m": 0,
+     "quieto": 1,
+     "n": 1,
+     "expr": "susto",
+     "baja": 0,
+     "invitada": [
+      [
+       1.3,
+       0
+      ],
+      [
+       2.2,
+       1
+      ]
+     ]
+    },
+    "de": [
+     620,
+     960,
+     1.15
+    ],
+    "a": [
+     780,
+     960,
+     1.5
+    ]
+   }
+  },
+  {
+   "id": "i",
+   "voz": "E",
+   "texto": "Tu letra se copia muy bien. He tenido tiempo.",
+   "despues": 0.5,
+   "plano": {
+    "dibujo": "primer",
+    "p": {
+     "quien": "invitada",
+     "expr": "fija",
+     "calida": 0,
+     "sonrisa": [
+      [
+       1.4,
+       0
+      ],
+      [
+       2.2,
+       0.5
+      ]
+     ],
+     "mx": -0.3
+    },
+    "de": [
+     540,
+     900,
+     1.0
+    ],
+    "a": [
+     540,
+     870,
+     1.18
+    ]
+   }
+  },
+  {
+   "id": "j",
+   "voz": "E",
+   "texto": "Perdona. No quería pasar otro año sola.",
+   "despues": 0.5,
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "mesa",
+      "p": {
+       "luz": 0,
+       "vela": 1,
+       "h": 12,
+       "m": 0,
+       "quieto": 1,
+       "n": 1,
+       "expr": "susto",
+       "invitada": 1,
+       "expr_i": "normal"
+      },
+      "de": [
+       560,
+       960,
+       1.05
+      ],
+      "a": [
+       560,
+       980,
+       1.15
+      ]
+     }
+    ],
+    [
+     1.0,
+     {
+      "dibujo": "primer",
+      "p": {
+       "quien": "invitada",
+       "expr": "normal",
+       "calida": 0,
+       "my": [
+        [
+         0,
+         0.9
+        ],
+        [
+         1.6,
+         0.2
+        ]
+       ]
+      },
+      "de": [
+       540,
+       890,
+       1.1
+      ],
+      "a": [
+       540,
+       870,
+       1.2
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "k",
+   "voz": "N",
+   "texto": "La uva empezó a arrugarse.",
+   "despues": 0.5,
+   "efectos": [
+    [
+     "crujido",
+     0.4
+    ]
+   ],
+   "plano": {
+    "dibujo": "uvasp",
+    "p": {
+     "sola": 1,
+     "n": 1,
+     "arruga": [
+      [
+       0.2,
+       0
+      ],
+      [
+       1.7,
+       1
+      ]
+     ]
+    },
+    "de": [
+     540,
+     860,
+     1.3
+    ],
+    "a": [
+     540,
+     830,
+     1.8
+    ],
+    "sub_y": 1440,
+    "luz": [
+     0.8,
+     0.8
+    ]
+   }
+  },
+  {
+   "id": "m",
+   "voz": "E",
+   "texto": "Si te la comes, sales tú. Y yo me quedo aquí.",
+   "despues": 0.8,
+   "efectos": [
+    [
+     "golpe",
+     1.7
+    ]
+   ],
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "primer",
+      "p": {
+       "quien": "invitada",
+       "expr": "fija",
+       "calida": 0
+      },
+      "de": [
+       540,
+       890,
+       1.1
+      ],
+      "a": [
+       540,
+       860,
+       1.3
+      ]
+     }
+    ],
+    [
+     1.65,
+     {
+      "dibujo": "mesa",
+      "p": {
+       "luz": 0,
+       "vela": [
+        [
+         0,
+         1
+        ],
+        [
+         1.6,
+         0.55
+        ]
+       ],
+       "h": 12,
+       "m": 0,
+       "quieto": 1,
+       "n": 1,
+       "expr": "susto",
+       "invitada": 1
+      },
+      "de": [
+       560,
+       980,
+       1.2
+      ],
+      "a": [
+       560,
+       1010,
+       1.4
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

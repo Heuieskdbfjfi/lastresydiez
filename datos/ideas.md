@@ -6,12 +6,15 @@ Marca con [x] las hechas y añade ideas nuevas al final. Nunca repitas giro.
 - [x] **El turno de noche** — gancho: En la cámara seis hay alguien sentado. En esa sala no hay silla. Giro: La cámara seis graba la sala desde donde él mira.
 - [ ] **El piso de alquiler** — gancho: El anuncio enseñaba mi habitación, con mis cosas. Giro: Se publicó un día antes de que él se mudara.
 - [ ] **Ubicación compartida** — gancho: Mi ex sigue compartiendo su ubicación conmigo. Está en mi portal. Giro: El móvil lleva un año en una caja, en su trastero.
-- [ ] **El propósito** — gancho: Cada 1 de enero me llega una carta mía. Esta no la he escrito yo. Giro: La letra es suya; la fecha es de 2028.
+- [x] **El propósito** (hecha como «Las dos cartas») — gancho: Cada 1 de enero me llega una carta mía. Esta no la he escrito yo. Giro: La letra es suya; la fecha es de 2028.
 - [x] **La vecina** (hecha como «Los pasos», votada) — gancho: La del quinto se queja de mis pasos de madrugada. Vivo en el cuarto. Giro: Encima de él no vive nadie desde 2019.
 - [ ] **El pulsómetro** — gancho: Mi reloj registró 140 pulsaciones a las 3:10. Yo dormía. Giro: El recorrido marca dos kilómetros.
 - [ ] **Llamada perdida** — gancho: Tengo 31 llamadas de mi propio número. Giro: Contesta, y oye esa misma conversación.
 - [ ] **La niñera** — gancho: El vigilabebés dice «duérmete». Mi hijo está en casa de su padre. Giro: La voz contesta a su nombre.
 - [x] **El cartel** (votada) — gancho: Hay un cartel de desaparecida en mi portal y la de la foto soy yo. Giro: Ese cartel no se pone hasta mañana.
+- [x] **El móvil del mar** (29-12-2026) — gancho: Se me cayó el móvil al mar hace un año; esta noche se ha encendido y viene andando. Giro: lo trae quien le salvó la vida, y viene a cobrarla.
+- [x] **Las dos cartas** (dos partes, 29-12-2026; sale de «El propósito») — gancho: En la caja había dos cartas mías. Yo solo escribí una. Giro: la escribió una mujer atrapada un año en esa noche, para no estar sola.
+- [x] **El ascensor** (29-12-2026) — gancho: El ascensor dice «planta seis» y el edificio tiene cinco. Giro: personas a bordo, dos; que salga solo uno.
 
 ## Caminos pensados para las historias votadas (se escriben tras contar votos)
 - **Los pasos, parte 2** — A (mirar debajo del sofá): están sus propios zapatos, llenos de harina y todavía calientes. B (llamar a la vecina): contesta ella, extrañada: «Pero si está usted aquí, conmigo».

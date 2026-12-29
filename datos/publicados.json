@@ -42,10 +42,10 @@
    "historiasdeterror",
    "suspense"
   ],
-  "estado": "programado",
+  "estado": "publicado",
   "fecha": "2026-12-27 14:10",
   "via": "Metricool",
-  "enlace": null
+  "enlace": "https://www.youtube.com/shorts/-doav0Ywj5g"
  },
  {
   "id": "la-foto-2",
@@ -58,10 +58,10 @@
    "historiasdeterror",
    "suspense"
   ],
-  "estado": "programado",
+  "estado": "publicado",
   "fecha": "2026-12-27 21:10",
   "via": "Metricool",
-  "enlace": null
+  "enlace": "https://www.youtube.com/shorts/WvIrPWoFWqs"
  },
  {
   "id": "turno-de-noche-3",
@@ -74,10 +74,10 @@
    "historiasdeterror",
    "suspense"
   ],
-  "estado": "programado",
+  "estado": "publicado",
   "fecha": "2026-12-28 14:10",
   "via": "Metricool",
-  "enlace": null
+  "enlace": "https://www.youtube.com/shorts/qV5VvesYbh0"
  },
  {
   "id": "la-foto-3",
@@ -90,10 +90,10 @@
    "historiasdeterror",
    "suspense"
   ],
-  "estado": "programado",
+  "estado": "publicado",
   "fecha": "2026-12-28 21:10",
   "via": "Metricool",
-  "enlace": null
+  "enlace": "https://www.youtube.com/shorts/DCRZKrCAOlE"
  },
  {
   "id": "la-nota-de-voz",
@@ -123,10 +123,10 @@
    "historiasdeterror",
    "terrorpsicologico"
   ],
-  "estado": "programado",
+  "estado": "publicado",
   "fecha": "2026-12-27 19:10",
   "via": "Metricool",
-  "enlace": null
+  "enlace": "https://www.youtube.com/watch?v=DKCfRuviQyw"
  },
  {
   "id": "el-taxi",
@@ -189,10 +189,10 @@
    "terror",
    "seguridad"
   ],
-  "estado": "programado",
+  "estado": "publicado",
   "fecha": "2026-12-28 17:40",
   "via": "Metricool",
-  "enlace": null,
+  "enlace": "https://www.youtube.com/shorts/v22wlKOYwe0",
   "votos": null
  },
  {
@@ -259,6 +259,74 @@
   ],
   "estado": "programado",
   "fecha": "2026-12-30 19:10",
+  "via": "Metricool",
+  "enlace": null,
+  "votos": null
+ },
+ {
+  "id": "el-movil-del-mar",
+  "titulo": "Se me cayó el móvil al mar hace un año. Esta noche viene hacia mi casa",
+  "descripcion": "Un móvil perdido en el fondo del mar vuelve a aparecer en el mapa. Y se mueve, andando, hacia su dueño. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
+  "comentario": "¿Qué prefieres, A o B? A: abrir y cumplir mi palabra. B: hacer como que no estoy. Y vuelve al principio: mira bien la foto de la pared.",
+  "giro": "Quien trae el móvil es quien lo salvó de ahogarse, y viene a cobrar «te debo la vida»",
+  "etiquetas": [
+   "terror",
+   "historiasdeterror",
+   "suspense"
+  ],
+  "estado": "programado",
+  "fecha": "2026-12-31 14:10",
+  "via": "Buffer",
+  "enlace": null,
+  "votos": null
+ },
+ {
+  "id": "las-dos-cartas-1",
+  "titulo": "En la caja había dos cartas mías. Yo solo escribí una | Parte 1",
+  "descripcion": "Cada Nochevieja se escribe una carta y la abre un año después. Esta noche, en la caja, hay una de más. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
+  "comentario": "¿Qué prefieres, A o B? A: comerme la última uva. B: dejarla en el plato. Mañana, la parte 2. Y vuelve al principio: cuenta las uvas.",
+  "giro": "Preparó doce uvas y hay trece; el reloj da trece campanadas",
+  "etiquetas": [
+   "terror",
+   "historiasdeterror",
+   "suspense"
+  ],
+  "estado": "programado",
+  "fecha": "2026-12-31 21:10",
+  "via": "Metricool",
+  "enlace": null,
+  "votos": null
+ },
+ {
+  "id": "el-ascensor",
+  "titulo": "Mi edificio tiene cinco pisos. El ascensor dijo: planta seis",
+  "descripcion": "Vuelve a casa de madrugada, solo, y el ascensor se para en una planta que no existe. Historia completa. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
+  "comentario": "¿Qué prefieres, A o B? A: salir yo primero. B: quedarme en el ascensor. Y vuelve al principio: mira bien el espejo.",
+  "giro": "El ascensor cuenta dos personas a bordo y pide que salga solo una",
+  "etiquetas": [
+   "terror",
+   "historiasdeterror",
+   "suspense"
+  ],
+  "estado": "programado",
+  "fecha": "2027-01-01 14:10",
+  "via": "Buffer",
+  "enlace": null,
+  "votos": null
+ },
+ {
+  "id": "las-dos-cartas-2",
+  "titulo": "Sonó la campanada trece. Y todos se quedaron quietos | Parte 2",
+  "descripcion": "La carta decía: no te comas la última uva. Ella obedeció. Final de la historia. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
+  "comentario": "¿Qué prefieres, A o B? A: comerme la uva y dejarla sola. B: quedarme con ella. Y en la parte 1, mira qué silla está siempre vacía.",
+  "giro": "La carta la escribió una mujer atrapada un año en esa misma noche, para no estar sola",
+  "etiquetas": [
+   "terror",
+   "historiasdeterror",
+   "suspense"
+  ],
+  "estado": "programado",
+  "fecha": "2027-01-01 21:10",
   "via": "Metricool",
   "enlace": null,
   "votos": null

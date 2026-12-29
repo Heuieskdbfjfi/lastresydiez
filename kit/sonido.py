@@ -30,6 +30,17 @@ def golpes(t,g=.55):
 def pasos(t,n=9,d=.17,g=.42):
     """alguien que corre por la casa: golpes sordos que se acercan"""
     for i in range(n):x=tt(.22);add("F",wet((np.sin(2*np.pi*np.cumsum((88+9*(i%2))*np.exp(-x*8))/sr)*np.exp(-x*26)+.3*lp(rng.standard_normal(len(x)),700)*np.exp(-x*70)),.3)[:sr],t+i*d+rng.uniform(-.012,.012),g*(.35+.65*(i+1)/n))
+def campanada(t,g=.42,f0=196):
+    """campana de reloj antiguo"""
+    x=tt(3.2);add("F",wet(sum(a*np.sin(2*np.pi*f0*k*x)*np.exp(-x*q) for k,a,q in((.5,.5,1.1),(1,1,1.5),(1.19,.55,2.0),(2.0,.45,2.8),(2.74,.3,4),(4.1,.16,7)))*np.minimum(1,x*900),.2)[:int(3.6*sr)],t,g*.5)
+def ding(t,g=.2):
+    """aviso del ascensor"""
+    for i,f in enumerate((880,659)):x=tt(1.0);add("F",wet((np.sin(2*np.pi*f*x)+.3*np.sin(4*np.pi*f*x))*np.exp(-x*5),.2)[:sr],t+i*.28,g)
+def gota(t,g=.3):x=tt(.16);add("F",wet(np.sin(2*np.pi*np.cumsum(700+900*(x/.16)**2)/sr)*np.exp(-x*30),.4)[:sr],t,g)
+def ola(t,g=.30):x=tt(3.0);add("F",lp(rng.standard_normal(len(x)),1100)*np.sin(np.pi*x/3.0)**2,t,g)
+def motor(t,d=2.6,g=.22):x=tt(d);add("F",(np.sin(2*np.pi*73*x+.6*np.sin(2*np.pi*5*x))+.5*np.sin(2*np.pi*146*x)+.5*lp(rng.standard_normal(len(x)),350))*np.sin(np.pi*x/d)**.5,t,g)
+def fuegos(t,g=.32):
+    for i in range(4):x=tt(.7);add("F",lp(rng.standard_normal(len(x)),420+130*i)*np.exp(-x*9),t+i*.33+rng.uniform(0,.1),g)
 def latido(a,b,g0=.2,g1=.42,bpm=62):
     t=a
     while t<b:

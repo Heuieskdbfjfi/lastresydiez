@@ -509,6 +509,7 @@ def fantena(l,p):
     if h>0:
         x=200+(1-h)*-300;muneco(l,x,1500,.8,"otro","pie",mira=(.6,-.4),bi=(20,8),bd=(-40,-20));l.caja(x+80,1590,130,100,(.20,.22,.26),10);l.pts([(x+190,1590),(x+225,1450)],8,(.7,.72,.78));l.circ(x+110,1625,9,(.4,1,.6),0);l.pts([(x+250,1480),(x+290,1440)],7,(.45,1,.72));l.pts([(x+262,1520),(x+330,1470)],7,(.45,1,.72))
 ES.update(nevera=fnevera,dormjp=fdormjp,casa=fcasa,hueco=fhueco,agujero=fagujero,sol=fsol,tele=ftele,antena=fantena)
+import dibujo3   # escenarios del 29-12-2026
 try:_V
 except NameError:
     yy,xx=np.mgrid[0:H,0:W];_V=(255*(1-.60*np.clip(np.hypot((xx-W/2)/W*1.1,(yy-H*.47)/H*1.1)-.20,0,1)**1.2)).astype(np.uint8)[...,None].repeat(3,2)
