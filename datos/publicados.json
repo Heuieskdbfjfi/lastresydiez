@@ -112,10 +112,10 @@
    "historiasdeterror",
    "suspense"
   ],
-  "estado": "programado",
+  "estado": "publicado",
   "fecha": "2026-12-29 21:10",
   "via": "Metricool",
-  "enlace": null,
+  "enlace": "https://www.youtube.com/shorts/L7gYjKm1pE4",
   "tipo": "ficcion"
  },
  {
@@ -165,9 +165,9 @@
    "suspense"
   ],
   "estado": "programado",
-  "fecha": "2026-12-30 03:10",
-  "via": "Metricool",
-  "enlace": null,
+  "fecha": "2026-12-31 03:10",
+  "via": "YouTube Studio",
+  "enlace": "https://youtube.com/shorts/4FyZFOnGNqI",
   "votos": null,
   "tipo": "ficcion"
  },
@@ -183,9 +183,9 @@
    "suspense"
   ],
   "estado": "programado",
-  "fecha": "2026-12-30 21:10",
-  "via": "Metricool",
-  "enlace": null,
+  "fecha": "2026-12-31 21:10",
+  "via": "YouTube Studio",
+  "enlace": "https://youtube.com/shorts/QQdpA_HL97M",
   "votos": null,
   "tipo": "ficcion"
  },
@@ -237,9 +237,9 @@
    "terror"
   ],
   "estado": "programado",
-  "fecha": "2026-12-31 17:40",
-  "via": "Metricool",
-  "enlace": null,
+  "fecha": "2027-01-01 17:40",
+  "via": "YouTube Studio",
+  "enlace": "https://youtube.com/shorts/gZGe3sXS16c",
   "votos": null,
   "tipo": "real"
  },
@@ -255,9 +255,9 @@
    "misterio"
   ],
   "estado": "programado",
-  "fecha": "2027-01-01 17:40",
-  "via": "Metricool",
-  "enlace": null,
+  "fecha": "2027-01-02 17:40",
+  "via": "YouTube Studio",
+  "enlace": "https://youtube.com/shorts/xhRnrCQqQJo",
   "votos": null,
   "tipo": "real"
  },
@@ -273,9 +273,9 @@
    "suspense"
   ],
   "estado": "programado",
-  "fecha": "2026-12-30 19:10",
-  "via": "Metricool",
-  "enlace": null,
+  "fecha": "2026-12-31 19:10",
+  "via": "YouTube Studio",
+  "enlace": "https://youtu.be/4BTJ5g9vDBE",
   "votos": null,
   "tipo": "quehaces"
  },
@@ -291,9 +291,9 @@
    "suspense"
   ],
   "estado": "programado",
-  "fecha": "2026-12-31 03:10",
-  "via": "Metricool",
-  "enlace": null,
+  "fecha": "2027-01-01 03:10",
+  "via": "YouTube Studio",
+  "enlace": "https://youtube.com/shorts/j_wOPoyrixE",
   "votos": null,
   "tipo": "ficcion"
  },
@@ -309,9 +309,9 @@
    "suspense"
   ],
   "estado": "programado",
-  "fecha": "2026-12-31 21:10",
-  "via": "Metricool",
-  "enlace": null,
+  "fecha": "2027-01-01 21:10",
+  "via": "YouTube Studio",
+  "enlace": "https://youtube.com/shorts/e5HxbaDQHlM",
   "votos": null,
   "tipo": "ficcion"
  },
@@ -327,9 +327,9 @@
    "suspense"
   ],
   "estado": "programado",
-  "fecha": "2027-01-01 03:10",
-  "via": "Metricool",
-  "enlace": null,
+  "fecha": "2027-01-02 03:10",
+  "via": "YouTube Studio",
+  "enlace": "https://youtube.com/shorts/Mj8Wqe2nwvQ",
   "votos": null,
   "tipo": "ficcion"
  },
@@ -345,9 +345,9 @@
    "suspense"
   ],
   "estado": "programado",
-  "fecha": "2027-01-01 21:10",
-  "via": "Metricool",
-  "enlace": null,
+  "fecha": "2027-01-02 21:10",
+  "via": "YouTube Studio",
+  "enlace": "https://youtube.com/shorts/d0uQB6u1VdU",
   "votos": null,
   "tipo": "ficcion"
  },
@@ -363,7 +363,7 @@
    "suspense"
   ],
   "estado": "programado",
-  "fecha": "2027-01-02 03:10",
+  "fecha": "2027-01-03 03:10",
   "via": "YouTube Studio",
   "enlace": "https://youtube.com/shorts/1nWaO1wK8fY",
   "votos": null,
@@ -382,7 +382,7 @@
    "suspense"
   ],
   "estado": "programado",
-  "fecha": "2027-01-02 21:10",
+  "fecha": "2027-01-03 21:10",
   "via": "YouTube Studio",
   "enlace": "https://youtube.com/shorts/Acij4f5_ijs",
   "votos": null,
@@ -401,7 +401,7 @@
    "suspense"
   ],
   "estado": "programado",
-  "fecha": "2027-01-03 03:10",
+  "fecha": "2027-01-04 03:10",
   "via": "YouTube Studio",
   "enlace": "https://youtube.com/shorts/-vhtV3inGTs",
   "votos": null,
@@ -420,7 +420,7 @@
    "suspense"
   ],
   "estado": "programado",
-  "fecha": "2027-01-03 21:10",
+  "fecha": "2027-01-04 21:10",
   "via": "YouTube Studio",
   "enlace": "https://youtube.com/shorts/eJjjWYugh5M",
   "votos": null,

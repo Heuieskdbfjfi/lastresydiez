@@ -28,3 +28,5 @@
 - **YouTube limita las miniaturas propias por día** mientras el canal no tenga «Funciones avanzadas»: el 29-12 entraron dos y las otras dos no («Verificación única obligatoria»). Las de `los-mismos-pasos` y `la-voz-de-tu-madre` están pendientes: ponerlas otro día en `https://studio.youtube.com/video/<ID>/edit`. En un Short importa poco: casi nadie la ve.
 - Cada tanda de pasos en el navegador del ordenador tiene unos 50 segundos: separar en bajar y meter el archivo, rellenar los datos y programar.
 - Lo que más se ve ahora de nuestro tema: «qué hacer si te siguen por la calle» (media de 81.000 visitas en el último mes). `los-mismos-pasos` va de eso y sale el 3-1 a las 3:10: mirar sus cifras las primeras.
+
+- 30-12-2026: Metricool falló por un límite nuevo (4 vídeos de YouTube al mes en el plan gratis). Se pasaron nueve vídeos a YouTube Studio en 10 minutos. Al programar: esperar 2 segundos antes de pulsar el día en el calendario; si no, no coge la fecha. Las miniaturas propias tienen límite diario: ese día se puso solo la del largo. Pendientes, sin prisa: los Shorts del 31-12 al 2-1, los-mismos-pasos y la-voz-de-tu-madre.
