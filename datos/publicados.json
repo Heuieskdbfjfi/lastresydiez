@@ -14,7 +14,8 @@
   "fecha": "2026-12-26 14:10",
   "via": "Metricool",
   "enlace": "https://www.youtube.com/shorts/aIhncrZn50k",
-  "tipo": "ficcion"
+  "tipo": "ficcion",
+  "comentario_puesto": true
  },
  {
   "id": "la-foto-1",
@@ -31,7 +32,8 @@
   "fecha": "2026-12-26 21:10",
   "via": "Metricool",
   "enlace": "https://www.youtube.com/shorts/RkqrfyfHuaw",
-  "tipo": "ficcion"
+  "tipo": "ficcion",
+  "comentario_puesto": true
  },
  {
   "id": "turno-de-noche-2",
@@ -48,7 +50,8 @@
   "fecha": "2026-12-27 14:10",
   "via": "Metricool",
   "enlace": "https://www.youtube.com/shorts/-doav0Ywj5g",
-  "tipo": "ficcion"
+  "tipo": "ficcion",
+  "comentario_puesto": true
  },
  {
   "id": "la-foto-2",
@@ -65,7 +68,8 @@
   "fecha": "2026-12-27 21:10",
   "via": "Metricool",
   "enlace": "https://www.youtube.com/shorts/WvIrPWoFWqs",
-  "tipo": "ficcion"
+  "tipo": "ficcion",
+  "comentario_puesto": true
  },
  {
   "id": "turno-de-noche-3",
@@ -82,7 +86,8 @@
   "fecha": "2026-12-28 14:10",
   "via": "Metricool",
   "enlace": "https://www.youtube.com/shorts/qV5VvesYbh0",
-  "tipo": "ficcion"
+  "tipo": "ficcion",
+  "comentario_puesto": true
  },
  {
   "id": "la-foto-3",
@@ -99,7 +104,8 @@
   "fecha": "2026-12-28 21:10",
   "via": "Metricool",
   "enlace": "https://www.youtube.com/shorts/DCRZKrCAOlE",
-  "tipo": "ficcion"
+  "tipo": "ficcion",
+  "comentario_puesto": true
  },
  {
   "id": "la-nota-de-voz",
@@ -116,7 +122,8 @@
   "fecha": "2026-12-29 21:10",
   "via": "Metricool",
   "enlace": "https://www.youtube.com/shorts/L7gYjKm1pE4",
-  "tipo": "ficcion"
+  "tipo": "ficcion",
+  "comentario_puesto": true
  },
  {
   "id": "alguien-alquila",
@@ -134,7 +141,8 @@
   "fecha": "2026-12-27 19:10",
   "via": "Metricool",
   "enlace": "https://www.youtube.com/watch?v=DKCfRuviQyw",
-  "tipo": "ficcion"
+  "tipo": "ficcion",
+  "comentario_puesto": true
  },
  {
   "id": "el-taxi",
@@ -151,7 +159,8 @@
   "fecha": "2026-12-29 14:10",
   "via": "Metricool",
   "enlace": "https://youtube.com/shorts/XbIkZdH9e8Q",
-  "tipo": "ficcion"
+  "tipo": "ficcion",
+  "comentario_puesto": true
  },
  {
   "id": "los-pasos-1",
@@ -170,7 +179,7 @@
   "enlace": "https://youtube.com/shorts/4FyZFOnGNqI",
   "votos": null,
   "tipo": "ficcion",
-  "comentario_puesto": false
+  "comentario_puesto": true
  },
  {
   "id": "el-cartel-1",
@@ -206,7 +215,8 @@
   "via": "Metricool",
   "enlace": "https://www.youtube.com/shorts/v22wlKOYwe0",
   "votos": null,
-  "tipo": "quehaces"
+  "tipo": "quehaces",
+  "comentario_puesto": true
  },
  {
   "id": "armario-japon",
@@ -224,7 +234,8 @@
   "via": "Metricool",
   "enlace": "https://youtube.com/shorts/baPoMiiQ_w0",
   "votos": null,
-  "tipo": "real"
+  "tipo": "real",
+  "comentario_puesto": true
  },
  {
   "id": "voz-1977",
@@ -273,12 +284,13 @@
    "supervivencia",
    "suspense"
   ],
-  "estado": "programado",
+  "estado": "publicado",
   "fecha": "2026-12-31 19:10",
   "via": "YouTube Studio",
   "enlace": "https://youtu.be/4BTJ5g9vDBE",
   "votos": null,
-  "tipo": "quehaces"
+  "tipo": "quehaces",
+  "comentario_puesto": true
  },
  {
   "id": "el-movil-del-mar",

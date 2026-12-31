@@ -25,7 +25,7 @@
 - La voz dice bien «gruñéndole» y mal «le gruñe» (se entiende «gruña»): cambiar la frase.
 
 ## 29-12-2026, tarde: cosas prácticas
-- **YouTube limita las miniaturas propias por día** mientras el canal no tenga «Funciones avanzadas»: el 29-12 entraron dos y las otras dos no («Verificación única obligatoria»). Las de `los-mismos-pasos` y `la-voz-de-tu-madre` están pendientes: ponerlas otro día en `https://studio.youtube.com/video/<ID>/edit`. En un Short importa poco: casi nadie la ve.
+- **YouTube limita las miniaturas propias por día** mientras el canal no tenga «Funciones avanzadas»: el 29-12 entraron dos y las otras dos no («Verificación única obligatoria»). El 31-12 entraron nueve seguidas y ya la tienen todos los programados hasta el 4-1-2027. Se ponen en `https://studio.youtube.com/video/<ID>/edit`. En un Short importa poco: casi nadie la ve.
 - Cada tanda de pasos en el navegador del ordenador tiene unos 50 segundos: separar en bajar y meter el archivo, rellenar los datos y programar.
 - Lo que más se ve ahora de nuestro tema: «qué hacer si te siguen por la calle» (media de 81.000 visitas en el último mes). `los-mismos-pasos` va de eso y sale el 3-1 a las 3:10: mirar sus cifras las primeras.
 
