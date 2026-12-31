@@ -164,12 +164,13 @@
    "historiasdeterror",
    "suspense"
   ],
-  "estado": "programado",
+  "estado": "publicado",
   "fecha": "2026-12-31 03:10",
   "via": "YouTube Studio",
   "enlace": "https://youtube.com/shorts/4FyZFOnGNqI",
   "votos": null,
-  "tipo": "ficcion"
+  "tipo": "ficcion",
+  "comentario_puesto": false
  },
  {
   "id": "el-cartel-1",
