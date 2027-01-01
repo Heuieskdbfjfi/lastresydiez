@@ -177,7 +177,7 @@
   "fecha": "2026-12-31 03:10",
   "via": "YouTube Studio",
   "enlace": "https://youtube.com/shorts/4FyZFOnGNqI",
-  "votos": null,
+  "votos": {"A": 0, "B": 2, "contado": "2027-01-01"},
   "tipo": "ficcion",
   "comentario_puesto": true
  },
