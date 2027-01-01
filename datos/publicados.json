@@ -309,7 +309,7 @@
   "enlace": "https://youtube.com/shorts/j_wOPoyrixE",
   "votos": null,
   "tipo": "ficcion",
-  "comentario_puesto": false
+  "comentario_puesto": true
  },
  {
   "id": "las-dos-cartas-1",
@@ -328,7 +328,7 @@
   "enlace": "https://youtube.com/shorts/e5HxbaDQHlM",
   "votos": null,
   "tipo": "ficcion",
-  "comentario_puesto": false
+  "comentario_puesto": true
  },
  {
   "id": "el-ascensor",
