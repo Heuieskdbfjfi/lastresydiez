@@ -513,6 +513,7 @@ def fantena(l,p):
 ES.update(nevera=fnevera,dormjp=fdormjp,casa=fcasa,hueco=fhueco,agujero=fagujero,sol=fsol,tele=ftele,antena=fantena)
 import dibujo3   # escenarios del 29-12-2026
 import dibujo4   # escenarios del 29-12-2026 (plan viral)
+import dibujo5   # escenarios del 1-1-2027
 try:_V
 except NameError:
     yy,xx=np.mgrid[0:H,0:W];_V=(255*(1-.60*np.clip(np.hypot((xx-W/2)/W*1.1,(yy-H*.47)/H*1.1)-.20,0,1)**1.2)).astype(np.uint8)[...,None].repeat(3,2)

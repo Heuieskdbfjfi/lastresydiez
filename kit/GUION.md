@@ -39,3 +39,8 @@ Escenarios del 27-12-2026: taxi (`otra` segunda bufanda, `movil`), retro (retrov
 - La voz de tu madre: `salita` (`tel` yo|ella|vacío), `mascara` (`m` 1 tapada, 0 al descubierto), `avisos` (`textos`,`n`), `susurro` (`n`).
 - Sirven para cualquiera: `tras` (primer plano con alguien detrás: `quien`,`otro`,`sonrisa`), `numeros` (`filas` [[número,país]],`n`), `boton` (cinco toques de emergencia, `n` 0-5).
 - Personajes: vera, hugo, irene, dani, tendero. Postura nueva en `muneco`: `anda`.
+
+## Escenarios del 1-1-2027 (`kit/dibujo5.py`; guiones en `kit/guiones_2027_01_01.py`)
+- No te acuestes: `jaqueca` (tres en la mesa y cuatro tazas; `gas`), `estufa` (`gas`), `corte` (casa cortada por la mitad: `camas` [tú, madre, sofá], `fuera` [[quién, x]], `puerta`, `gas`), `fuera` (`n` cuenta a los tres, `giran`, `bomb` bombero, `vent`), `acostado` (en la cama desde arriba: `ojos`, `tira`, `gas`).
+- La audioguía: `galeria` (cinco cuadros, x de -560 a 1700: mover la cámara; `nora`, `once`, `visita`, `dia`), `obra` (un cuadro de cerca: `n` 9 a 14, `num`, `quien`, `otro`, `gotea`), `escucha` (primer plano con auriculares: `otro`, `ondas`). `cascos(l,x,y,r)` pone auriculares a cualquier cabeza.
+- Personajes: leo, tomas, nadia, nora, visita.

@@ -303,12 +303,13 @@
    "historiasdeterror",
    "suspense"
   ],
-  "estado": "programado",
+  "estado": "publicado",
   "fecha": "2027-01-01 03:10",
   "via": "YouTube Studio",
   "enlace": "https://youtube.com/shorts/j_wOPoyrixE",
   "votos": null,
-  "tipo": "ficcion"
+  "tipo": "ficcion",
+  "comentario_puesto": false
  },
  {
   "id": "las-dos-cartas-1",
@@ -321,12 +322,13 @@
    "historiasdeterror",
    "suspense"
   ],
-  "estado": "programado",
+  "estado": "publicado",
   "fecha": "2026-12-31 21:10",
   "via": "YouTube Studio",
   "enlace": "https://youtube.com/shorts/e5HxbaDQHlM",
   "votos": null,
-  "tipo": "ficcion"
+  "tipo": "ficcion",
+  "comentario_puesto": false
  },
  {
   "id": "el-ascensor",
@@ -438,6 +440,44 @@
   "enlace": "https://youtube.com/shorts/eJjjWYugh5M",
   "votos": null,
   "tipo": "quehaces",
+  "comentario_puesto": false
+ },
+ {
+  "id": "no-te-acuestes",
+  "titulo": "¿A todos en casa les duele la cabeza? No te acuestes",
+  "descripcion": "Qué hacer si a todos en casa les duele la cabeza a la vez: puede ser monóxido de carbono, un gas que no se ve ni se huele. Salgan todos a la calle, llamen desde fuera y no vuelvan a entrar hasta que los servicios de emergencia lo permitan.\n\nFuentes: Agencia de Protección Ambiental (EPA), Comisión de Seguridad de Productos (CPSC) y CDC de Estados Unidos; Instituto Nacional de Toxicología (Ministerio de Justicia de España).\nEn España, 112. En México, 911.\n\nSituación inventada con consejos reales. Dibujos hechos por ordenador y voz sintética. Voces: Supertonic 3.",
+  "comentario": "¿Qué prefieres, A o B? A: entrar a buscarte. B: esperar a los bomberos. Lo que piden los servicios de emergencia es la B: no volver a entrar. Y vuelve al principio: cuenta las tazas.",
+  "giro": "En la calle falta uno: quien mira el vídeo se fue a dormir; había cuatro tazas y tres personas",
+  "etiquetas": [
+   "seguridad",
+   "quehacersi",
+   "suspense"
+  ],
+  "estado": "LISTO PARA STUDIO",
+  "fecha": "2027-01-05 03:10",
+  "via": "YouTube Studio",
+  "enlace": null,
+  "votos": null,
+  "tipo": "quehaces",
+  "comentario_puesto": false
+ },
+ {
+  "id": "la-audioguia",
+  "titulo": "La audioguía del museo dijo mi nombre. Yo estaba sola",
+  "descripcion": "Se queda dormida en un museo y despierta con los auriculares puestos. La voz ya sabe cómo se llama. Historia completa. Historia de ficción. Imágenes creadas por ordenador y voz sintética. Voces: Supertonic 3.",
+  "comentario": "¿Qué prefieres, A o B? A: mirar atrás. B: quitarme los auriculares. Y vuelve al principio: ¿qué nombre hay debajo del marco vacío?",
+  "giro": "Quien desobedece acaba en un cuadro, y quien obedece también: el marco vacío era para ella, y la voz le habla ya al siguiente, que eres tú",
+  "etiquetas": [
+   "terror",
+   "historiasdeterror",
+   "suspense"
+  ],
+  "estado": "LISTO PARA STUDIO",
+  "fecha": "2027-01-05 21:10",
+  "via": "YouTube Studio",
+  "enlace": null,
+  "votos": null,
+  "tipo": "ficcion",
   "comentario_puesto": false
  }
 ]

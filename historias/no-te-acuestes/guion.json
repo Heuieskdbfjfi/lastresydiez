@@ -1,0 +1,621 @@
+{
+ "id": "no-te-acuestes",
+ "titulo": "¿A todos en casa les duele la cabeza? No te acuestes",
+ "descripcion": "Qué hacer si a todos en casa les duele la cabeza a la vez: puede ser monóxido de carbono, un gas que no se ve ni se huele. Salgan todos a la calle, llamen desde fuera y no vuelvan a entrar hasta que los servicios de emergencia lo permitan.\n\nFuentes: Agencia de Protección Ambiental (EPA), Comisión de Seguridad de Productos (CPSC) y CDC de Estados Unidos; Instituto Nacional de Toxicología (Ministerio de Justicia de España).\nEn España, 112. En México, 911.\n\nSituación inventada con consejos reales. Dibujos hechos por ordenador y voz sintética. Voces: Supertonic 3.",
+ "comentario": "¿Qué prefieres, A o B? A: entrar a buscarte. B: esperar a los bomberos. Lo que piden los servicios de emergencia es la B: no volver a entrar. Y vuelve al principio: cuenta las tazas.",
+ "giro": "En la calle falta uno: quien mira el vídeo se fue a dormir; había cuatro tazas y tres personas",
+ "etiquetas": [
+  "seguridad",
+  "quehacersi",
+  "suspense"
+ ],
+ "voces": {
+  "N": 22,
+  "M": 24
+ },
+ "musica": {
+  "estilo": "piano",
+  "semilla": 113
+ },
+ "miniatura": {
+  "dibujo": "jaqueca",
+  "p": {
+   "gas": 0.3
+  },
+  "lineas": [
+   "NO TE",
+   "ACUESTES"
+  ],
+  "etiqueta": "3:10",
+  "foco": [
+   540,
+   1010,
+   1.12
+  ],
+  "brillo": 1.45
+ },
+ "fin": {
+  "pregunta": "¿Qué prefieres,|A o B?",
+  "A": "Entrar a buscarte",
+  "B": "Esperar a los bomberos",
+  "pie": "",
+  "quien": "nadia",
+  "voz": "¿Qué prefieres? ¿A, o be?",
+  "corto": 1,
+  "tras": 1.0
+ },
+ "lineas": [
+  {
+   "id": "a",
+   "voz": "N",
+   "texto": "¿A todos en casa les duele la cabeza? No te acuestes.",
+   "antes": 0.15,
+   "despues": 0.3,
+   "efectos": [
+    [
+     "golpe",
+     2.2
+    ]
+   ],
+   "plano": {
+    "dibujo": "jaqueca",
+    "p": {
+     "gas": 0.25
+    },
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1060,
+     1.09
+    ],
+    "sub_y": 1440
+   }
+  },
+  {
+   "id": "b",
+   "voz": "N",
+   "texto": "Puede que no vuelvas a despertar.",
+   "despues": 0.45,
+   "efectos": [
+    [
+     "golpe",
+     1.2
+    ]
+   ],
+   "plano": {
+    "dibujo": "corte",
+    "p": {
+     "gas": [
+      [
+       0,
+       0.35
+      ],
+      [
+       1.9,
+       1
+      ]
+     ]
+    },
+    "de": [
+     540,
+     980,
+     1.0
+    ],
+    "a": [
+     400,
+     900,
+     1.3
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "voz": "N",
+   "texto": "Todos creen que es gripe. Pero la gripe no llega a todos la misma noche.",
+   "despues": 0.4,
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "jaqueca",
+      "p": {
+       "gas": 0.4
+      },
+      "de": [
+       230,
+       1000,
+       1.7
+      ],
+      "a": [
+       540,
+       1000,
+       1.5
+      ],
+      "sub_y": 1240
+     }
+    ],
+    [
+     1.9,
+     {
+      "dibujo": "jaqueca",
+      "p": {
+       "gas": [
+        [
+         0,
+         0.4
+        ],
+        [
+         2,
+         0.8
+        ]
+       ]
+      },
+      "de": [
+       540,
+       1000,
+       1.25
+      ],
+      "a": [
+       780,
+       1030,
+       1.55
+      ],
+      "sub_y": 1240
+     }
+    ]
+   ]
+  },
+  {
+   "id": "d",
+   "voz": "N",
+   "texto": "Es un gas. No se ve, y no huele. Sale de una estufa, de un calentador, de un brasero.",
+   "despues": 0.4,
+   "efectos": [
+    [
+     "crujido",
+     0.2
+    ]
+   ],
+   "plano": {
+    "dibujo": "estufa",
+    "p": {
+     "gas": [
+      [
+       0.9,
+       1
+      ],
+      [
+       2.2,
+       0
+      ]
+     ]
+    },
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1130,
+     1.14
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "voz": "N",
+   "texto": "La pista: sales a la calle, y se te pasa.",
+   "despues": 0.4,
+   "efectos": [
+    [
+     "pisa",
+     0.6
+    ]
+   ],
+   "plano": {
+    "dibujo": "corte",
+    "p": {
+     "gas": 0.9,
+     "camas": [
+      "leo",
+      "madre",
+      null
+     ],
+     "puerta": 1,
+     "fuera": [
+      [
+       "nadia",
+       [
+        [
+         0.5,
+         905
+        ],
+        [
+         1.9,
+         1060
+        ]
+       ]
+      ]
+     ]
+    },
+    "de": [
+     860,
+     1240,
+     1.9
+    ],
+    "a": [
+     960,
+     1260,
+     1.75
+    ]
+   }
+  },
+  {
+   "id": "f",
+   "voz": "N",
+   "texto": "Salgan todos. Ahora. No busques de dónde viene.",
+   "despues": 0.35,
+   "efectos": [
+    [
+     "corre",
+     0.2
+    ]
+   ],
+   "plano": {
+    "dibujo": "corte",
+    "p": {
+     "gas": 1,
+     "camas": [
+      "leo",
+      null,
+      null
+     ],
+     "puerta": 1,
+     "fuera": [
+      [
+       "nadia",
+       [
+        [
+         0,
+         520
+        ],
+        [
+         1.9,
+         1010
+        ]
+       ]
+      ],
+      [
+       "tomas",
+       [
+        [
+         0.2,
+         360
+        ],
+        [
+         2.1,
+         860
+        ]
+       ]
+      ],
+      [
+       "madre",
+       [
+        [
+         0.3,
+         220
+        ],
+        [
+         2.3,
+         700
+        ]
+       ]
+      ]
+     ]
+    },
+    "de": [
+     560,
+     1150,
+     1.12
+    ],
+    "a": [
+     700,
+     1180,
+     1.25
+    ]
+   }
+  },
+  {
+   "id": "g",
+   "voz": "N",
+   "texto": "Y llama desde la calle. Ciento doce en España. Nueve once en México.",
+   "sub": "Y llama desde la calle. 112 en España. 911 en México.",
+   "despues": 0.35,
+   "efectos": [
+    [
+     "tecla",
+     1.65
+    ],
+    [
+     "tecla",
+     3.15
+    ]
+   ],
+   "plano": {
+    "dibujo": "numeros",
+    "p": {
+     "filas": [
+      [
+       "112",
+       "España"
+      ],
+      [
+       "911",
+       "México"
+      ]
+     ],
+     "n": [
+      [
+       1.55,
+       0
+      ],
+      [
+       1.85,
+       1
+      ],
+      [
+       3.1,
+       1
+      ],
+      [
+       3.35,
+       2
+      ]
+     ]
+    },
+    "de": [
+     540,
+     900,
+     1.0
+    ],
+    "a": [
+     540,
+     880,
+     1.08
+    ],
+    "sub_y": 1440
+   }
+  },
+  {
+   "id": "h",
+   "voz": "N",
+   "texto": "Nadie vuelve a entrar hasta que los bomberos lo digan.",
+   "despues": 0.45,
+   "plano": {
+    "dibujo": "fuera",
+    "p": {
+     "bomb": 1,
+     "mx": 0.8
+    },
+    "de": [
+     700,
+     1120,
+     1.15
+    ],
+    "a": [
+     760,
+     1100,
+     1.3
+    ]
+   }
+  },
+  {
+   "id": "i",
+   "voz": "N",
+   "texto": "Y ahora, cuéntalos. Uno. Dos. Tres.",
+   "despues": 0.5,
+   "efectos": [
+    [
+     "tecla",
+     0.98
+    ],
+    [
+     "tecla",
+     1.5
+    ],
+    [
+     "tecla",
+     2.02
+    ]
+   ],
+   "plano": {
+    "dibujo": "fuera",
+    "p": {
+     "n": [
+      [
+       0.95,
+       0
+      ],
+      [
+       1.1,
+       1
+      ],
+      [
+       1.48,
+       1
+      ],
+      [
+       1.63,
+       2
+      ],
+      [
+       2.0,
+       2
+      ],
+      [
+       2.15,
+       3
+      ]
+     ],
+     "expr": "fija"
+    },
+    "de": [
+     500,
+     1080,
+     1.0
+    ],
+    "a": [
+     500,
+     1080,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "j",
+   "voz": "N",
+   "texto": "Falta uno.",
+   "despues": 0.5,
+   "efectos": [
+    [
+     "golpe",
+     0.3
+    ]
+   ],
+   "plano": {
+    "dibujo": "fuera",
+    "p": {
+     "giran": 1,
+     "vent": [
+      [
+       0,
+       0
+      ],
+      [
+       0.8,
+       1
+      ]
+     ]
+    },
+    "de": [
+     500,
+     1080,
+     1.05
+    ],
+    "a": [
+     430,
+     930,
+     1.35
+    ]
+   }
+  },
+  {
+   "id": "k",
+   "voz": "N",
+   "texto": "Tú te fuiste a dormir.",
+   "despues": 0.5,
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "corte",
+      "p": {
+       "gas": 1,
+       "camas": [
+        "leo",
+        null,
+        null
+       ],
+       "puerta": 1
+      },
+      "de": [
+       400,
+       900,
+       1.5
+      ],
+      "a": [
+       260,
+       880,
+       2.5
+      ]
+     }
+    ],
+    [
+     1.1,
+     {
+      "dibujo": "acostado",
+      "p": {
+       "gas": 1
+      },
+      "de": [
+       540,
+       820,
+       1.05
+      ],
+      "a": [
+       540,
+       740,
+       1.25
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "m",
+   "voz": "M",
+   "texto": "¡Despierta!",
+   "efectos": [
+    [
+     "susto",
+     0.45
+    ]
+   ],
+   "plano": {
+    "dibujo": "acostado",
+    "p": {
+     "gas": 0.8,
+     "ojos": [
+      [
+       0.45,
+       0
+      ],
+      [
+       0.5,
+       1
+      ]
+     ],
+     "tira": [
+      [
+       0.45,
+       0
+      ],
+      [
+       0.5,
+       1
+      ],
+      [
+       0.9,
+       0
+      ]
+     ]
+    },
+    "de": [
+     540,
+     720,
+     1.3
+    ],
+    "a": [
+     540,
+     640,
+     1.75
+    ]
+   }
+  }
+ ]
+}

@@ -33,5 +33,7 @@ Marca con [x] las hechas y añade ideas nuevas al final. Nunca repitas giro. **D
 - [x] **El plástico en la puerta** (`el-plastico`, ¿qué haces si…?) — giro: todas las puertas del rellano tienen la marca menos una.
 - [x] **Los mismos pasos** (`los-mismos-pasos`, ¿qué haces si…?) — giro: quien la seguía ha entrado con ella en la tienda.
 - [x] **La voz de tu madre** (`la-voz-de-tu-madre`, ¿qué haces si…?) — giro: la siguiente llamada es para la madre, con la voz del hijo.
-- [ ] **El teléfono agrupa las caras** — «Mi teléfono dice que salgo con este hombre en 809 fotos. No lo conozco». Giro: abre la cámara y salen dos cuadros, uno en su cara y otro encima del hombro. Buscar antes.
+- (descartada el 1-1-2027, hay varias iguales) **El teléfono agrupa las caras** — «Mi teléfono dice que salgo con este hombre en 809 fotos. No lo conozco». Giro: abre la cámara y salen dos cuadros, uno en su cara y otro encima del hombro. Buscar antes.
 - ~~**La mirilla** (también puesta al revés)~~, ~~**el robot aspirador que esquiva algo**~~, ~~**el recibo del agua**~~, ~~**las notas que aparecen en casa**~~, ~~**el vecino que saluda**~~: buscadas el 29-12-2026, muy copiadas.
+- [x] **No te acuestes** (`no-te-acuestes`, ¿qué haces si…?, 1-1-2027) — a toda la casa le duele la cabeza a la vez. Giro: en la calle falta uno, quien mira el vídeo, que se fue a dormir.
+- [x] **La audioguía** (`la-audioguia`, ficción, 1-1-2027) — gancho: la audioguía del museo acaba de decir mi nombre. Giro: quien desobedece acaba en un cuadro, y quien obedece también.
